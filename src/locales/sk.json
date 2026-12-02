@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "title": "SoulfulI – Emocionálna inteligencia a celostná rovnováha",
+    "description": "Objavte SoulfulI – priestor pre emocionálnu inteligenciu, celostnú rovnováhu, zážitkové vzdelávanie a transformačné pobyty. Workshopy, firemné programy a audit EQ."
+  },
+  "common": {
+    "brandName": "SoulfulI",
+    "languageLabel": "Jazyk",
+    "selectLanguage": "Vybrať jazyk"
+  },
+  "nav": {
+    "homeAria": "SoulfulI — Domov",
+    "openMenuAria": "Otvoriť navigačné menu",
+    "closeMenuAria": "Zavrieť navigačné menu",
+    "mobileNavAria": "Mobilná navigácia",
+    "mobileMenuAria": "Mobilné menu",
+    "ourStory": "Náš príbeh",
+    "whatWeOffer": "Čo ponúkame",
+    "beyondTheOrdinary": "Za hranicou všednosti",
+    "joinOurCommunity": "Komunita",
+    "schoolsColleges": "Školy a univerzity",
+    "corporateTraining": "Firemné programy",
+    "quietBloomRetreat": "Pobyt Quiet Bloom",
+    "contactUs": "Kontaktujte nás",
+    "takeThePrefix": "Urobiť si ",
+    "eqAuditShort": "EQ audit",
+    "takeEqAudit": "Urobiť si EQ audit",
+    "mobileTagline": "Myseľ · Srdce · Duch"
+  },
+  "hero": {
+    "badge": "Pozvanie k návratu",
+    "headingStart": "Spoznajte samých seba natoľko do hĺbky, aby ste mohli ",
+    "headingItalic": "žiť inak",
+    "headingEnd": ".",
+    "subtitle": "Priestor medzi poznaním a premenou. SoulfulI spája emocionálnu inteligenciu, celostnú pohodu, všímavosť a vedomý život do jednej pokojnej, neponáhľanej cesty.",
+    "primaryCta": "Urobiť si EQ audit",
+    "secondaryCta": "Spoznajte náš príbeh",
+    "trustMirror": "Zrkadlo, nie rozsudok",
+    "trustAudit": "Soulful Intelligence EQ Audit · 48 rozmerov sebapoznania",
+    "imageAlt": "Tiché rozjímanie pri starobylom strome",
+    "captionEyebrow": "Tiché rozjímanie",
+    "captionQuote": "Keď vonkajší hluk utíchne, začína sa váš skutočný život."
+  },
+  "philosophy": {
+    "imageAlt": "Pokojná meditácia pri tichej vode za súmraku",
+    "eyebrow": "Naša filozofia",
+    "heading": "Dávna myšlienka, znovu uchopená v praxi",
+    "leadParagraph": "Nič z toho nie je nové. Tradície oveľa staršie než moderný wellness priemysel už dávno chápali, že myseľ, srdce a duch nikdy neboli oddelenými oblasťami. Zmenilo sa len to, nakoľko sa náš každodenný život od tohto poznania vzdialil.",
+    "paragraph2": "Nepredstavujeme novú filozofiu. Prekladáme tú dávnu do jazyka, ktorý zapadá do pondelkového rána, náročného rozhovoru, líderského rozhodnutia, školskej triedy či tichého večera osamote s vlastnými myšlienkami.",
+    "paragraph3": "Práve to máme na mysli, keď hovoríme, že SoulfulI stojí na priesečníku emocionálnej inteligencie, celostnej pohody, spirituality a všímavosti. Nie sú to oddelené služby poukladané vedľa seba, ale jedna súvislá prax vedomého života – venovať pozornosť najprv sebe, potom ľuďom okolo seba a napokon tomu, prečo ste tu."
+  },
+  "offerings": {
+    "badge": "Čo ponúkame",
+    "heading": "Štyri cesty dovnútra podľa toho, kde sa nachádzate a pre koho tu ste.",
+    "subtitle": "Preskúmajte praktiky, zážitkové workshopy, firemné školenia a pobyty, ktoré tvoria ekosystém SoulfulI.",
+    "tagline": "Objavujte • Premýšľajte • Rastite",
+    "exploreBadge": "Preskúmať",
+    "viewPathway": "Zobraziť cestu",
+    "bottomParagraph": "Popri našich zážitkových workshopoch pre školy a univerzity, diagnostike Soulful Intelligence EQ Audit a pobytoch Quiet Bloom navrhujeme firemné vzdelávacie programy, cesty celostnej pohody a líderské laboratóriá pre organizácie, ktoré chcú, aby sa emocionálna inteligencia stala prirodzenou súčasťou spolupráce ich ľudí.",
+    "cta": "Preskúmať našu ponuku",
+    "items": {
+      "schools-colleges": {
+        "title": "Rozvíjanie emocionálne inteligentnej mysle",
+        "tagline": "Zážitkové workshopy pre školy a univerzity",
+        "imageAlt": "Mladí ľudia v srdečnom a hlbokom rozhovore na lúke v prírode"
+      },
+      "organisations": {
+        "title": "Firemné vzdelávanie",
+        "tagline": "Vedenie srdcom, nielen podľa čísel.",
+        "imageAlt": "Členovia tímu na firemnom workshope všímavosti a duševnej pohody vo svetlej kancelárii"
+      },
+      "eq-audit": {
+        "title": "Urobiť si EQ audit",
+        "tagline": "Zrkadlo, nie rozsudok.",
+        "imageAlt": "Postava stojaca v pokojnej plytkej vode pod jemnou večernou oblohou"
+      },
+      "quiet-bloom": {
+        "title": "Pobyty Quiet Bloom",
+        "tagline": "12. – 17. februára 2027 · Spomaľte bez toho, aby ste zaostávali.",
+        "imageAlt": "Zelená himalájska horská dedinka v jemnej hmle nad terasovitými svahmi"
+      }
+    }
+  },
+  "quietBloom": {
+    "badge": "Pozvánka na pripravovaný pobyt",
+    "heading": "Quiet Bloom Retreat",
+    "dates": "12. februára – 17. februára 2027",
+    "duration": "6 dní / 5 nocí",
+    "location": "Dharamshala, Himáčalpradéš",
+    "cohort": "Komorná skupina pre 12 účastníkov",
+    "paragraph1": "Quiet Bloom Retreat je útočiskom pre vedomé stíšenie v pokojnom himalájskom údolí Dharamshaly. Tento pobyt, navrhnutý ako neponáhľaná cesta k obnove, spája vedomý pohyb, vedenú sebareflexiu a ticho hôr.",
+    "paragraph2": "Spomaľte bez toho, aby ste zaostávali. Priestor, kde sa váš nervový systém uvoľní, zvyčajný vnútorný hluk utíchne a jasnosť sa vráti prirodzene.",
+    "outcomes": [
+      "Hlboká obnova nervového systému v prírode",
+      "Vedená kontemplácia a chôdza v tichu",
+      "Komorné diskusné kruhy s ďalšími hľadajúcimi",
+      "Čas na pokojné písanie denníka a horský vzduch"
+    ],
+    "registerCta": "Registrovať sa",
+    "brochureCta": "Stiahnuť brožúru",
+    "detailsCta": "Podrobnosti o pobyte",
+    "imageAlt": "Svieži zelený himalájsky svah v hmle s výhľadom na terasovité hory",
+    "cardEyebrow": "Himalájske ponorenie",
+    "cardDates": "12. – 17. feb 2027",
+    "cardQuote": "Spomaľte bez toho, aby ste zaostávali. Keď hory stíchnu, začína sa vaše skutočné tempo.",
+    "cardCohort": "Komorný kruh · 12 účastníkov",
+    "cardSchedule": "Zobraziť program"
+  },
+  "beyond": {
+    "badge": "Za hranicou všednosti",
+    "heading": "Za hranicou všednosti",
+    "cta": "Zistiť, čo nás odlišuje",
+    "paragraph1": "Neberieme spiritualitu ako estetickú nástenku, všímavosť ako päťminútové upozornenie v aplikácii ani emocionálnu inteligenciu ako pracovný trik na vyššiu produktivitu.",
+    "paragraph2": "Všetky tri oblasti vnímame ako disciplíny – praktické, naučiteľné a zakotvené v skutočnom živote, nie v predvádzaní sa.",
+    "paragraph3": "Každý rámec, ktorý učíme, bol najprv prežitý na vlastnej koži. Každá prax, ktorú ponúkame, je určená na to, aby ste si ju odniesli domov, nie nechali za sebou v miestnosti po skončení workshopu."
+  },
+  "community": {
+    "imageAlt": "Socha Budhu pokojne zasadená v bujnom lesnom poraste so slnečnými lúčmi a hmlistým vodopádom",
+    "eyebrow": "Pridajte sa k našej komunite",
+    "headingLine1": "Buďte súčasťou",
+    "headingLine2": "toho, čo prichádza",
+    "quote": "Medzera medzi tým, kde ste teraz, a tým, kým môžete byť, nie je chyba. Je to pozvanie.",
+    "paragraph1": "SoulfulI rastie do podoby komunity, nielen spoločnosti. Keď postupne uvádzame naše nástroje, zážitkové workshopy, firemné programy a pobyty, chceme, aby ľudia, ktorí tejto práci veria, o tom vedeli ako prví, pridali sa ako prví a napokon ju pomohli aj spoluutvárať.",
+    "paragraph2": "Zanecháme vám preto otázku, ktorú si sami neustále kladieme. Ak by vaša myseľ, vaše srdce a váš duch konečne smeli rásť rovnakým smerom v rovnakom čase, čo by sa zmenilo ako prvé?",
+    "cta": "Pridať sa ku komunite",
+    "followPrefix": "Sledujte nás na ",
+    "instagram": "Instagrame",
+    "linkedin": "LinkedIne",
+    "and": " a ",
+    "whatsapp": "WhatsApp kanáli",
+    "followSuffix": ". Pridajte sa ku komunite, keď sa otvoria dvere.",
+    "instagramAria": "Sledovať SoulfulI na Instagrame",
+    "linkedinAria": "Spojiť sa so SoulfulI na LinkedIne",
+    "whatsappAria": "Sledovať SoulfulI na WhatsApp kanáli",
+    "whatsappPendingAria": "WhatsApp kanál — požiadajte o pozvánku cez Kontaktujte nás"
+  },
+  "footer": {
+    "quote": "Pobyt sa skončí. Workshop sa skončí. Audit vám dá skóre a zatvorí kartu prehliadača. No rozkvet pokračuje.",
+    "dispatchLabel": "Tichý spravodaj",
+    "followLabel": "Sledujte a spojte sa",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "whatsappChannel": "WhatsApp kanál",
+    "pathwaysHeading": "Cesty",
+    "sanctuaryHeading": "Priestor",
+    "correspondenceHeading": "Korešpondencia",
+    "eqAudit": "EQ audit",
+    "schoolsColleges": "Školy a univerzity",
+    "corporateTraining": "Firemné programy",
+    "quietBloomRetreat": "Pobyt Quiet Bloom",
+    "ourStory": "Náš príbeh",
+    "whatWeOffer": "Čo ponúkame",
+    "beyondTheOrdinary": "Za hranicou všednosti",
+    "community": "Komunita",
+    "contactUs": "Kontaktujte nás",
+    "followWhatsApp": "Sledujte nás na WhatsApp",
+    "followWhatsAppAria": "Sledujte nás na WhatsApp (otvorí sa na novej karte)",
+    "privacyPolicy": "Ochrana súkromia",
+    "termsOfService": "Podmienky používania",
+    "location": "Nové Dillí, India",
+    "copyright": "SoulfulI · SOULFULL Collective LLP. Všetky práva vyhradené.",
+    "journeyTagline": "Myseľ + Srdce + Duch → Jedna cesta"
+  },
+  "newsletter": {
+    "inputLabel": "E-mailová adresa pre odber Tichého spravodaja",
+    "placeholder": "Zadajte svoju e-mailovú adresu",
+    "submitAria": "Prihlásiť sa na odber noviniek",
+    "success": "Ste prihlásení na odber nášho tichého spravodaja.",
+    "invalidEmail": "Zadajte prosím platnú e-mailovú adresu",
+    "unablePrefix": "Momentálne sa nepodarilo prihlásiť na odber. Môžete nám napísať na",
+    "networkErrorPrefix": "Chyba siete pri prihlasovaní. Skúste to znova alebo napíšte na"
+  }
+}

@@ -13,6 +13,7 @@ import Textarea from '@/components/ui/Textarea';
 import Select from '@/components/ui/Select';
 import Button from '@/components/ui/Button';
 import { CheckCircle2, AlertCircle } from 'lucide-react';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 function resolvePathway(param: string | null): ContactFormData['pathway'] {
   if (
@@ -25,6 +26,10 @@ function resolvePathway(param: string | null): ContactFormData['pathway'] {
 }
 
 export function ContactForm() {
+  const { t } = useLanguage();
+  const f = t.forms.contact;
+  const v = t.forms.common.validation;
+
   const searchParams = useSearchParams();
   const urlPathway = resolvePathway(
     searchParams.get('program') || searchParams.get('pathway')
@@ -66,6 +71,21 @@ export function ContactForm() {
     }
   };
 
+  const mapContactFieldError = (field: keyof ContactFormData, fallback: string) => {
+    switch (field) {
+      case 'name':
+        return v.name;
+      case 'email':
+        return v.email;
+      case 'phone':
+        return v.phone;
+      case 'message':
+        return v.message;
+      default:
+        return fallback;
+    }
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (isSubmitting) return;
@@ -76,8 +96,9 @@ export function ContactForm() {
     if (!result.success) {
       const fieldErrors: Partial<Record<keyof ContactFormData, string>> = {};
       result.error.issues.forEach((issue) => {
-        if (issue.path[0] && !fieldErrors[issue.path[0] as keyof ContactFormData]) {
-          fieldErrors[issue.path[0] as keyof ContactFormData] = issue.message;
+        const key = issue.path[0] as keyof ContactFormData | undefined;
+        if (key && !fieldErrors[key]) {
+          fieldErrors[key] = mapContactFieldError(key, issue.message);
         }
       });
       setErrors(fieldErrors);
@@ -108,7 +129,7 @@ export function ContactForm() {
         }
         setSubmitError(
           payload?.error ||
-            `We could not send your message right now. Please email ${OFFICIAL_EMAIL} directly.`
+            `${f.submitErrorFallback} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
         );
         return;
       }
@@ -116,7 +137,7 @@ export function ContactForm() {
       setIsSubmitted(true);
     } catch {
       setSubmitError(
-        `A network error prevented your dispatch from sending. Please check your connection or email ${OFFICIAL_EMAIL} directly.`
+        `${f.networkError} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
       );
     } finally {
       setIsSubmitting(false);
@@ -133,10 +154,10 @@ export function ContactForm() {
           <CheckCircle2 className="w-6 h-6 text-forest" />
         </div>
         <h3 className="font-serif text-headline-md text-primary font-normal">
-          Your dispatch has been received.
+          {f.successTitle}
         </h3>
         <p className="font-sans text-body-md text-on-surface-variant max-w-md mx-auto leading-relaxed">
-          Thank you for reaching out with intentional care. A member of our team will respond personally within two business days.
+          {f.successBody}
         </p>
         <div className="pt-4">
           <Button
@@ -153,7 +174,7 @@ export function ContactForm() {
               });
             }}
           >
-            Send another dispatch
+            {f.sendAnother}
           </Button>
         </div>
       </div>
@@ -185,7 +206,7 @@ export function ContactForm() {
               href={`mailto:${OFFICIAL_EMAIL}`}
               className="inline-block font-semibold underline underline-offset-2 hover:opacity-80"
             >
-              Email {OFFICIAL_EMAIL}
+              {t.forms.common.emailLinkPrefix} {OFFICIAL_EMAIL}
             </a>
           </div>
         </div>
@@ -195,10 +216,10 @@ export function ContactForm() {
         <Input
           id="name"
           name="name"
-          label="Full Name"
+          label={f.nameLabel}
           required
           autoComplete="name"
-          placeholder="Your full name"
+          placeholder={f.namePlaceholder}
           value={formData.name}
           onChange={handleChange}
           error={errors.name}
@@ -207,10 +228,10 @@ export function ContactForm() {
           id="email"
           name="email"
           type="email"
-          label="Preferred Email"
+          label={f.emailLabel}
           required
           autoComplete="email"
-          placeholder="you@example.com"
+          placeholder={f.emailPlaceholder}
           value={formData.email}
           onChange={handleChange}
           error={errors.email}
@@ -222,9 +243,9 @@ export function ContactForm() {
           id="phone"
           name="phone"
           type="tel"
-          label="Phone / WhatsApp (Optional)"
+          label={f.phoneLabel}
           autoComplete="tel"
-          placeholder="Include country code"
+          placeholder={f.phonePlaceholder}
           value={formData.phone || ''}
           onChange={handleChange}
           error={errors.phone}
@@ -232,18 +253,18 @@ export function ContactForm() {
         <Select
           id="pathway"
           name="pathway"
-          label="I'm Interested In"
+          label={f.pathwayLabel}
           required
           value={formData.pathway}
           onChange={handleChange}
           error={errors.pathway}
           options={[
-            { value: 'general', label: 'General Inquiry & Connection' },
-            { value: 'eq-audit', label: 'EQ Audit & Results Consultation' },
-            { value: 'quiet-bloom', label: 'Quiet Bloom Himalayan Retreat' },
-            { value: 'schools', label: 'Schools & Colleges Curriculum' },
-            { value: 'organisations', label: 'Corporate Training & Leadership Engagement' },
-            { value: 'community', label: 'Community & Upcoming Experiences' },
+            { value: 'general', label: f.pathways.general },
+            { value: 'eq-audit', label: f.pathways['eq-audit'] },
+            { value: 'quiet-bloom', label: f.pathways['quiet-bloom'] },
+            { value: 'schools', label: f.pathways.schools },
+            { value: 'organisations', label: f.pathways.organisations },
+            { value: 'community', label: f.pathways.community },
           ]}
         />
       </div>
@@ -251,10 +272,10 @@ export function ContactForm() {
       <Textarea
         id="message"
         name="message"
-        label="Message / Intent"
+        label={f.messageLabel}
         required
         rows={5}
-        placeholder="Please share a few words about what you are seeking or where you are in your journey..."
+        placeholder={f.messagePlaceholder}
         value={formData.message}
         onChange={handleChange}
         error={errors.message}
@@ -268,7 +289,7 @@ export function ContactForm() {
           className="w-full sm:w-auto min-w-[200px] rounded-lg"
           disabled={isSubmitting}
         >
-          {isSubmitting ? 'Sending Dispatch...' : 'Send Message'}
+          {isSubmitting ? f.sendingBtn : f.sendBtn}
         </Button>
       </div>
     </form>

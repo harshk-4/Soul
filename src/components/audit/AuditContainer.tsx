@@ -18,18 +18,11 @@ import {
   Loader2,
   Mail,
 } from 'lucide-react';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 type AuditStep = 'intro' | 'questions' | 'email_optional' | 'results';
 
 const STORAGE_KEY = 'soulfuli_eq_audit_progress_v1';
-
-const ratingLabels = [
-  { value: 1, label: 'Rarely', description: 'Infrequently or almost never' },
-  { value: 2, label: 'Occasionally', description: 'When explicitly prompted' },
-  { value: 3, label: 'Sometimes', description: 'About half the time' },
-  { value: 4, label: 'Often', description: 'In most normal situations' },
-  { value: 5, label: 'Consistently', description: 'A deeply habitual practice' },
-];
 
 interface StoredAuditState {
   step: AuditStep;
@@ -94,6 +87,9 @@ function loadStoredState(): Partial<StoredAuditState> | null {
 }
 
 export function AuditContainer() {
+  const { locale, t } = useLanguage();
+  const auditUi = t.audit.ui;
+
   const [step, setStep] = useState<AuditStep>('intro');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -227,10 +223,7 @@ export function AuditContainer() {
     if (trimmedEmail) {
       const parsedEmail = newsletterSchema.safeParse({ email: trimmedEmail });
       if (!parsedEmail.success) {
-        setEmailError(
-          parsedEmail.error.issues[0]?.message ||
-            'Please enter a valid email address or continue without email.'
-        );
+        setEmailError(auditUi.emailInvalid);
         return;
       }
     }
@@ -255,10 +248,7 @@ export function AuditContainer() {
       } | null;
 
       if (!response.ok || !payload?.ok || !payload.result) {
-        setSubmitError(
-          payload?.error ||
-            'We could not calculate your Inner Map right now. Please try again.'
-        );
+        setSubmitError(payload?.error || auditUi.calculateError);
         return;
       }
 
@@ -266,9 +256,7 @@ export function AuditContainer() {
       setEmailNote(payload.emailNote ?? null);
       setStep('results');
     } catch {
-      setSubmitError(
-        'A network interruption occurred while generating your Inner Map. Your 48 answers are safely preserved—please try again.'
-      );
+      setSubmitError(auditUi.networkError);
     } finally {
       setIsSubmitting(false);
     }
@@ -299,37 +287,40 @@ export function AuditContainer() {
       <div className="max-w-3xl mx-auto space-y-10 py-8">
         <div className="text-center space-y-4">
           <Badge variant="sage" dot>
-            48 Questions · 6 Dimensions · 15–20 Minutes
+            {auditUi.introBadge}
           </Badge>
           <h1 className="font-serif text-headline-lg lg:text-display-lg text-primary tracking-tight font-normal leading-[1.12]">
-            A mirror, not a verdict.
+            {auditUi.introTitle}
           </h1>
           <p className="font-sans text-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
-            This audit is not an evaluation of your intelligence or a clinical test. It is a quiet space to observe how you perceive emotion, navigate friction, and relate to others.
+            {auditUi.introSubtitle}
           </p>
         </div>
 
         {/* 6 Dimensions Overview Grid */}
         <div className="bg-surface-alt border border-border-alt rounded-xl p-6 lg:p-8 space-y-6">
           <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-secondary block">
-            The Six Dimensions Mapped
+            {auditUi.dimensionsHeading}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            {Object.values(dimensionsMap).map((dim, i) => (
-              <div key={dim.id} className="space-y-1">
-                <div className="flex items-center gap-2">
-                  <span className="font-serif text-sm text-secondary select-none font-medium">
-                    0{i + 1}
-                  </span>
-                  <h3 className="font-sans text-sm font-semibold text-primary">
-                    {dim.name}
-                  </h3>
+            {Object.values(dimensionsMap).map((dim, i) => {
+              const localizedDim = t.audit.dimensions[dim.id];
+              return (
+                <div key={dim.id} className="space-y-1">
+                  <div className="flex items-center gap-2">
+                    <span className="font-serif text-sm text-secondary select-none font-medium">
+                      0{i + 1}
+                    </span>
+                    <h3 className="font-sans text-sm font-semibold text-primary">
+                      {localizedDim?.name ?? dim.name}
+                    </h3>
+                  </div>
+                  <p className="font-sans text-xs text-on-surface-variant leading-relaxed pl-5">
+                    {localizedDim?.description ?? dim.description}
+                  </p>
                 </div>
-                <p className="font-sans text-xs text-on-surface-variant leading-relaxed pl-5">
-                  {dim.description}
-                </p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
 
@@ -343,7 +334,7 @@ export function AuditContainer() {
                   className="w-full sm:w-auto rounded-full px-8"
                   onClick={() => setStep('questions')}
                 >
-                  Continue Reflection ({answeredCount}/48)
+                  {auditUi.continueReflection} ({answeredCount}/48)
                 </Button>
                 <Button
                   size="lg"
@@ -351,7 +342,7 @@ export function AuditContainer() {
                   className="w-full sm:w-auto rounded-full px-8"
                   onClick={handleReset}
                 >
-                  Start Fresh
+                  {auditUi.startFresh}
                 </Button>
               </>
             ) : (
@@ -361,12 +352,12 @@ export function AuditContainer() {
                 className="w-full sm:w-auto rounded-full px-8"
                 onClick={() => setStep('questions')}
               >
-                Begin Reflection
+                {auditUi.beginReflection}
               </Button>
             )}
           </div>
           <p className="text-xs text-outline text-center">
-            Your progress is saved locally in your browser and scored confidentially on our server.
+            {auditUi.localNote}
           </p>
         </div>
       </div>
@@ -379,22 +370,31 @@ export function AuditContainer() {
       return (
         <div className="max-w-xl mx-auto py-16 text-center space-y-6">
           <h1 className="font-serif text-headline-lg text-primary font-normal">
-            Reflection sequence reset needed
+            {auditUi.resetTitle}
           </h1>
           <p className="font-sans text-body-md text-on-surface-variant">
-            We encountered an unexpected question position. Your saved answers can be cleared to begin calmly again.
+            {auditUi.resetDescription}
           </p>
           <Button variant="primary" size="lg" onClick={handleReset}>
-            Return to Beginning
+            {auditUi.resetButton}
           </Button>
         </div>
       );
     }
 
+    const localizedDim = t.audit.dimensions[currentDimension.id];
+    const localizedQuestion =
+      t.audit.questions[
+        String(currentQuestion.id) as keyof typeof t.audit.questions
+      ];
+    const questionText = localizedQuestion?.text ?? currentQuestion.text;
+    const reflectionPrompt =
+      localizedQuestion?.reflectionPrompt ?? currentQuestion.reflectionPrompt;
+
     return (
       <div className="max-w-2xl mx-auto space-y-8 py-4">
         <h1 className="sr-only">
-          The EQ Audit — Question {safeIndex + 1} of {auditQuestions.length}
+          {auditUi.srHeadingPrefix} {safeIndex + 1} {auditUi.of} {auditQuestions.length}
         </h1>
 
         {/* Progress Bar Header */}
@@ -408,20 +408,21 @@ export function AuditContainer() {
         <div className="bg-surface-alt border border-border-alt rounded-xl p-6 lg:p-10 space-y-8 shadow-sm">
           <div className="space-y-3">
             <span className="font-sans text-xs uppercase tracking-widest text-secondary font-semibold block">
-              Dimension {Math.floor(safeIndex / 8) + 1} of 6 · {currentDimension.name}
+              {auditUi.dimensionLabel} {Math.floor(safeIndex / 8) + 1} {auditUi.of} 6 ·{' '}
+              {localizedDim?.name ?? currentDimension.name}
             </span>
             <h2 className="font-serif text-2xl lg:text-[28px] lg:leading-[38px] text-primary font-normal">
-              {currentQuestion.text}
+              {questionText}
             </h2>
           </div>
 
           {/* 5-Choice Scale Buttons */}
-          <div className="space-y-3" role="radiogroup" aria-label={currentQuestion.text}>
+          <div className="space-y-3" role="radiogroup" aria-label={questionText}>
             <span className="text-xs font-sans text-outline block mb-1">
-              Select how accurately this reflects your lived habit:
+              {auditUi.selectHabitPrompt}
             </span>
             <div className="grid grid-cols-1 sm:grid-cols-5 gap-2.5">
-              {ratingLabels.map((rate) => {
+              {t.audit.ratingLabels.map((rate) => {
                 const isSelected = currentAnswer === rate.value;
                 return (
                   <button
@@ -449,9 +450,9 @@ export function AuditContainer() {
           {/* Reflection Prompt Inset */}
           <div className="bg-surface-alt p-4 rounded-lg border-l-2 border-tertiary text-xs font-sans text-on-surface-variant leading-relaxed">
             <span className="font-semibold text-primary block mb-0.5">
-              Gentle Reflection:
+              {auditUi.gentleReflection}
             </span>
-            {currentQuestion.reflectionPrompt}
+            {reflectionPrompt}
           </div>
         </div>
 
@@ -464,7 +465,7 @@ export function AuditContainer() {
             className="inline-flex items-center gap-2 text-sm font-sans text-on-surface-variant hover:text-primary disabled:opacity-30 disabled:pointer-events-none transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-1 py-1"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Previous Question</span>
+            <span>{auditUi.previousQuestion}</span>
           </button>
 
           <span className="text-xs text-on-surface-variant">
@@ -479,14 +480,14 @@ export function AuditContainer() {
             >
               <span>
                 {safeIndex === auditQuestions.length - 1
-                  ? 'Complete Audit'
-                  : 'Next'}
+                  ? auditUi.completeAudit
+                  : auditUi.next}
               </span>
               <ArrowRight className="w-4 h-4" />
             </button>
           ) : (
             <span className="text-xs text-outline italic">
-              Select an option above
+              {auditUi.selectOptionAbove}
             </span>
           )}
         </div>
@@ -503,10 +504,10 @@ export function AuditContainer() {
         </div>
         <div className="space-y-3">
           <h1 className="font-serif text-headline-lg text-primary font-normal">
-            Your Inner Map is ready.
+            {auditUi.emailTitle}
           </h1>
           <p className="font-sans text-body-md text-on-surface-variant leading-relaxed">
-            Would you like a copy of your six-dimension results and reflection prompts delivered to your email? (Completely optional).
+            {auditUi.emailSubtitle}
           </p>
         </div>
 
@@ -541,7 +542,7 @@ export function AuditContainer() {
               htmlFor="audit-email"
               className="block font-sans text-label-md uppercase tracking-wider text-on-surface-variant"
             >
-              Email Address (Optional)
+              {auditUi.emailLabel}
             </label>
             <input
               id="audit-email"
@@ -551,7 +552,7 @@ export function AuditContainer() {
                 setEmail(e.target.value);
                 if (emailError) setEmailError(null);
               }}
-              placeholder="Enter your email address"
+              placeholder={auditUi.emailPlaceholder}
               aria-invalid={emailError ? true : undefined}
               aria-describedby={emailError ? 'audit-email-error' : undefined}
               className="w-full bg-surface px-4 py-3 rounded border border-border-alt text-on-surface font-sans text-sm focus:outline-none focus:border-primary"
@@ -573,10 +574,10 @@ export function AuditContainer() {
             {isSubmitting ? (
               <>
                 <Loader2 className="w-4 h-4 animate-spin" />
-                <span>Calculating Inner Map...</span>
+                <span>{auditUi.calculatingBtn}</span>
               </>
             ) : (
-              <span>Reveal My Inner Map</span>
+              <span>{auditUi.revealBtn}</span>
             )}
           </Button>
 
@@ -586,7 +587,7 @@ export function AuditContainer() {
             onClick={() => handleFinishAudit({ skipEmail: true })}
             className="text-xs font-sans text-on-surface-variant hover:text-primary underline underline-offset-4 decoration-outline-variant block mx-auto pt-1 disabled:opacity-50"
           >
-            Skip and view results now
+            {auditUi.skipEmailBtn}
           </button>
 
           <button
@@ -596,7 +597,7 @@ export function AuditContainer() {
             className="text-xs font-sans text-on-surface-variant hover:text-primary inline-flex items-center justify-center gap-1.5 w-full pt-1"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Review Questions</span>
+            <span>{auditUi.reviewQuestionsBtn}</span>
           </button>
         </form>
       </div>
@@ -605,18 +606,38 @@ export function AuditContainer() {
 
   // STEP 4: RESULTS & INNER MAP STATE
   if (step === 'results' && result) {
+    const dateLocale = locale === 'ru' ? 'ru-RU' : locale === 'sk' ? 'sk-SK' : 'en-US';
+    const overallNarrative =
+      result.overallScore >= 75
+        ? t.audit.narratives.high
+        : result.overallScore < 50
+          ? t.audit.narratives.low
+          : t.audit.narratives.mid;
+
+    const strongestLocalized =
+      t.audit.dimensions[result.strongestDimension.dimensionId];
+    const growthLocalized =
+      t.audit.dimensions[result.growthDimension.dimensionId];
+
+    const isQuietBloomPathway =
+      result.growthDimension.dimensionId === 'emotional_regulation' ||
+      result.growthDimension.dimensionId === 'emotional_awareness';
+    const pathway = isQuietBloomPathway
+      ? t.audit.pathways.quietBloom
+      : t.audit.pathways.community;
+
     return (
       <div className="max-w-4xl mx-auto space-y-12 py-8 animate-in fade-in-50 duration-500">
         {/* Results Header */}
         <div className="text-center space-y-4">
           <Badge variant="sage" dot>
-            Completed Reflection · {new Date(result.completedAt).toLocaleDateString()}
+            {auditUi.completedReflection} · {new Date(result.completedAt).toLocaleDateString(dateLocale)}
           </Badge>
           <h1 className="font-serif text-headline-lg lg:text-display-lg text-primary tracking-tight font-normal leading-[1.12]">
-            Your Inner Map
+            {auditUi.yourInnerMap}
           </h1>
           <p className="font-sans text-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
-            {result.overallNarrative}
+            {overallNarrative}
           </p>
           {emailNote && (
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-alt border border-border-alt text-xs font-sans text-on-surface-variant">
@@ -635,35 +656,35 @@ export function AuditContainer() {
           <div className="lg:col-span-5 space-y-6">
             <div className="p-5 bg-surface rounded-xl space-y-2 border border-border-alt">
               <span className="font-sans text-xs uppercase tracking-wider text-secondary font-semibold block">
-                Primary Strength
+                {auditUi.primaryStrength}
               </span>
               <div className="flex items-center justify-between gap-2">
                 <h2 className="font-serif text-xl text-primary font-normal">
-                  {result.strongestDimension.info.name}
+                  {strongestLocalized?.name ?? result.strongestDimension.info.name}
                 </h2>
                 <span className="font-sans text-sm font-bold text-forest shrink-0">
                   {result.strongestDimension.percentage}%
                 </span>
               </div>
               <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
-                {result.strongestDimension.info.description}
+                {strongestLocalized?.description ?? result.strongestDimension.info.description}
               </p>
             </div>
 
             <div className="p-5 bg-surface rounded-xl space-y-2 border border-border-alt">
               <span className="font-sans text-xs uppercase tracking-wider text-on-tertiary-fixed-variant font-semibold block">
-                Primary Growth Pathway
+                {auditUi.primaryGrowthPathway}
               </span>
               <div className="flex items-center justify-between gap-2">
                 <h2 className="font-serif text-xl text-primary font-normal">
-                  {result.growthDimension.info.name}
+                  {growthLocalized?.name ?? result.growthDimension.info.name}
                 </h2>
                 <span className="font-sans text-sm font-bold text-on-tertiary-fixed-variant shrink-0">
                   {result.growthDimension.percentage}%
                 </span>
               </div>
               <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
-                {result.growthDimension.info.growthPrompt}
+                {growthLocalized?.growthPrompt ?? result.growthDimension.info.growthPrompt}
               </p>
             </div>
           </div>
@@ -673,50 +694,54 @@ export function AuditContainer() {
         <div className="space-y-6">
           <div className="space-y-1">
             <span className="font-sans text-xs uppercase tracking-widest text-secondary font-semibold">
-              Dimension Analysis
+              {auditUi.dimensionAnalysis}
             </span>
             <h2 className="font-serif text-headline-md text-primary font-normal">
-              Breakdown across the six capacities
+              {auditUi.breakdownTitle}
             </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {result.dimensionScores.map((item) => (
-              <div
-                key={item.dimensionId}
-                className="bg-surface-alt border border-border-alt rounded-xl p-5 space-y-4 flex flex-col justify-between"
-              >
-                <div className="space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className="font-sans text-xs font-semibold uppercase tracking-wider text-secondary">
-                      {item.level}
-                    </span>
-                    <span className="font-serif text-lg text-primary font-normal">
-                      {item.percentage}%
-                    </span>
+            {result.dimensionScores.map((item) => {
+              const dimLocalized = t.audit.dimensions[item.dimensionId];
+              const levelLabel = t.audit.levels[item.level] ?? item.level;
+              return (
+                <div
+                  key={item.dimensionId}
+                  className="bg-surface-alt border border-border-alt rounded-xl p-5 space-y-4 flex flex-col justify-between"
+                >
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between">
+                      <span className="font-sans text-xs font-semibold uppercase tracking-wider text-secondary">
+                        {levelLabel}
+                      </span>
+                      <span className="font-serif text-lg text-primary font-normal">
+                        {item.percentage}%
+                      </span>
+                    </div>
+                    <h3 className="font-serif text-headline-sm text-primary font-normal">
+                      {dimLocalized?.name ?? item.info.name}
+                    </h3>
+                    <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
+                      {dimLocalized?.description ?? item.info.description}
+                    </p>
                   </div>
-                  <h3 className="font-serif text-headline-sm text-primary font-normal">
-                    {item.info.name}
-                  </h3>
-                  <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
-                    {item.info.description}
-                  </p>
-                </div>
 
-                <div className="space-y-2 pt-3 border-t border-border-alt/60">
-                  {/* Hairline Bar */}
-                  <div className="w-full h-1 bg-border-alt rounded-full overflow-hidden">
-                    <div
-                      className="h-full bg-primary"
-                      style={{ width: `${item.percentage}%` }}
-                    />
+                  <div className="space-y-2 pt-3 border-t border-border-alt/60">
+                    {/* Hairline Bar */}
+                    <div className="w-full h-1 bg-border-alt rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-primary"
+                        style={{ width: `${item.percentage}%` }}
+                      />
+                    </div>
+                    <p className="font-sans text-[11px] text-outline italic">
+                      {dimLocalized?.reflectionFocus ?? item.reflection}
+                    </p>
                   </div>
-                  <p className="font-sans text-[11px] text-outline italic">
-                    {item.reflection}
-                  </p>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
 
@@ -724,16 +749,16 @@ export function AuditContainer() {
         <div className="bg-primary text-surface-bright rounded-2xl p-8 lg:p-12 space-y-6">
           <div className="flex items-center gap-3">
             <Badge variant="terracotta" dot>
-              Recommended Pathway
+              {auditUi.recommendedPathwayBadge}
             </Badge>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-3">
               <h2 className="font-serif text-headline-lg text-surface-bright font-normal leading-tight">
-                {result.recommendedPathway.title}
+                {pathway.title}
               </h2>
               <p className="font-sans text-body-md text-surface-container leading-relaxed">
-                {result.recommendedPathway.description}
+                {pathway.description}
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
@@ -743,7 +768,7 @@ export function AuditContainer() {
                 size="lg"
                 className="w-full text-center"
               >
-                Explore {result.recommendedPathway.title}
+                {auditUi.explorePrefix}{pathway.title}
               </Button>
               <button
                 type="button"
@@ -751,7 +776,7 @@ export function AuditContainer() {
                 className="inline-flex items-center justify-center gap-2 text-xs font-sans text-surface-container-high/80 hover:text-surface-bright transition-colors py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-fixed rounded"
               >
                 <RotateCcw className="w-3.5 h-3.5" />
-                <span>Retake the EQ Audit</span>
+                <span>{auditUi.retakeBtn}</span>
               </button>
             </div>
           </div>

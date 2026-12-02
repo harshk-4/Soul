@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import { cn } from '@/lib/utils';
 import Button from '@/components/ui/Button';
@@ -7,6 +9,7 @@ import {
   ImageHeading,
   ImageParagraph,
 } from '@/components/shared/ImageSection';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export interface ClosingCTAProps {
   eyebrow?: string;
@@ -22,17 +25,26 @@ export interface ClosingCTAProps {
 }
 
 export function ClosingCTA({
-  eyebrow = 'The Blooming Continues',
-  title = 'What might change first?',
-  description = 'Personal transformation does not happen by accumulating information. It begins when you pause, listen to your inner world, and choose to live intentionally.',
-  primaryCtaText = 'Take the EQ Audit',
+  eyebrow,
+  title,
+  description,
+  primaryCtaText,
   primaryCtaHref = '/eq-audit',
-  secondaryCtaText = 'Explore Our Story',
+  secondaryCtaText,
   secondaryCtaHref = '/our-story',
   bgImage,
   bgImageAlt = '',
   className,
 }: ClosingCTAProps) {
+  const { t } = useLanguage();
+  const resolvedEyebrow = eyebrow ?? t.shared.closingCta.eyebrow;
+  const resolvedTitle = title ?? t.shared.closingCta.title;
+  const resolvedDescription = description ?? t.shared.closingCta.description;
+  const resolvedPrimaryText =
+    primaryCtaText ?? t.shared.closingCta.primaryCtaText;
+  const resolvedSecondaryText =
+    secondaryCtaText ?? t.shared.closingCta.secondaryCtaText;
+
   if (bgImage) {
     return (
       <ImageSection
@@ -44,20 +56,20 @@ export function ClosingCTA({
       >
         <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16 text-center text-white">
           <div className="max-w-2xl mx-auto space-y-6 flex flex-col items-center text-white">
-            <ImageEyebrow>{eyebrow}</ImageEyebrow>
+            <ImageEyebrow>{resolvedEyebrow}</ImageEyebrow>
             <ImageHeading as="h2" className="text-headline-lg lg:text-display-lg leading-[1.15]">
-              {title}
+              {resolvedTitle}
             </ImageHeading>
             <ImageParagraph className="mx-auto text-center">
-              {description}
+              {resolvedDescription}
             </ImageParagraph>
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3 sm:gap-4 w-full">
               <Button href={primaryCtaHref} variant="ivory" size="lg" className="w-full sm:w-auto rounded-full">
-                {primaryCtaText}
+                {resolvedPrimaryText}
               </Button>
-              {secondaryCtaText && secondaryCtaHref && (
+              {resolvedSecondaryText && secondaryCtaHref && (
                 <Button href={secondaryCtaHref} variant="whiteOutline" size="lg" className="w-full sm:w-auto rounded-full">
-                  {secondaryCtaText}
+                  {resolvedSecondaryText}
                 </Button>
               )}
             </div>
@@ -72,21 +84,21 @@ export function ClosingCTA({
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16 text-center">
         <div className="max-w-2xl mx-auto space-y-6">
           <span className="font-sans text-label-sm uppercase tracking-widest text-secondary font-semibold block">
-            {eyebrow}
+            {resolvedEyebrow}
           </span>
           <h2 className="font-serif text-[28px] sm:text-[36px] lg:text-display-lg text-primary tracking-tight font-normal leading-[1.15]">
-            {title}
+            {resolvedTitle}
           </h2>
           <p className="font-sans text-body-lg text-on-surface-variant leading-relaxed">
-            {description}
+            {resolvedDescription}
           </p>
           <div className="pt-4 flex flex-wrap items-center justify-center gap-3 sm:gap-4 w-full">
             <Button href={primaryCtaHref} variant="primary" size="lg" className="w-full sm:w-auto rounded-full">
-              {primaryCtaText}
+              {resolvedPrimaryText}
             </Button>
-            {secondaryCtaText && secondaryCtaHref && (
+            {resolvedSecondaryText && secondaryCtaHref && (
               <Button href={secondaryCtaHref} variant="secondary" size="lg" className="w-full sm:w-auto rounded-full">
-                {secondaryCtaText}
+                {resolvedSecondaryText}
               </Button>
             )}
           </div>

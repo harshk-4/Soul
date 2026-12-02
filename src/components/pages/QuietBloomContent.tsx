@@ -1,0 +1,225 @@
+'use client';
+
+import React from 'react';
+import SectionHeading from '@/components/shared/SectionHeading';
+import Badge from '@/components/ui/Badge';
+import Button from '@/components/ui/Button';
+import QuietBloomRegistrationForm from '@/components/forms/QuietBloomRegistrationForm';
+import QuietBloomWhatsAppSection from '@/components/sections/QuietBloomWhatsAppSection';
+import { Feather, Clock, MapPin, Users, Calendar, Download, ArrowDown } from 'lucide-react';
+import {
+  ImageSection,
+  ImageEyebrow,
+  ImageHeading,
+} from '@/components/shared/ImageSection';
+import { RETREAT_BROCHURE_URL } from '@/lib/seo/metadata';
+import { useLanguage } from '@/components/providers/LanguageProvider';
+
+export function QuietBloomContent() {
+  const { t } = useLanguage();
+  const q = t.quietBloomPage;
+  const highlightIcons = [MapPin, Users, Clock, Feather];
+
+  return (
+    <div className="w-full flex flex-col items-center">
+      {/* SECTION 1: CINEMATIC PANORAMIC HERO */}
+      <ImageSection
+        src="/image/mount.jpeg"
+        alt={q.hero.imageAlt}
+        objectPosition="center 45%"
+        overlayVariant="mountain-dawn"
+        enableSubtleZoom={true}
+        blendEdges={true}
+        priority
+        className="min-h-[85vh] sm:min-h-[90vh] flex items-end justify-start -mt-20 pt-20 sm:pt-24"
+        containerClassName="w-full max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16 pb-16 sm:pb-20 lg:pb-28 pt-28 sm:pt-36"
+      >
+        <div className="max-w-3xl space-y-5 sm:space-y-6 text-white">
+          <ImageEyebrow className="text-white">
+            {q.hero.eyebrow}
+          </ImageEyebrow>
+
+          <div className="inline-flex flex-wrap items-center gap-2 rounded-2xl sm:rounded-full bg-white/15 backdrop-blur-md border border-white/25 px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-sans font-medium text-[#FDFBF7] shadow-sm">
+            <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-tertiary-fixed shrink-0" aria-hidden="true" />
+            <span>{q.hero.datesPill}</span>
+          </div>
+
+          <ImageHeading as="h1" className="text-[32px] leading-[38px] sm:text-[48px] sm:leading-[54px] lg:text-[66px] lg:leading-[74px]">
+            {q.hero.title}
+          </ImageHeading>
+
+          <p className="font-serif text-lg sm:text-quote-lg text-white font-normal max-w-xl leading-relaxed italic editorial-shadow">
+            {q.hero.subtitle}
+          </p>
+
+          <div className="pt-3 sm:pt-4 flex flex-wrap items-center gap-3 sm:gap-4 w-full sm:w-auto">
+            <Button href="#apply" variant="ivory" size="lg" className="w-full sm:w-auto rounded-full shadow-xl hover:shadow-2xl transition-all text-center">
+              {q.hero.registerCta}
+            </Button>
+            <a
+              href={RETREAT_BROCHURE_URL}
+              download="Soulfuli-Quiet-Bloom-Retreat-Brochure.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 text-[14px] sm:text-[15px] font-medium rounded-full bg-transparent text-white border border-white/60 hover:bg-white/15 hover:border-white backdrop-blur-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
+            >
+              <Download className="w-4 h-4" aria-hidden="true" />
+              <span>{q.hero.brochureCta}</span>
+            </a>
+          </div>
+        </div>
+      </ImageSection>
+
+      {/* SECTION 1.5: FEBRUARY 2027 RETREAT ANNOUNCEMENT */}
+      <section
+        aria-labelledby="retreat-announcement-heading"
+        className="w-full py-12 sm:py-16 lg:py-24 bg-surface-alt-gradient border-b border-border-alt"
+      >
+        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div className="rounded-2xl bg-surface border border-border-alt shadow-sm p-6 sm:p-8 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="lg:col-span-7 space-y-4 sm:space-y-5">
+              <Badge variant="terracotta" dot>
+                {q.announcement.badge}
+              </Badge>
+
+              <h2
+                id="retreat-announcement-heading"
+                className="font-serif text-[26px] sm:text-[34px] lg:text-display-md text-primary font-normal leading-tight"
+              >
+                {q.announcement.title}
+              </h2>
+
+              <div className="inline-flex items-center gap-2.5 rounded-xl bg-surface-alt border border-border-alt px-3.5 py-2.5 sm:px-4 sm:py-3 text-primary font-sans text-xs sm:text-base font-semibold">
+                <Calendar className="w-4 h-4 sm:w-5 sm:h-5 text-secondary shrink-0" aria-hidden="true" />
+                <span>{q.announcement.datesLabel}</span>
+              </div>
+
+              <p className="font-sans text-body-sm sm:text-body-md text-on-surface-variant leading-relaxed max-w-2xl">
+                {q.announcement.description}
+              </p>
+            </div>
+
+            <div className="lg:col-span-5 bg-surface-alt rounded-xl border border-border-alt p-5 sm:p-6 lg:p-8 space-y-5">
+              <div className="space-y-1.5">
+                <span className="font-sans text-xs uppercase tracking-[0.16em] text-secondary font-semibold block">
+                  {q.announcement.boxEyebrow}
+                </span>
+                <p className="font-sans text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                  {q.announcement.boxDescription}
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3">
+                <Button href="#apply" variant="terracotta" size="lg" className="w-full rounded-full justify-center gap-2">
+                  <span>{q.announcement.registerCta}</span>
+                  <ArrowDown className="w-4 h-4" aria-hidden="true" />
+                </Button>
+
+                <a
+                  href={RETREAT_BROCHURE_URL}
+                  download="Soulfuli-Quiet-Bloom-Retreat-Brochure.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-full items-center justify-center gap-2 px-6 py-3.5 text-[14px] font-medium rounded-full bg-surface text-primary border border-outline-variant hover:border-primary hover:bg-border-alt/40 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                >
+                  <Download className="w-4 h-4 text-secondary" aria-hidden="true" />
+                  <span>{q.announcement.brochureCta}</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 2: THE INVITATION & PROVOCATION */}
+      <section id="experience" className="w-full py-16 sm:py-20 lg:py-32 bg-surface border-b border-outline-variant/60 scroll-mt-20">
+        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+            <div className="lg:col-span-6 space-y-5 sm:space-y-6">
+              <Badge variant="terracotta" dot>
+                {q.sanctuary.badge}
+              </Badge>
+              <h2 className="font-serif text-[26px] sm:text-[34px] lg:text-display-lg text-primary tracking-tight font-normal leading-tight">
+                {q.sanctuary.title}
+              </h2>
+              <p className="font-sans text-body-md sm:text-body-lg text-on-surface-variant leading-relaxed">
+                {q.sanctuary.description}
+              </p>
+            </div>
+
+            <div className="lg:col-span-6 space-y-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {q.sanctuary.highlights.map((item, idx) => {
+                  const Icon = highlightIcons[idx] ?? MapPin;
+                  return (
+                    <div key={item.title} className="p-5 sm:p-6 rounded-xl bg-surface-alt border border-border-alt space-y-2">
+                      <Icon className="w-5 h-5 text-secondary" />
+                      <h3 className="font-serif text-lg text-primary">{item.title}</h3>
+                      <p className="font-sans text-xs text-on-surface-variant">
+                        {item.description}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3: DAILY RHYTHM */}
+      <section className="w-full py-16 sm:py-20 lg:py-32 bg-surface-alt-gradient border-b border-border-alt">
+        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16 space-y-12 sm:space-y-16">
+          <SectionHeading
+            align="center"
+            eyebrow={q.rhythm.eyebrow}
+            title={q.rhythm.title}
+            subtitle={q.rhythm.subtitle}
+          />
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            {q.rhythm.schedule.map((slot) => (
+              <div key={slot.time} className="bg-surface p-5 sm:p-6 rounded-xl border border-border-alt space-y-3 shadow-sm">
+                <span className="font-sans text-xs font-semibold uppercase tracking-wider text-secondary">
+                  {slot.time}
+                </span>
+                <h3 className="font-serif text-lg text-primary font-normal">{slot.title}</h3>
+                <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
+                  {slot.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 4: APPLICATION & INQUIRY FORM */}
+      <section id="apply" className="w-full py-16 sm:py-20 lg:py-32 bg-surface scroll-mt-20">
+        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div className="max-w-3xl mx-auto space-y-8 sm:space-y-10">
+            <div className="text-center space-y-3">
+              <Badge variant="terracotta" dot>
+                {q.apply.badge}
+              </Badge>
+              <h2 className="font-serif text-[26px] sm:text-[34px] lg:text-display-lg text-primary tracking-tight font-normal">
+                {q.apply.title}
+              </h2>
+              <p className="font-sans text-body-sm sm:text-body-md text-on-surface-variant leading-relaxed">
+                {q.apply.description}
+              </p>
+            </div>
+
+            <div className="w-full bg-surface-alt rounded-2xl border border-border-alt shadow-sm p-6 sm:p-8 lg:p-10">
+              <QuietBloomRegistrationForm />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 5: STAY CONNECTED — WHATSAPP CHANNEL */}
+      <QuietBloomWhatsAppSection />
+    </div>
+  );
+}
+
+export default QuietBloomContent;

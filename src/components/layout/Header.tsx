@@ -8,22 +8,25 @@ import { usePathname } from 'next/navigation';
 import { Menu, Phone } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import Button from '@/components/ui/Button';
+import LanguageSwitcher from '@/components/shared/LanguageSwitcher';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 const MobileNav = dynamic(() => import('@/components/layout/MobileNav'), {
   ssr: false,
 });
 
-const navLinks = [
-  { href: '/our-story', label: 'Our Story' },
-  { href: '/what-we-offer', label: 'What We Offer' },
-  { href: '/what-makes-us-different', label: 'Beyond the Ordinary' },
-  { href: '/community', label: 'Join Our Community' },
-];
-
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const pathname = usePathname();
+  const { t } = useLanguage();
+
+  const navLinks = [
+    { href: '/our-story', label: t.nav.ourStory },
+    { href: '/what-we-offer', label: t.nav.whatWeOffer },
+    { href: '/what-makes-us-different', label: t.nav.beyondTheOrdinary },
+    { href: '/community', label: t.nav.joinOurCommunity },
+  ];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -43,13 +46,13 @@ export function Header() {
             : 'bg-surface/90 backdrop-blur-sm border-b border-outline-variant/50'
         )}
       >
-        <div className="h-16 sm:h-20 max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16 flex items-center justify-between gap-2 sm:gap-6 lg:gap-8">
-          <div className="flex items-center gap-6 xl:gap-10 min-w-0">
+        <div className="h-16 sm:h-20 max-w-[1240px] mx-auto px-3 sm:px-6 lg:px-8 xl:px-16 flex items-center justify-between gap-2 sm:gap-4 lg:gap-6">
+          <div className="flex items-center gap-4 xl:gap-8 min-w-0">
             <Link
               href="/"
               prefetch={true}
-              aria-label="SoulfulI — Home"
-              className="group inline-flex items-center shrink-0 max-w-[110px] sm:max-w-none focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md"
+              aria-label={t.nav.homeAria}
+              className="group inline-flex items-center shrink-0 max-w-[96px] min-[375px]:max-w-[110px] sm:max-w-none focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md"
             >
               <Image
                 src="/images/soulfulli-logo.png"
@@ -59,11 +62,11 @@ export function Header() {
                 priority
                 quality={95}
                 sizes="(max-width: 640px) 105px, (max-width: 1024px) 120px, 130px"
-                className="h-9 sm:h-12 lg:h-[54px] w-auto max-w-[105px] sm:max-w-none object-contain transition-opacity duration-200 group-hover:opacity-90"
+                className="h-8 min-[375px]:h-9 sm:h-12 lg:h-[52px] w-auto max-w-[96px] min-[375px]:max-w-[105px] sm:max-w-none object-contain transition-opacity duration-200 group-hover:opacity-90"
               />
             </Link>
 
-            <nav className="hidden lg:flex items-center gap-7 xl:gap-8 text-[15px] font-sans font-medium text-on-surface-variant whitespace-nowrap">
+            <nav className="hidden lg:flex items-center gap-4 xl:gap-7 text-[13.5px] xl:text-[15px] font-sans font-medium text-on-surface-variant whitespace-nowrap">
               {navLinks.map((link) => {
                 const isActive = pathname === link.href;
                 return (
@@ -85,31 +88,33 @@ export function Header() {
             </nav>
           </div>
 
-          <div className="flex items-center gap-1.5 sm:gap-4 shrink-0">
+          <div className="flex items-center gap-1.5 sm:gap-2.5 lg:gap-3 shrink-0">
             <Button
               href="/eq-audit"
               variant="primary"
-              className="rounded-full px-2.5 sm:px-5 lg:px-6 py-1.5 sm:py-2.5 text-[11px] sm:text-[13px] tracking-wide whitespace-nowrap"
+              className="rounded-full px-2.5 sm:px-4 xl:px-5 py-1.5 sm:py-2 text-[11px] sm:text-[13px] tracking-wide whitespace-nowrap"
             >
-              <span className="hidden min-[360px]:inline">Take the </span>
-              <span>EQ Audit</span>
+              <span className="hidden min-[390px]:inline">{t.nav.takeThePrefix}</span>
+              <span>{t.nav.eqAuditShort}</span>
             </Button>
 
             <Link
               href="/contact"
               prefetch={true}
-              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-primary/25 text-primary text-[13px] font-sans font-medium hover:border-primary hover:bg-primary/5 transition-colors whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-              aria-label="Contact Us"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3 xl:px-3.5 py-2 rounded-full border border-primary/25 text-primary text-[13px] font-sans font-medium hover:border-primary hover:bg-primary/5 transition-colors whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              aria-label={t.nav.contactUs}
             >
-              <Phone className="w-3.5 h-3.5 text-primary" aria-hidden="true" />
-              <span>Contact Us</span>
+              <Phone className="w-3.5 h-3.5 text-primary shrink-0" aria-hidden="true" />
+              <span>{t.nav.contactUs}</span>
             </Link>
+
+            <LanguageSwitcher />
 
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(true)}
               className="lg:hidden p-1.5 sm:p-2 text-on-surface-variant hover:text-primary rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0"
-              aria-label="Open navigation menu"
+              aria-label={t.nav.openMenuAria}
               aria-expanded={isMobileMenuOpen}
               aria-controls="mobile-navigation-drawer"
             >

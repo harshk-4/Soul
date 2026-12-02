@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "title": "SoulfulI – Emotional Intelligence & Holistic Wellbeing",
+    "description": "Discover SoulfulI, a space for emotional intelligence, holistic wellbeing, experiential learning and transformative retreats. Explore workshops, corporate training and the Soulful Intelligence EQ Audit."
+  },
+  "common": {
+    "brandName": "SoulfulI",
+    "languageLabel": "Language",
+    "selectLanguage": "Select language"
+  },
+  "nav": {
+    "homeAria": "SoulfulI — Home",
+    "openMenuAria": "Open navigation menu",
+    "closeMenuAria": "Close navigation menu",
+    "mobileNavAria": "Mobile navigation",
+    "mobileMenuAria": "Mobile menu",
+    "ourStory": "Our Story",
+    "whatWeOffer": "What We Offer",
+    "beyondTheOrdinary": "Beyond the Ordinary",
+    "joinOurCommunity": "Join Our Community",
+    "schoolsColleges": "Schools & Colleges",
+    "corporateTraining": "Corporate Training",
+    "quietBloomRetreat": "Quiet Bloom Retreat",
+    "contactUs": "Contact Us",
+    "takeThePrefix": "Take the ",
+    "eqAuditShort": "EQ Audit",
+    "takeEqAudit": "Take the EQ Audit",
+    "mobileTagline": "Mind · Heart · Spirit"
+  },
+  "hero": {
+    "badge": "An Invitation to Return",
+    "headingStart": "Understand yourself deeply enough to ",
+    "headingItalic": "live differently",
+    "headingEnd": ".",
+    "subtitle": "The space between knowing and becoming. SoulfulI integrates emotional intelligence, holistic wellbeing, mindfulness, and conscious living into one grounded, unhurried journey.",
+    "primaryCta": "Take the EQ Audit",
+    "secondaryCta": "Explore Our Story",
+    "trustMirror": "A mirror, not a verdict",
+    "trustAudit": "Soulful Intelligence EQ Audit · 48 reflective dimensions",
+    "imageAlt": "Quiet Contemplation beside ancient tree",
+    "captionEyebrow": "Quiet Contemplation",
+    "captionQuote": "When the external noise quiets, your real life begins."
+  },
+  "philosophy": {
+    "imageAlt": "Serene person meditating beside calm water at dusk",
+    "eyebrow": "Our Philosophy",
+    "heading": "An Old Idea, Made Practical Again",
+    "leadParagraph": "None of this is new. Traditions far older than the modern wellness industry already understood that the mind, the heart, and the spirit were never separate departments. What has changed is how disconnected our daily lives have become from that understanding.",
+    "paragraph2": "We are not introducing a new philosophy. We are translating an old one into a language that fits a Monday morning, a difficult conversation, a leadership decision, a classroom, a quiet evening alone with your own thoughts.",
+    "paragraph3": "This is what we mean when we say SoulfulI sits at the intersection of Emotional Intelligence, holistic wellbeing, spirituality, and mindfulness. Not separate offerings stacked side by side, but one continuous practice of conscious living—paying attention first to yourself, then to the people around you, then to whatever it is you are here to do."
+  },
+  "offerings": {
+    "badge": "What We Offer",
+    "heading": "Four ways in, depending on where you are and who you are showing up for.",
+    "subtitle": "Explore the practices, experiential workshops, corporate training, and retreats that make up the SoulfulI ecosystem.",
+    "tagline": "Explore • Reflect • Grow",
+    "exploreBadge": "Explore",
+    "viewPathway": "View pathway",
+    "bottomParagraph": "Alongside our experiential workshops for schools & colleges, the Soulful Intelligence EQ Audit, and Quiet Bloom Retreats, we design corporate training programmes, holistic wellbeing journeys, and leadership labs for organisations that want emotional intelligence to become part of how their people actually work together.",
+    "cta": "Explore What We Offer",
+    "items": {
+      "schools-colleges": {
+        "title": "Nurturing Emotionally Intelligent Minds",
+        "tagline": "Experiential Workshops for Schools & Colleges",
+        "imageAlt": "Young Indian peers engaged in warm, thoughtful conversation outdoors in a meadow"
+      },
+      "organisations": {
+        "title": "Corporate Training",
+        "tagline": "Leading with the heart, not just the numbers.",
+        "imageAlt": "Team members participating in a guided corporate wellness and mindfulness training session in a bright office space"
+      },
+      "eq-audit": {
+        "title": "Take the EQ Audit",
+        "tagline": "A mirror, not a verdict.",
+        "imageAlt": "Person standing in calm shallow reflective water beneath a soft twilight sky"
+      },
+      "quiet-bloom": {
+        "title": "Quiet Bloom Retreats",
+        "tagline": "12–17 February 2027 · Slow down without falling behind.",
+        "imageAlt": "Misty green Himalayan hillside village overlooking terraced mountain slopes"
+      }
+    }
+  },
+  "quietBloom": {
+    "badge": "Upcoming Retreat Announcement",
+    "heading": "Quiet Bloom Retreat",
+    "dates": "12 February – 17 February, 2027",
+    "duration": "6 Days / 5 Nights",
+    "location": "Dharamshala, Himachal Pradesh",
+    "cohort": "Intimate 12-Seeker Gathering",
+    "paragraph1": "Quiet Bloom Retreat is a sanctuary for conscious stillness in the serene Himalayan valley of Dharamshala. Designed as an unhurried restorative passage, this gathering brings together mindful movement, guided reflection, and mountain silence.",
+    "paragraph2": "Slow down without falling behind. A space where your nervous system unwinds, habitual mental noise settles, and clarity returns naturally.",
+    "outcomes": [
+      "Deep nervous system restoration in nature",
+      "Guided contemplation & walking silence",
+      "Intimate dialogue circles with fellow seekers",
+      "Space for unhurried journaling & mountain air"
+    ],
+    "registerCta": "Register Now",
+    "brochureCta": "Download Brochure",
+    "detailsCta": "Explore Retreat Details",
+    "imageAlt": "Lush misty green Himalayan hillside village overlooking terraced mountain slopes",
+    "cardEyebrow": "Himalayan Immersion",
+    "cardDates": "12–17 Feb 2027",
+    "cardQuote": "Slow down without falling behind. When the mountain quiets, your real pace begins.",
+    "cardCohort": "Intimate 12-Seeker Cohort",
+    "cardSchedule": "View Schedule"
+  },
+  "beyond": {
+    "badge": "Beyond the Ordinary",
+    "heading": "Beyond the Ordinary",
+    "cta": "Explore Beyond the Ordinary",
+    "paragraph1": "We do not treat spirituality as a mood board, mindfulness as a five-minute app notification, or emotional intelligence as a productivity hack for the workplace.",
+    "paragraph2": "We treat all three as disciplines, practical, learnable, and grounded in real life rather than performance.",
+    "paragraph3": "Every framework we teach has been lived before it was taught. Every practice we offer is meant to be carried home, not left behind in the workshop room."
+  },
+  "community": {
+    "imageAlt": "Buddha statue nestled peacefully within lush forest canopy with sunbeams and misty waterfall",
+    "eyebrow": "Join Our Community",
+    "headingLine1": "Be Part of",
+    "headingLine2": "What Comes Next",
+    "quote": "The gap between where you are and where you can be is not a flaw. It is an invitation.",
+    "paragraph1": "SoulfulI is growing into a community, not just a company. As our tools, experiential workshops, corporate training, and retreats go live, we want the people who believe in this work to be the first to know, the first to join, and eventually, the first to help shape it.",
+    "paragraph2": "So we will leave you with the question we keep asking ourselves. If your mind, your heart, and your spirit were finally allowed to grow in the same direction at the same time, what might change first?",
+    "cta": "Join the Community",
+    "followPrefix": "Follow along on ",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "and": ", and ",
+    "whatsapp": "WhatsApp Channel",
+    "followSuffix": ". Join the community when the doors open.",
+    "instagramAria": "Follow SoulfulI on Instagram",
+    "linkedinAria": "Connect with SoulfulI on LinkedIn",
+    "whatsappAria": "Follow SoulfulI on WhatsApp Channel",
+    "whatsappPendingAria": "WhatsApp Channel — request channel invite via Contact Us"
+  },
+  "footer": {
+    "quote": "The retreat ends. The workshop ends. The audit gives you a score and closes the tab. But the blooming continues.",
+    "dispatchLabel": "The Quiet Dispatch",
+    "followLabel": "Follow & Connect",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "whatsappChannel": "WhatsApp Channel",
+    "pathwaysHeading": "Pathways",
+    "sanctuaryHeading": "Sanctuary",
+    "correspondenceHeading": "Correspondence",
+    "eqAudit": "EQ Audit",
+    "schoolsColleges": "Schools & Colleges",
+    "corporateTraining": "Corporate Training",
+    "quietBloomRetreat": "Quiet Bloom Retreat",
+    "ourStory": "Our Story",
+    "whatWeOffer": "What We Offer",
+    "beyondTheOrdinary": "Beyond the Ordinary",
+    "community": "Community",
+    "contactUs": "Contact Us",
+    "followWhatsApp": "Follow us on WhatsApp",
+    "followWhatsAppAria": "Follow us on WhatsApp (opens in a new tab)",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "location": "New Delhi, India",
+    "copyright": "SoulfulI · SOULFULL Collective LLP. All rights reserved.",
+    "journeyTagline": "Mind + Heart + Spirit → One Journey"
+  },
+  "newsletter": {
+    "inputLabel": "Email address for The Quiet Dispatch newsletter",
+    "placeholder": "Enter your email address",
+    "submitAria": "Subscribe to newsletter",
+    "success": "You are subscribed to our quiet dispatches.",
+    "invalidEmail": "Please enter a valid email address",
+    "unablePrefix": "Unable to subscribe right now. You can reach us at",
+    "networkErrorPrefix": "Network error while subscribing. Please try again or email"
+  }
+}

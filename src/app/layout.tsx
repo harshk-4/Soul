@@ -1,8 +1,9 @@
 import type { Metadata, Viewport } from 'next';
-import { Newsreader, Plus_Jakarta_Sans } from 'next/font/google';
+import { Lora, Newsreader, Plus_Jakarta_Sans } from 'next/font/google';
 import '@/styles/globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import { LanguageProvider } from '@/components/providers/LanguageProvider';
 import {
   SITE_NAME,
   SITE_URL,
@@ -20,15 +21,23 @@ export const viewport: Viewport = {
 };
 
 const newsreader = Newsreader({
-  subsets: ['latin'],
+  subsets: ['latin', 'latin-ext'],
   variable: '--font-newsreader',
   display: 'swap',
   style: ['normal', 'italic'],
   adjustFontFallback: false,
 });
 
+const lora = Lora({
+  subsets: ['latin', 'latin-ext', 'cyrillic', 'cyrillic-ext'],
+  variable: '--font-lora',
+  display: 'swap',
+  style: ['normal', 'italic'],
+  adjustFontFallback: false,
+});
+
 const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ['latin'],
+  subsets: ['latin', 'latin-ext', 'cyrillic-ext'],
   variable: '--font-plus-jakarta',
   display: 'swap',
   weight: ['300', '400', '500', '600', '700'],
@@ -87,15 +96,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${plusJakartaSans.variable}`}>
+    <html lang="en" className={`${newsreader.variable} ${lora.variable} ${plusJakartaSans.variable}`}>
       <body className="bg-background text-on-surface font-sans antialiased min-h-screen flex flex-col selection:bg-sage/20 selection:text-forest">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(brandStructuredData) }}
         />
-        <Header />
-        <main className="flex-1 w-full pt-20">{children}</main>
-        <Footer />
+        <LanguageProvider>
+          <Header />
+          <main className="flex-1 w-full pt-20">{children}</main>
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );

@@ -8,8 +8,13 @@ import Textarea from '@/components/ui/Textarea';
 import Select from '@/components/ui/Select';
 import Button from '@/components/ui/Button';
 import { CheckCircle2, AlertCircle } from 'lucide-react';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export function SchoolEnquiryForm() {
+  const { t } = useLanguage();
+  const f = t.forms.school;
+  const v = t.forms.common.validation;
+
   const [formData, setFormData] = useState<SchoolEnquiryData>({
     name: '',
     institution: '',
@@ -42,6 +47,29 @@ export function SchoolEnquiryForm() {
     }
   };
 
+  const mapFieldError = (field: keyof SchoolEnquiryData, fallback: string) => {
+    switch (field) {
+      case 'name':
+        return v.name;
+      case 'institution':
+        return v.institution;
+      case 'role':
+        return v.designation;
+      case 'email':
+        return v.institutionalEmail;
+      case 'phone':
+        return v.phone;
+      case 'targetCohort':
+        return v.targetAudience;
+      case 'cohortSize':
+        return v.cohortSize;
+      case 'message':
+        return v.institutionalGoals;
+      default:
+        return fallback;
+    }
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (isSubmitting) return;
@@ -52,11 +80,9 @@ export function SchoolEnquiryForm() {
     if (!result.success) {
       const fieldErrors: Partial<Record<keyof SchoolEnquiryData, string>> = {};
       result.error.issues.forEach((issue) => {
-        if (
-          issue.path[0] &&
-          !fieldErrors[issue.path[0] as keyof SchoolEnquiryData]
-        ) {
-          fieldErrors[issue.path[0] as keyof SchoolEnquiryData] = issue.message;
+        const key = issue.path[0] as keyof SchoolEnquiryData | undefined;
+        if (key && !fieldErrors[key]) {
+          fieldErrors[key] = mapFieldError(key, issue.message);
         }
       });
       setErrors(fieldErrors);
@@ -87,7 +113,7 @@ export function SchoolEnquiryForm() {
         }
         setSubmitError(
           payload?.error ||
-            `We could not submit your institutional enquiry right now. Please email ${OFFICIAL_EMAIL} directly.`
+            `${f.submitErrorFallback} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
         );
         return;
       }
@@ -95,7 +121,7 @@ export function SchoolEnquiryForm() {
       setIsSubmitted(true);
     } catch {
       setSubmitError(
-        `A network error prevented submission. Please try again or email ${OFFICIAL_EMAIL} directly.`
+        `${f.networkError} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
       );
     } finally {
       setIsSubmitting(false);
@@ -112,10 +138,10 @@ export function SchoolEnquiryForm() {
           <CheckCircle2 className="w-6 h-6 text-forest" />
         </div>
         <h3 className="font-serif text-headline-md text-primary font-normal">
-          Institutional Inquiry Received
+          {f.successTitle}
         </h3>
         <p className="font-sans text-body-md text-on-surface-variant max-w-md mx-auto leading-relaxed">
-          Thank you. Our educational programs lead will connect with you to discuss curriculum alignment and workshop logistics.
+          {f.successBody}
         </p>
       </div>
     );
@@ -146,7 +172,7 @@ export function SchoolEnquiryForm() {
               href={`mailto:${OFFICIAL_EMAIL}`}
               className="inline-block font-semibold underline underline-offset-2 hover:opacity-80"
             >
-              Email {OFFICIAL_EMAIL}
+              {t.forms.common.emailLinkPrefix} {OFFICIAL_EMAIL}
             </a>
           </div>
         </div>
@@ -156,10 +182,10 @@ export function SchoolEnquiryForm() {
         <Input
           id="school-name"
           name="name"
-          label="Your Full Name"
+          label={f.nameLabel}
           required
           autoComplete="name"
-          placeholder="Your full name"
+          placeholder={f.namePlaceholder}
           value={formData.name}
           onChange={handleChange}
           error={errors.name}
@@ -168,10 +194,10 @@ export function SchoolEnquiryForm() {
           id="school-email"
           name="email"
           type="email"
-          label="Institutional Email"
+          label={f.emailLabel}
           required
           autoComplete="email"
-          placeholder="you@institution.edu"
+          placeholder={f.emailPlaceholder}
           value={formData.email}
           onChange={handleChange}
           error={errors.email}
@@ -182,10 +208,10 @@ export function SchoolEnquiryForm() {
         <Input
           id="institution"
           name="institution"
-          label="School / University / College Name"
+          label={f.institutionLabel}
           required
           autoComplete="organization"
-          placeholder="Your school or college name"
+          placeholder={f.institutionPlaceholder}
           value={formData.institution}
           onChange={handleChange}
           error={errors.institution}
@@ -193,10 +219,10 @@ export function SchoolEnquiryForm() {
         <Input
           id="school-role"
           name="role"
-          label="Designation / Department"
+          label={f.roleLabel}
           required
           autoComplete="organization-title"
-          placeholder="Your designation or department"
+          placeholder={f.rolePlaceholder}
           value={formData.role}
           onChange={handleChange}
           error={errors.role}
@@ -207,32 +233,44 @@ export function SchoolEnquiryForm() {
         <Select
           id="targetCohort"
           name="targetCohort"
-          label="Target Audience"
+          label={f.cohortLabel}
           required
-          placeholder="Select target audience"
+          placeholder={f.cohortPlaceholder}
           value={formData.targetCohort}
           onChange={handleChange}
           error={errors.targetCohort}
           options={[
-            { value: 'undergraduate-students', label: 'Undergraduate Students' },
-            { value: 'high-school-seniors', label: 'High School Seniors & Youth' },
-            { value: 'faculty-educators', label: 'Faculty & Educator Wellbeing' },
-            { value: 'institutional-leadership', label: 'Academic Leadership Circle' },
+            {
+              value: 'undergraduate-students',
+              label: f.cohortOptions['undergraduate-students'],
+            },
+            {
+              value: 'high-school-seniors',
+              label: f.cohortOptions['high-school-seniors'],
+            },
+            {
+              value: 'faculty-educators',
+              label: f.cohortOptions['faculty-educators'],
+            },
+            {
+              value: 'institutional-leadership',
+              label: f.cohortOptions['institutional-leadership'],
+            },
           ]}
         />
         <Select
           id="school-cohortSize"
           name="cohortSize"
-          label="Estimated Group Size"
+          label={f.sizeLabel}
           required
-          placeholder="Select estimated cohort size"
+          placeholder={f.sizePlaceholder}
           value={formData.cohortSize}
           onChange={handleChange}
           error={errors.cohortSize}
           options={[
-            { value: '20-50', label: '20 - 50 Students (Intensive Workshop)' },
-            { value: '50-150', label: '50 - 150 Students (Batch Curriculum)' },
-            { value: '150+', label: '150+ Campus-Wide Immersion' },
+            { value: '20-50', label: f.sizeOptions['20-50'] },
+            { value: '50-150', label: f.sizeOptions['50-150'] },
+            { value: '150+', label: f.sizeOptions['150+'] },
           ]}
         />
       </div>
@@ -240,10 +278,10 @@ export function SchoolEnquiryForm() {
       <Textarea
         id="school-message"
         name="message"
-        label="Goals & Context"
+        label={f.messageLabel}
         required
         rows={4}
-        placeholder="What emotional or self-awareness needs are you looking to support in your institution?"
+        placeholder={f.messagePlaceholder}
         value={formData.message}
         onChange={handleChange}
         error={errors.message}
@@ -257,7 +295,7 @@ export function SchoolEnquiryForm() {
           className="w-full sm:w-auto min-w-[220px] rounded-lg"
           disabled={isSubmitting}
         >
-          {isSubmitting ? 'Submitting...' : 'Discuss a Program'}
+          {isSubmitting ? t.forms.common.submitting : t.forms.common.discussProgram}
         </Button>
       </div>
     </form>

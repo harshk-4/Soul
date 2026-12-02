@@ -1,0 +1,170 @@
+{
+  "ui": {
+    "introBadge": "48 Questions · 6 Dimensions · 15–20 Minutes",
+    "introTitle": "A mirror, not a verdict.",
+    "introSubtitle": "This audit is not an evaluation of your intelligence or a clinical test. It is a quiet space to observe how you perceive emotion, navigate friction, and relate to others.",
+    "dimensionsHeading": "The Six Dimensions Mapped",
+    "continueReflection": "Continue Reflection",
+    "startFresh": "Start Fresh",
+    "beginReflection": "Begin Reflection",
+    "localNote": "Your progress is saved locally in your browser and scored confidentially on our server.",
+    "resetTitle": "Reflection sequence reset needed",
+    "resetDescription": "We encountered an unexpected question position. Your saved answers can be cleared to begin calmly again.",
+    "resetButton": "Return to Beginning",
+    "srHeadingPrefix": "The EQ Audit — Question",
+    "of": "of",
+    "questionLabel": "Question",
+    "dimensionLabel": "Dimension",
+    "selectHabitPrompt": "Select how accurately this reflects your lived habit:",
+    "gentleReflection": "Gentle Reflection:",
+    "previousQuestion": "Previous Question",
+    "completeAudit": "Complete Audit",
+    "next": "Next",
+    "selectOptionAbove": "Select an option above",
+    "emailTitle": "Your Inner Map is ready.",
+    "emailSubtitle": "Would you like a copy of your six-dimension results and reflection prompts delivered to your email? (Completely optional).",
+    "emailLabel": "Email Address (Optional)",
+    "emailPlaceholder": "Enter your email address",
+    "emailInvalid": "Please enter a valid email address or continue without email.",
+    "calculateError": "We could not calculate your Inner Map right now. Please try again.",
+    "networkError": "A network interruption occurred while generating your Inner Map. Your 48 answers are safely preserved—please try again.",
+    "calculatingBtn": "Calculating Inner Map...",
+    "revealBtn": "Reveal My Inner Map",
+    "skipEmailBtn": "Skip and view results now",
+    "reviewQuestionsBtn": "Review Questions",
+    "completedReflection": "Completed Reflection",
+    "yourInnerMap": "Your Inner Map",
+    "primaryStrength": "Primary Strength",
+    "primaryGrowthPathway": "Primary Growth Pathway",
+    "dimensionAnalysis": "Dimension Analysis",
+    "breakdownTitle": "Breakdown across the six capacities",
+    "recommendedPathwayBadge": "Recommended Pathway",
+    "explorePrefix": "Explore ",
+    "retakeBtn": "Retake the EQ Audit",
+    "radarAriaPrefix": "Inner Map six-dimension profile"
+  },
+  "ratingLabels": [
+    { "value": 1, "label": "Rarely", "description": "Infrequently or almost never" },
+    { "value": 2, "label": "Occasionally", "description": "When explicitly prompted" },
+    { "value": 3, "label": "Sometimes", "description": "About half the time" },
+    { "value": 4, "label": "Often", "description": "In most normal situations" },
+    { "value": 5, "label": "Consistently", "description": "A deeply habitual practice" }
+  ],
+  "levels": {
+    "Emerging": "Emerging",
+    "Developing": "Developing",
+    "Integrated": "Integrated",
+    "Refined": "Refined"
+  },
+  "narratives": {
+    "high": "Your profile reveals a deeply integrated emotional consciousness. You demonstrate consistent self-attunement and relational generosity, providing a steady, grounded presence for those around you.",
+    "mid": "Your profile reflects a thoughtful, evolving emotional capacity. You possess authentic self-reflective grounding while holding fertile ground for deeper non-reactive communication and nervous system stability.",
+    "low": "Your profile indicates a powerful moment of emerging inquiry. By giving yourself permission to slow down and observe habitual reactive patterns, you are laying the foundation for transformative clarity."
+  },
+  "pathways": {
+    "quietBloom": {
+      "title": "Quiet Bloom Retreat",
+      "description": "A Himalayan sanctuary in Dharamshala designed for deep nervous system reset, stillness, and restoring grounded presence.",
+      "badgeText": "Contemplative Retreat"
+    },
+    "community": {
+      "title": "SoulfulI Community",
+      "description": "An intentional community for reflective practitioners. Connect with fellow seekers, attend thoughtful gatherings, and receive contemplative insights.",
+      "badgeText": "Community Gathering"
+    }
+  },
+  "dimensions": {
+    "emotional_awareness": {
+      "name": "Emotional Awareness",
+      "shortName": "Awareness",
+      "description": "The quiet capacity to perceive and accurately name internal emotional states as they arise.",
+      "reflectionFocus": "Noticing what you feel before it dictates what you do.",
+      "growthPrompt": "Practice checking in with your physical body twice daily without trying to fix anything."
+    },
+    "emotional_regulation": {
+      "name": "Emotional Regulation",
+      "shortName": "Regulation",
+      "description": "The ability to stay grounded and soothe your nervous system in the presence of friction or stress.",
+      "reflectionFocus": "Creating a deliberate pause between emotional stimulus and reactive response.",
+      "growthPrompt": "When friction arises, allow three breaths before responding in speech or action."
+    },
+    "pattern_recognition": {
+      "name": "Pattern Recognition",
+      "shortName": "Patterns",
+      "description": "Discerning recurring emotional habits, triggers, and protective defensive behaviors across time.",
+      "reflectionFocus": "Recognizing familiar loops rather than assuming every crisis is brand new.",
+      "growthPrompt": "Notice when a current conflict feels disproportionate to the immediate trigger."
+    },
+    "empathy": {
+      "name": "Empathy & Resonance",
+      "shortName": "Empathy",
+      "description": "Listening beneath spoken words to feel and honor the emotional reality of another person.",
+      "reflectionFocus": "Meeting others with open curiosity rather than immediate critique or problem-solving.",
+      "growthPrompt": "Listen in your next conversation purely to understand, with zero intent to advise."
+    },
+    "social_intelligence": {
+      "name": "Social Intelligence",
+      "shortName": "Social EQ",
+      "description": "Reading group dynamics, unspoken tensions, and shared currents within teams and rooms.",
+      "reflectionFocus": "Attuning to the climate of a gathering without absorbing or amplifying its anxiety.",
+      "growthPrompt": "Observe group rhythms in meetings before contributing your perspective."
+    },
+    "intentional_communication": {
+      "name": "Intentional Communication",
+      "shortName": "Communication",
+      "description": "Expressing truth, vulnerability, and boundaries with clarity, care, and respectful precision.",
+      "reflectionFocus": "Speaking what is real without sarcasm, passive aggression, or cruelty.",
+      "growthPrompt": "Frame feedback using direct personal experience rather than generalized criticism."
+    }
+  },
+  "questions": {
+    "1": { "text": "I can quickly and accurately identify what I am feeling in moments of sudden friction or uncertainty.", "reflectionPrompt": "Notice how clearly you distinguish between anger, fear, exhaustion, and hurt." },
+    "2": { "text": "I notice physical sensations in my body (tension in the chest, throat, or shoulders) before my thoughts register an emotion.", "reflectionPrompt": "Your body frequently registers emotional shifts before your conscious mind puts words to them." },
+    "3": { "text": "I can distinguish between what I genuinely feel and what I believe I ought to feel in a given situation.", "reflectionPrompt": "Honesty with oneself is the quiet foundation of all genuine clarity." },
+    "4": { "text": "I regularly pause during busy days simply to notice my internal weather without immediate judgment.", "reflectionPrompt": "The pause transforms unconscious reactivity into deliberate living." },
+    "5": { "text": "I recognize subtle shifts in my energy and mood before they build into overwhelming exhaustion or irritation.", "reflectionPrompt": "Early awareness prevents late-stage burnout." },
+    "6": { "text": "When experiencing mixed or contradictory emotions, I can hold space for both without forcing a false resolution.", "reflectionPrompt": "Maturity allows complexity without anxiety." },
+    "7": { "text": "I am aware of how my own mood and unspoken energy influence the people around me.", "reflectionPrompt": "Our presence is constantly communicating, even in silence." },
+    "8": { "text": "I can reflect on past mistakes without sinking into harsh self-condemnation or defensive denial.", "reflectionPrompt": "Self-compassion is what makes self-examination endurable." },
+    "9": { "text": "When provoked or unfairly challenged, I am able to pause and breathe before deciding how to respond.", "reflectionPrompt": "The space between impulse and action is where freedom lives." },
+    "10": { "text": "I possess reliable internal practices that help me settle my nervous system during intense stress.", "reflectionPrompt": "Grounding practices are essential tools for modern leadership and daily peace." },
+    "11": { "text": "I avoid discharging my frustration onto colleagues, family, or strangers who had no part in causing it.", "reflectionPrompt": "Containing one’s frustration protects relational trust." },
+    "12": { "text": "I can sit quietly with discomfort or uncertainty without rushing into impulsive decision-making.", "reflectionPrompt": "Stillness in ambiguity is a rare and powerful capacity." },
+    "13": { "text": "When plans unexpectedly fall apart, I adapt with steady patience rather than persistent bitterness.", "reflectionPrompt": "Flexibility is the natural expression of emotional resilience." },
+    "14": { "text": "I do not use external distractions (endless scrolling, overwork, excessive habits) as my sole method of coping.", "reflectionPrompt": "Facing feeling directly reduces dependency on unconscious numbing." },
+    "15": { "text": "I am able to recover my emotional equilibrium in a healthy timeframe after a significant disappointment.", "reflectionPrompt": "Equilibrium is not the absence of sorrow, but the return of ground." },
+    "16": { "text": "I can acknowledge feeling hurt or disappointed without immediately retaliating or withdrawing completely.", "reflectionPrompt": "Staying open in vulnerability prevents relational hardening." },
+    "17": { "text": "I recognize the specific circumstances, environments, and personality types that reliably trigger my defensiveness.", "reflectionPrompt": "Knowing your triggers removes their surprise power." },
+    "18": { "text": "I can catch myself in the middle of an old emotional script before it plays all the way through.", "reflectionPrompt": "Interruption is the first step of genuine transformation." },
+    "19": { "text": "I understand the roots of my recurring insecurities and how they manifest in professional or personal relationships.", "reflectionPrompt": "Understanding the past prevents it from masquerading as the present." },
+    "20": { "text": "I notice when my desire to control outcomes is actually unacknowledged fear seeking reassurance.", "reflectionPrompt": "Control is frequently fear wearing a confident mask." },
+    "21": { "text": "I can trace the cycle of my over-commitment and understand why I struggle with setting early boundaries.", "reflectionPrompt": "Boundary issues often stem from an unexamined need to please." },
+    "22": { "text": "I see how my defense mechanisms (humor, intellectualizing, silence) serve to keep others at a safe distance.", "reflectionPrompt": "Defenses once protected us; now they often isolate us." },
+    "23": { "text": "I am able to learn from repeated relational conflicts rather than blaming the other person entirely.", "reflectionPrompt": "Examining your 50% in any dynamic is where agency begins." },
+    "24": { "text": "I can spot the early signs of emotional exhaustion in myself weeks before a collapse occurs.", "reflectionPrompt": "Subtle signals are easier to treat than full crises." },
+    "25": { "text": "I can listen attentively to someone without mentally drafting my rebuttal or offering unsolicited advice.", "reflectionPrompt": "Pure listening is one of the highest forms of human generosity." },
+    "26": { "text": "I can genuinely validate someone else’s feelings even when their perspective differs fundamentally from mine.", "reflectionPrompt": "Validation does not require agreement; it requires respect." },
+    "27": { "text": "I pick up on unspoken grief, worry, or tension in friends or colleagues without them having to explicitly declare it.", "reflectionPrompt": "Emotional sensitivity detects what words often conceal." },
+    "28": { "text": "I am able to offer comfort without making the other person’s pain about my own past experiences.", "reflectionPrompt": "True presence keeps the spotlight on the person who is hurting." },
+    "29": { "text": "I maintain empathy for people who are acting from a place of fear or unexamined pain.", "reflectionPrompt": "Compassion sees the wound behind the reactive armor." },
+    "30": { "text": "I actively seek to understand the lived experiences and cultural backgrounds that shape how others view the world.", "reflectionPrompt": "Curiosity dissolves the narrowness of personal assumptions." },
+    "31": { "text": "I can hold emotional space for another person’s tears or sorrow without feeling an urgent need to cheer them up.", "reflectionPrompt": "Sitting in stillness with another is often more healing than forced optimism." },
+    "32": { "text": "I can celebrate the triumphs and good fortune of others without experiencing quiet envy or comparison.", "reflectionPrompt": "Shared joy multiplies emotional abundance." },
+    "33": { "text": "I quickly sense the emotional atmosphere and unspoken hierarchy in a room when I enter a meeting or gathering.", "reflectionPrompt": "Every group has a subtle energetic baseline worth reading." },
+    "34": { "text": "I know how to facilitate productive dialogue between individuals holding conflicting views without escalating hostility.", "reflectionPrompt": "Bridging divides requires holding a calm center." },
+    "35": { "text": "I adapt my communication tone thoughtfully based on the emotional readiness and context of my listeners.", "reflectionPrompt": "Timing and tone determine whether truth can be received." },
+    "36": { "text": "I notice when someone in a conversation is feeling excluded or talked over and gently create space for their voice.", "reflectionPrompt": "Inclusion is created in the micro-moments of human discourse." },
+    "37": { "text": "I can decline invitations or disengage from unhealthy group dynamics with quiet dignity and firmness.", "reflectionPrompt": "Healthy boundaries protect relational longevity." },
+    "38": { "text": "I understand how organizational pressures and systemic incentives shape interpersonal behavior in the workplace.", "reflectionPrompt": "Distinguishing structural pressure from individual malice brings clarity." },
+    "39": { "text": "I can de-escalate collective anxiety in a team by remaining steady, grounded, and clear.", "reflectionPrompt": "A grounded nervous system is contagious in times of turbulence." },
+    "40": { "text": "I build relationships based on mutual respect, trust, and shared values rather than mere transactional advantage.", "reflectionPrompt": "Enduring networks are built on genuine human resonance." },
+    "41": { "text": "I can express difficult feedback directly and clearly without relying on sarcasm, passive aggression, or cruelty.", "reflectionPrompt": "Direct clarity is an act of relational respect." },
+    "42": { "text": "I am comfortable saying “I don’t know” or “I made an error” openly without defensive posturing.", "reflectionPrompt": "Intellectual humility builds immense credibility." },
+    "43": { "text": "I state my needs and boundaries clearly rather than expecting others to instinctively read my mind.", "reflectionPrompt": "Unexpressed expectations are pre-planned resentments." },
+    "44": { "text": "I choose the right medium (in-person, voice, written) for delicate conversations rather than hiding behind short texts.", "reflectionPrompt": "High-stakes nuance belongs in human voice and presence." },
+    "45": { "text": "When apologizing, I take full ownership of my impact without adding justifying “buts” or excuses.", "reflectionPrompt": "A clean apology repairs what defensiveness further breaks." },
+    "46": { "text": "I listen to understand rather than to formulate my next counter-point while the other person is still speaking.", "reflectionPrompt": "Presence during dialogue is the antidote to misunderstanding." },
+    "47": { "text": "I can disagree with someone’s idea while affirming my respect and dignity for them as a human being.", "reflectionPrompt": "Separating ideas from human worth elevates conversation." },
+    "48": { "text": "I speak with measured intention, choosing words that clarify and build rather than provoke or inflame.", "reflectionPrompt": "Intentional words foster understanding and peace." }
+  }
+}

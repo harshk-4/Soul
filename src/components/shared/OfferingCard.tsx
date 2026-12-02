@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -5,6 +7,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { getBlurProps } from '@/lib/media/imagePlaceholders';
 import Badge from '@/components/ui/Badge';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export interface OfferingCardProps {
   title: string;
@@ -30,9 +33,12 @@ export function OfferingCard({
   imageSrc,
   imageAlt = '',
   features,
-  ctaText = 'Explore Pathway',
+  ctaText,
   className,
 }: OfferingCardProps) {
+  const { t } = useLanguage();
+  const resolvedCta = ctaText ?? t.shared.offeringCard.defaultCta;
+
   return (
     <div
       className={cn(
@@ -86,7 +92,7 @@ export function OfferingCard({
           href={href}
           className="inline-flex items-center gap-2 font-sans text-body-sm font-semibold text-primary group-hover:text-tertiary transition-colors"
         >
-          <span>{ctaText}</span>
+          <span>{resolvedCta}</span>
           <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </Link>
       </div>

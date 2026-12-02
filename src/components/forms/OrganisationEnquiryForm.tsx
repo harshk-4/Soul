@@ -11,8 +11,13 @@ import Textarea from '@/components/ui/Textarea';
 import Select from '@/components/ui/Select';
 import Button from '@/components/ui/Button';
 import { CheckCircle2, AlertCircle } from 'lucide-react';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export function OrganisationEnquiryForm() {
+  const { t } = useLanguage();
+  const f = t.forms.organisation;
+  const v = t.forms.common.validation;
+
   const [formData, setFormData] = useState<OrganisationEnquiryData>({
     name: '',
     email: '',
@@ -46,6 +51,34 @@ export function OrganisationEnquiryForm() {
     }
   };
 
+  const mapFieldError = (
+    field: keyof OrganisationEnquiryData,
+    fallback: string
+  ) => {
+    switch (field) {
+      case 'name':
+        return v.name;
+      case 'email':
+        return v.workEmail;
+      case 'phone':
+        return v.phone;
+      case 'organisation':
+        return v.organisation;
+      case 'designation':
+        return v.designation;
+      case 'programInterest':
+        return v.programInterest;
+      case 'targetAudience':
+        return v.targetAudience;
+      case 'groupSize':
+        return v.groupSize;
+      case 'goals':
+        return v.goals;
+      default:
+        return fallback;
+    }
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (isSubmitting) return;
@@ -57,12 +90,9 @@ export function OrganisationEnquiryForm() {
       const fieldErrors: Partial<Record<keyof OrganisationEnquiryData, string>> =
         {};
       result.error.issues.forEach((issue) => {
-        if (
-          issue.path[0] &&
-          !fieldErrors[issue.path[0] as keyof OrganisationEnquiryData]
-        ) {
-          fieldErrors[issue.path[0] as keyof OrganisationEnquiryData] =
-            issue.message;
+        const key = issue.path[0] as keyof OrganisationEnquiryData | undefined;
+        if (key && !fieldErrors[key]) {
+          fieldErrors[key] = mapFieldError(key, issue.message);
         }
       });
       setErrors(fieldErrors);
@@ -93,7 +123,7 @@ export function OrganisationEnquiryForm() {
         }
         setSubmitError(
           payload?.error ||
-            `We could not submit your enquiry right now. Please email ${OFFICIAL_EMAIL} directly.`
+            `${f.submitErrorFallback} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
         );
         return;
       }
@@ -124,7 +154,7 @@ export function OrganisationEnquiryForm() {
       setIsSubmitted(true);
     } catch {
       setSubmitError(
-        `A network error prevented submission. Please try again or email ${OFFICIAL_EMAIL} directly.`
+        `${f.networkError} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
       );
     } finally {
       setIsSubmitting(false);
@@ -141,10 +171,10 @@ export function OrganisationEnquiryForm() {
           <CheckCircle2 className="w-6 h-6 text-forest" />
         </div>
         <h3 className="font-serif text-headline-md text-primary font-normal">
-          Program Inquiry Received
+          {f.successTitle}
         </h3>
         <p className="font-sans text-body-md text-on-surface-variant max-w-md mx-auto leading-relaxed">
-          Thank you for connecting with Soulfuli. Our team will review your objectives and reach out to discuss workshops, leadership programs, or team development engagements.
+          {f.successBody}
         </p>
       </div>
     );
@@ -175,7 +205,7 @@ export function OrganisationEnquiryForm() {
               href={`mailto:${OFFICIAL_EMAIL}`}
               className="inline-block font-semibold underline underline-offset-2 hover:opacity-80"
             >
-              Email {OFFICIAL_EMAIL}
+              {t.forms.common.emailLinkPrefix} {OFFICIAL_EMAIL}
             </a>
           </div>
         </div>
@@ -186,10 +216,10 @@ export function OrganisationEnquiryForm() {
         <Input
           id="org-name"
           name="name"
-          label="Your Full Name"
+          label={f.nameLabel}
           required
           autoComplete="name"
-          placeholder="Your full name"
+          placeholder={f.namePlaceholder}
           value={formData.name}
           onChange={handleChange}
           error={errors.name}
@@ -198,10 +228,10 @@ export function OrganisationEnquiryForm() {
           id="org-email"
           name="email"
           type="email"
-          label="Work Email"
+          label={f.emailLabel}
           required
           autoComplete="email"
-          placeholder="you@organisation.org"
+          placeholder={f.emailPlaceholder}
           value={formData.email}
           onChange={handleChange}
           error={errors.email}
@@ -214,9 +244,9 @@ export function OrganisationEnquiryForm() {
           id="org-phone"
           name="phone"
           type="tel"
-          label="Phone (optional)"
+          label={f.phoneLabel}
           autoComplete="tel"
-          placeholder="Include country code"
+          placeholder={f.phonePlaceholder}
           value={formData.phone || ''}
           onChange={handleChange}
           error={errors.phone}
@@ -224,10 +254,10 @@ export function OrganisationEnquiryForm() {
         <Input
           id="organisation"
           name="organisation"
-          label="Organisation Name"
+          label={f.organisationLabel}
           required
           autoComplete="organization"
-          placeholder="Your organisation name"
+          placeholder={f.organisationPlaceholder}
           value={formData.organisation}
           onChange={handleChange}
           error={errors.organisation}
@@ -239,10 +269,10 @@ export function OrganisationEnquiryForm() {
         <Input
           id="org-designation"
           name="designation"
-          label="Designation / Department"
+          label={f.designationLabel}
           required
           autoComplete="organization-title"
-          placeholder="Your role or department"
+          placeholder={f.designationPlaceholder}
           value={formData.designation}
           onChange={handleChange}
           error={errors.designation}
@@ -250,17 +280,29 @@ export function OrganisationEnquiryForm() {
         <Select
           id="programInterest"
           name="programInterest"
-          label="Program Interest"
+          label={f.programLabel}
           required
-          placeholder="Select program focus"
+          placeholder={f.programPlaceholder}
           value={formData.programInterest}
           onChange={handleChange}
           error={errors.programInterest}
           options={[
-            { value: 'Emotional Intelligence', label: 'Emotional Intelligence' },
-            { value: 'Leadership Development', label: 'Leadership Development' },
-            { value: 'Communication & Team Dynamics', label: 'Communication & Team Dynamics' },
-            { value: 'Workplace Wellbeing', label: 'Workplace Wellbeing' },
+            {
+              value: 'Emotional Intelligence',
+              label: f.programOptions['Emotional Intelligence'],
+            },
+            {
+              value: 'Leadership Development',
+              label: f.programOptions['Leadership Development'],
+            },
+            {
+              value: 'Communication & Team Dynamics',
+              label: f.programOptions['Communication & Team Dynamics'],
+            },
+            {
+              value: 'Workplace Wellbeing',
+              label: f.programOptions['Workplace Wellbeing'],
+            },
           ]}
         />
       </div>
@@ -270,32 +312,47 @@ export function OrganisationEnquiryForm() {
         <Select
           id="targetAudience"
           name="targetAudience"
-          label="Target Audience"
+          label={f.audienceLabel}
           required
-          placeholder="Select target audience"
+          placeholder={f.audiencePlaceholder}
           value={formData.targetAudience}
           onChange={handleChange}
           error={errors.targetAudience}
           options={[
-            { value: 'Emerging Leaders', label: 'Emerging Leaders' },
-            { value: 'Managers & Team Leads', label: 'Managers & Team Leads' },
-            { value: 'Senior Leadership', label: 'Senior Leadership' },
-            { value: 'Whole Teams', label: 'Whole Teams' },
+            {
+              value: 'Emerging Leaders',
+              label: f.audienceOptions['Emerging Leaders'],
+            },
+            {
+              value: 'Managers & Team Leads',
+              label: f.audienceOptions['Managers & Team Leads'],
+            },
+            {
+              value: 'Senior Leadership',
+              label: f.audienceOptions['Senior Leadership'],
+            },
+            { value: 'Whole Teams', label: f.audienceOptions['Whole Teams'] },
           ]}
         />
         <Select
           id="groupSize"
           name="groupSize"
-          label="Estimated Group Size"
+          label={f.groupSizeLabel}
           required
-          placeholder="Select group size"
+          placeholder={f.groupSizePlaceholder}
           value={formData.groupSize}
           onChange={handleChange}
           error={errors.groupSize}
           options={[
-            { value: '10 - 30 People', label: '10 - 30 People' },
-            { value: '30 - 100 People', label: '30 - 100 People' },
-            { value: '100+ People', label: '100+ People' },
+            {
+              value: '10 - 30 People',
+              label: f.groupSizeOptions['10 - 30 People'],
+            },
+            {
+              value: '30 - 100 People',
+              label: f.groupSizeOptions['30 - 100 People'],
+            },
+            { value: '100+ People', label: f.groupSizeOptions['100+ People'] },
           ]}
         />
       </div>
@@ -304,10 +361,10 @@ export function OrganisationEnquiryForm() {
       <Textarea
         id="org-goals"
         name="goals"
-        label="Goals & Context"
+        label={f.goalsLabel}
         required
         rows={4}
-        placeholder="Briefly describe the team dynamics, leadership priorities, or workplace culture goals you would like to address..."
+        placeholder={f.goalsPlaceholder}
         value={formData.goals}
         onChange={handleChange}
         error={errors.goals}
@@ -321,7 +378,7 @@ export function OrganisationEnquiryForm() {
           className="w-full sm:w-auto min-w-[220px] rounded-lg"
           disabled={isSubmitting}
         >
-          {isSubmitting ? 'Submitting...' : 'Discuss a Program'}
+          {isSubmitting ? t.forms.common.submitting : t.forms.common.discussProgram}
         </Button>
       </div>
     </form>

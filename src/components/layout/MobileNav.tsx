@@ -7,26 +7,28 @@ import { usePathname } from 'next/navigation';
 import { X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import Button from '@/components/ui/Button';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 interface MobileNavProps {
   isOpen: boolean;
   onClose: () => void;
 }
 
-const navLinks = [
-  { href: '/our-story', label: 'Our Story' },
-  { href: '/what-we-offer', label: 'What We Offer' },
-  { href: '/what-makes-us-different', label: 'Beyond the Ordinary' },
-  { href: '/schools-colleges', label: 'Schools & Colleges' },
-  { href: '/organisations', label: 'Corporate Training' },
-  { href: '/quiet-bloom', label: 'Quiet Bloom Retreat' },
-  { href: '/community', label: 'Join Our Community' },
-  { href: '/contact', label: 'Contact Us' },
-];
-
 export function MobileNav({ isOpen, onClose }: MobileNavProps) {
   const pathname = usePathname();
   const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const { t } = useLanguage();
+
+  const navLinks = [
+    { href: '/our-story', label: t.nav.ourStory },
+    { href: '/what-we-offer', label: t.nav.whatWeOffer },
+    { href: '/what-makes-us-different', label: t.nav.beyondTheOrdinary },
+    { href: '/schools-colleges', label: t.nav.schoolsColleges },
+    { href: '/organisations', label: t.nav.corporateTraining },
+    { href: '/quiet-bloom', label: t.nav.quietBloomRetreat },
+    { href: '/community', label: t.nav.joinOurCommunity },
+    { href: '/contact', label: t.nav.contactUs },
+  ];
 
   useEffect(() => {
     if (!isOpen) return;
@@ -55,7 +57,7 @@ export function MobileNav({ isOpen, onClose }: MobileNavProps) {
       id="mobile-navigation-drawer"
       role="dialog"
       aria-modal="true"
-      aria-label="Mobile navigation"
+      aria-label={t.nav.mobileNavAria}
       className="fixed inset-0 z-50 lg:hidden"
     >
       {/* Backdrop */}
@@ -74,7 +76,7 @@ export function MobileNav({ isOpen, onClose }: MobileNavProps) {
                 href="/"
                 prefetch={true}
                 onClick={onClose}
-                aria-label="SoulfulI — Home"
+                aria-label={t.nav.homeAria}
                 className="inline-flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md"
               >
                 <Image
@@ -92,13 +94,13 @@ export function MobileNav({ isOpen, onClose }: MobileNavProps) {
                 type="button"
                 onClick={onClose}
                 className="p-2 text-on-surface-variant hover:text-primary rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                aria-label="Close navigation menu"
+                aria-label={t.nav.closeMenuAria}
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
-            <nav className="mt-6 flex flex-col space-y-3.5" aria-label="Mobile menu">
+            <nav className="mt-6 flex flex-col space-y-3.5" aria-label={t.nav.mobileMenuAria}>
               {navLinks.map((link) => {
                 const isActive = pathname === link.href;
                 return (
@@ -128,10 +130,10 @@ export function MobileNav({ isOpen, onClose }: MobileNavProps) {
               className="w-full rounded-full py-3 text-sm"
               onClick={onClose}
             >
-              Take the EQ Audit
+              {t.nav.takeEqAudit}
             </Button>
             <p className="text-center text-xs text-outline pt-2">
-              Mind · Heart · Spirit
+              {t.nav.mobileTagline}
             </p>
           </div>
         </div>

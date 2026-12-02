@@ -1,0 +1,170 @@
+{
+  "ui": {
+    "introBadge": "48 otázok · 6 rozmerov · 15–20 minút",
+    "introTitle": "Zrkadlo, nie rozsudok.",
+    "introSubtitle": "Tento audit nie je hodnotením vašej inteligencie ani klinickým testom. Je to tichý priestor na pozorovanie toho, ako vnímate emócie, zvládate napätie a nadväzujete vzťahy s ostatnými.",
+    "dimensionsHeading": "Šesť mapovaných rozmerov",
+    "continueReflection": "Pokračovať v sebareflexii",
+    "startFresh": "Začať odznova",
+    "beginReflection": "Začať sebareflexiu",
+    "localNote": "Váš postup sa ukladá lokálne vo vašom prehliadači a vyhodnocuje sa dôverne na našom serveri.",
+    "resetTitle": "Je potrebné obnoviť poradie otázok",
+    "resetDescription": "Narazili sme na neočakávanú pozíciu otázky. Uložené odpovede môžete vymazať a pokojne začať odznova.",
+    "resetButton": "Vrátiť sa na začiatok",
+    "srHeadingPrefix": "EQ Audit — Otázka",
+    "of": "z",
+    "questionLabel": "Otázka",
+    "dimensionLabel": "Rozmer",
+    "selectHabitPrompt": "Vyberte, nakoľko presne to vystihuje váš každodenný návyk:",
+    "gentleReflection": "Jemné zamyslenie:",
+    "previousQuestion": "Predchádzajúca otázka",
+    "completeAudit": "Dokončiť audit",
+    "next": "Ďalej",
+    "selectOptionAbove": "Vyberte možnosť vyššie",
+    "emailTitle": "Vaša Vnútorná mapa je pripravená.",
+    "emailSubtitle": "Chcete si nechať poslať kópiu výsledkov zo šiestich rozmerov a podnety na zamyslenie na svoj e-mail? (Úplne dobrovoľné).",
+    "emailLabel": "E-mailová adresa (voliteľné)",
+    "emailPlaceholder": "Zadajte svoju e-mailovú adresu",
+    "emailInvalid": "Zadajte prosím platnú e-mailovú adresu alebo pokračujte bez e-mailu.",
+    "calculateError": "Momentálne sa nám nepodarilo vypočítať vašu Vnútornú mapu. Skúste to prosím znova.",
+    "networkError": "Prerušenie siete zabránilo vytvoreniu vašej Vnútornej mapy. Vašich 48 odpovedí je bezpečne uložených – skúste to prosím znova.",
+    "calculatingBtn": "Vytvárame Vnútornú mapu...",
+    "revealBtn": "Zobraziť moju Vnútornú mapu",
+    "skipEmailBtn": "Preskočiť a zobraziť výsledky hneď",
+    "reviewQuestionsBtn": "Skontrolovať otázky",
+    "completedReflection": "Dokončená sebareflexia",
+    "yourInnerMap": "Vaša Vnútorná mapa",
+    "primaryStrength": "Hlavná opora",
+    "primaryGrowthPathway": "Hlavný smer rastu",
+    "dimensionAnalysis": "Analýza rozmerov",
+    "breakdownTitle": "Prehľad naprieč šiestimi schopnosťami",
+    "recommendedPathwayBadge": "Odporúčaná cesta",
+    "explorePrefix": "Preskúmať: ",
+    "retakeBtn": "Zopakovať si EQ audit",
+    "radarAriaPrefix": "Šesťrozmerný profil Vnútornej mapy"
+  },
+  "ratingLabels": [
+    { "value": 1, "label": "Zriedka", "description": "Takmer nikdy alebo výnimočne" },
+    { "value": 2, "label": "Občas", "description": "Keď ma k tomu niečo priamo podnieti" },
+    { "value": 3, "label": "Niekedy", "description": "Približne v polovici prípadov" },
+    { "value": 4, "label": "Často", "description": "Vo väčšine bežných situácií" },
+    { "value": 5, "label": "Stále", "description": "Hlboko zakorenená každodenná prax" }
+  ],
+  "levels": {
+    "Emerging": "Prebúdzajúci sa",
+    "Developing": "Rozvíjajúci sa",
+    "Integrated": "Integrovaný",
+    "Refined": "Vyzretý"
+  },
+  "narratives": {
+    "high": "Váš profil odhaľuje hlboko integrované emocionálne vedomie. Prejavujete stálu vnímavosť voči sebe a láskavosť vo vzťahoch, čím vytvárate pokojnú a pevnú oporu pre ľudí okolo vás.",
+    "mid": "Váš profil odráža premyslenú, rozvíjajúcu sa emocionálnu zrelosť. Máte úprimný základ v sebareflexii a zároveň úrodnú pôdu pre ešte pokojnejšiu komunikáciu a stabilitu nervového systému.",
+    "low": "Váš profil naznačuje silný moment prebúdzajúceho sa sebapoznania. Tým, že si dovolíte spomaliť a pozorovať zaužívané reakčné vzorce, kladiete základy pre hlbokú vnútornú jasnosť."
+  },
+  "pathways": {
+    "quietBloom": {
+      "title": "Pobyt Quiet Bloom",
+      "description": "Himalájske útočisko ticha v Dharamshale navrhnuté pre hlbokú obnovu nervového systému, stíšenie a návrat k vnútornej rovnováhe.",
+      "badgeText": "Kontemplatívny pobyt"
+    },
+    "community": {
+      "title": "Komunita SoulfulI",
+      "description": "Vedomá komunita pre ľudí, ktorí pestujú sebareflexiu. Spojte sa s podobne naladenými ľuďmi, zúčastnite sa stretnutí a získajte podnety na rozjímanie.",
+      "badgeText": "Stretnutie komunity"
+    }
+  },
+  "dimensions": {
+    "emotional_awareness": {
+      "name": "Emocionálne vedomie",
+      "shortName": "Vedomie",
+      "description": "Tichá schopnosť vnímať a presne pomenovať vnútorné emocionálne stavy vo chvíli, keď vznikajú.",
+      "reflectionFocus": "Všimnúť si, čo cítite, skôr než to začne riadiť vaše konanie.",
+      "growthPrompt": "Dvakrát denne sa v duchu spojte so svojím telom bez snahy čokoľvek hneď naprávať."
+    },
+    "emotional_regulation": {
+      "name": "Emocionálna regulácia",
+      "shortName": "Regulácia",
+      "description": "Schopnosť zostať ukotvený a upokojiť svoj nervový systém uprostred napätia či stresu.",
+      "reflectionFocus": "Vytvárať vedomú pauzu medzi emocionálnym podnetom a reakciou.",
+      "growthPrompt": "Keď vznikne napätie, doprajte si tri pokojné nádychy, skôr než odpoviete slovom či činom."
+    },
+    "pattern_recognition": {
+      "name": "Rozpoznávanie vzorcov",
+      "shortName": "Vzorce",
+      "description": "Schopnosť rozpoznávať opakujúce sa emocionálne návyky, spúšťače a obranné reakcie v priebehu času.",
+      "reflectionFocus": "Rozpoznávať známe slučky namiesto predpokladu, že každá kríza je úplne nová.",
+      "growthPrompt": "Všímajte si, keď je vaša reakcia silnejšia, než si bezprostredný podnet zaslúži."
+    },
+    "empathy": {
+      "name": "Empatia a rezonancia",
+      "shortName": "Empatia",
+      "description": "Počúvanie pod povrchom vyslovených slov s cieľom precítiť a rešpektovať vnútornú realitu druhého človeka.",
+      "reflectionFocus": "Stretávať druhých s otvorenou zvedavosťou namiesto okamžitej kritiky alebo riešenia problémov.",
+      "growthPrompt": "V najbližšom rozhovore počúvajte výlučne preto, aby ste porozumeli, bez úmyslu radiť."
+    },
+    "social_intelligence": {
+      "name": "Sociálna inteligencia",
+      "shortName": "Sociálne EQ",
+      "description": "Čítanie skupinovej dynamiky, nevysloveného napätia a spoločnej atmosféry v tímoch a miestnostiach.",
+      "reflectionFocus": "Naladiť sa na klímu stretnutia bez toho, aby ste pohltili alebo zosilňovali jeho úzkosť.",
+      "growthPrompt": "Na stretnutiach najprv pozorujte rytmus skupiny, skôr než prispejete svojím pohľadom."
+    },
+    "intentional_communication": {
+      "name": "Vedomá komunikácia",
+      "shortName": "Komunikácia",
+      "description": "Vyjadrovanie pravdy, zraniteľnosti a hraníc s jasnosťou, láskavosťou a úctivou presnosťou.",
+      "reflectionFocus": "Hovoriť to, čo je skutočné, bez sarkazmu, pasívnej agresie či krutosti.",
+      "growthPrompt": "Spätnú väzbu formulujte cez vlastnú priamu skúsenosť namiesto zovšeobecňujúcej kritiky."
+    }
+  },
+  "questions": {
+    "1": { "text": "Dokážem rýchlo a presne pomenovať, čo cítim vo chvíľach náhleho napätia alebo neistoty.", "reflectionPrompt": "Všímajte si, ako jasne rozlišujete medzi hnevom, strachom, vyčerpaním a zranením." },
+    "2": { "text": "Všímam si telesné pocity (napätie na hrudi, v hrdle alebo v ramenách) skôr, než moja myseľ zaregistruje emóciu.", "reflectionPrompt": "Vaše telo často zachytí emocionálne zmeny skôr, než ich vedomá myseľ pomenuje." },
+    "3": { "text": "Dokážem rozlíšiť medzi tým, čo skutočne cítim, a tým, čo si myslím, že by som v danej situácii mal cítiť.", "reflectionPrompt": "Úprimnosť voči sebe samému je tichým základom každej skutočnej jasnosti." },
+    "4": { "text": "Počas rušných dní sa pravidelne zastavím, aby som si bez okamžitého posudzovania všimol svoje vnútorné počasie.", "reflectionPrompt": "Zastavenie premieňa nevedomú reaktivitu na vedomé žitie." },
+    "5": { "text": "Rozpoznávam jemné zmeny svojej energie a nálady skôr, než prerastú do veľkého vyčerpania alebo podráždenosti.", "reflectionPrompt": "Včasné vedomie predchádza neskorému vyhoreniu." },
+    "6": { "text": "Keď prežívam zmiešané alebo protichodné emócie, dokážem udržať priestor pre obe bez núteného okamžitého riešenia.", "reflectionPrompt": "Zrelosť umožňuje prijať zložitosť bez úzkosti." },
+    "7": { "text": "Uvedomujem si, ako moja vlastná nálada a nevyslovená energia vplývajú na ľudí okolo mňa.", "reflectionPrompt": "Naša prítomnosť neustále komunikuje, dokonca aj v tichu." },
+    "8": { "text": "Dokážem premýšľať o minulých chybách bez toho, aby som upadol do tvrdého sebaodsudzovania alebo obranného popierania.", "reflectionPrompt": "Súcit so sebou je tým, vďaka čomu dokážeme zniesť úprimný pohľad do seba." },
+    "9": { "text": "Keď ma niekto provokuje alebo nespravodlivo napáda, dokážem sa zastaviť a nadýchnuť, skôr než sa rozhodnem, ako odpovedať.", "reflectionPrompt": "V priestore medzi impulzom a činom žije sloboda." },
+    "10": { "text": "Mám spoľahlivé vnútorné praktiky, ktoré mi pomáhajú upokojiť nervový systém počas intenzívneho stresu.", "reflectionPrompt": "Ukotvujúce praktiky sú nevyhnutnými nástrojmi pre moderné vedenie aj každodenný pokoj." },
+    "11": { "text": "Vyhýbam sa tomu, aby som svoju frustráciu prenášal na kolegov, rodinu či cudzích ľudí, ktorí ju nespôsobili.", "reflectionPrompt": "Udržanie vlastnej frustrácie chráni dôveru vo vzťahoch." },
+    "12": { "text": "Dokážem pokojne zostať v nepohodlí alebo neistote bez unáhleného impulzívneho rozhodovania.", "reflectionPrompt": "Pokoj uprostred nejednoznačnosti je vzácna a silná schopnosť." },
+    "13": { "text": "Keď sa plány nečakane rozpadnú, prispôsobím sa s pokojnou trpezlivosťou namiesto dlhotrvajúcej trpkosti.", "reflectionPrompt": "Pružnosť je prirodzeným prejavom emocionálnej odolnosti." },
+    "14": { "text": "Nepoužívam vonkajšie rozptýlenia (nekonečné prezeranie telefónu, prepracovanosť, nadmerné návyky) ako jediný spôsob zvládania emócií.", "reflectionPrompt": "Priame stretnutie s pocitmi znižuje závislosť od nevedomého otupovania." },
+    "15": { "text": "Po výraznom sklamaní dokážem v zdravom čase opäť nájsť svoju emocionálnu rovnováhu.", "reflectionPrompt": "Rovnováha neznamená neprítomnosť smútku, ale návrat pevnej pôdy pod nohami." },
+    "16": { "text": "Dokážem priznať, že sa cítim zranený alebo sklamaný, bez okamžitej odvety alebo úplného uzavretia sa.", "reflectionPrompt": "Zostať otvorený v zraniteľnosti bráni zatvrdnutiu vzťahov." },
+    "17": { "text": "Rozpoznávam konkrétne okolnosti, prostredia a typy správania, ktoré spoľahlivo spúšťajú moju obrannú reakciu.", "reflectionPrompt": "Poznanie vlastných spúšťačov ich zbavuje sily prekvapenia." },
+    "18": { "text": "Dokážem sa prichytiť uprostred starého emocionálneho scenára skôr, než sa odohrá až do konca.", "reflectionPrompt": "Prerušenie návyku je prvým krokom skutočnej premeny." },
+    "19": { "text": "Rozumiem koreňom svojich opakujúcich sa neistôt a tomu, ako sa prejavujú v pracovných či osobných vzťahoch.", "reflectionPrompt": "Pochopenie minulosti jej bráni vydávať sa za prítomnosť." },
+    "20": { "text": "Všímam si, keď je moja túžba kontrolovať výsledky v skutočnosti nepriznaným strachom hľadajúcim uistenie.", "reflectionPrompt": "Kontrola býva často strachom v maske sebavedomia." },
+    "21": { "text": "Dokážem vystopovať kolobeh svojho preťažovania sa záväzkami a rozumiem, prečo sa mi ťažko nastavujú včasné hranice.", "reflectionPrompt": "Problémy s hranicami často pramenia z nepreskúmanej potreby vyhovieť." },
+    "22": { "text": "Vidím, ako moje obranné mechanizmy (humor, racionalizácia, mlčanie) slúžia na udržiavanie ostatných v bezpečnom odstupe.", "reflectionPrompt": "Obrany nás kedysi chránili; dnes nás však často izolujú." },
+    "23": { "text": "Dokážem sa poučiť z opakujúcich sa vzťahových konfliktov namiesto toho, aby som z nich obviňoval výlučne druhú osobu.", "reflectionPrompt": "Skúmanie vlastného podielu v každej dynamike je miestom, kde sa začína sloboda konania." },
+    "24": { "text": "Dokážem na sebe rozpoznať prvé príznaky emocionálneho vyčerpania týždne predtým, než nastane kolaps.", "reflectionPrompt": "Jemné signály sa riešia ľahšie než úplná kríza." },
+    "25": { "text": "Dokážem niekoho pozorne počúvať bez toho, aby som si v duchu pripravoval odpoveď alebo ponúkal nevyžiadané rady.", "reflectionPrompt": "Čisté počúvanie je jednou z najvyšších foriem ľudskej štedrosti." },
+    "26": { "text": "Dokážem úprimne uznať pocity druhého človeka, aj keď sa jeho pohľad zásadne líši od môjho.", "reflectionPrompt": "Uznanie pocitov nevyžaduje súhlas; vyžaduje rešpekt." },
+    "27": { "text": "Zachytím nevyslovený smútok, starosti alebo napätie u priateľov či kolegov bez toho, aby ich museli nahlas vysloviť.", "reflectionPrompt": "Emocionálna citlivosť zachytáva to, čo slová často skrývajú." },
+    "28": { "text": "Dokážem ponúknuť útechu bez toho, aby som bolesť druhého človeka obrátil na svoje vlastné minulé skúsenosti.", "reflectionPrompt": "Skutočná prítomnosť ponecháva pozornosť na tom, kto práve trpí." },
+    "29": { "text": "Zachovávam empatiu aj voči ľuďom, ktorí konajú zo strachu alebo z nepreskúmanej bolesti.", "reflectionPrompt": "Súcit vidí zranenie za obranným brnením." },
+    "30": { "text": "Aktívne sa snažím porozumieť životným skúsenostiam a kultúrnemu zázemiu, ktoré formujú pohľad druhých na svet.", "reflectionPrompt": "Zvedavosť rozpúšťa úzkosť vlastných domnienok." },
+    "31": { "text": "Dokážem udržať emocionálny priestor pre slzy alebo smútok druhého bez naliehavej potreby ho hneď rozveseliť.", "reflectionPrompt": "Tiché bytie s druhým býva často liečivejšie než nútený optimizmus." },
+    "32": { "text": "Dokážem sa tešiť z úspechov a šťastia druhých bez tichej závisti alebo porovnávania.", "reflectionPrompt": "Zdieľaná radosť znásobuje emocionálnu hojnosť." },
+    "33": { "text": "Po príchode do miestnosti alebo na stretnutie rýchlo vycítim emocionálnu atmosféru a nevyslovenú hierarchiu.", "reflectionPrompt": "Každá skupina má jemné energetické nastavenie, ktoré stojí za to vnímať." },
+    "34": { "text": "Viem, ako viesť konštruktívny dialóg medzi ľuďmi s protichodnými názormi bez eskalácie nepriateľstva.", "reflectionPrompt": "Spájanie rozdielov si vyžaduje udržanie pokojného stredu." },
+    "35": { "text": "Tón svojej komunikácie premyslene prispôsobujem emocionálnej pripravenosti a kontextu poslucháčov.", "reflectionPrompt": "Načasovanie a tón určujú, či môže byť pravda prijatá." },
+    "36": { "text": "Všimnem si, keď sa niekto v rozhovore cíti vylúčený alebo prekričaný, a jemne vytvorím priestor pre jeho hlas.", "reflectionPrompt": "Prijatie vzniká v drobných okamihoch ľudskej komunikácie." },
+    "37": { "text": "Dokážem s tichou dôstojnosťou a pevnosťou odmietnuť pozvanie alebo vystúpiť z nezdravej skupinovej dynamiky.", "reflectionPrompt": "Zdravé hranice chránia dlhodobú kvalitu vzťahov." },
+    "38": { "text": "Rozumiem tomu, ako organizačný tlak a systémové stimuly formujú medziľudské správanie na pracovisku.", "reflectionPrompt": "Rozlišovanie systémového tlaku od osobného zlého úmyslu prináša jasnosť." },
+    "39": { "text": "Dokážem zmierniť kolektívnu úzkosť v tíme tým, že zostanem pokojný, ukotvený a jasný.", "reflectionPrompt": "Pokojný nervový systém je v nepokojných časoch nákazlivý." },
+    "40": { "text": "Vzťahy budujem na vzájomnom rešpekte, dôvere a zdieľaných hodnotách, nie iba na jednorazovom prospechu.", "reflectionPrompt": "Trvalé väzby stoja na skutočnom ľudskom súznení." },
+    "41": { "text": "Dokážem vyjadriť náročnú spätnú väzbu priamo a jasne bez sarkazmu, pasívnej agresie alebo krutosti.", "reflectionPrompt": "Priama jasnosť je prejavom úcty vo vzťahu." },
+    "42": { "text": "Dokážem otvorene povedať „neviem“ alebo „urobil som chybu“ bez obranných postojov.", "reflectionPrompt": "Intelektuálna pokora buduje obrovskú dôveryhodnosť." },
+    "43": { "text": "Jasne pomenúvam svoje potreby a hranice namiesto toho, aby som očakával, že mi ostatní budú čítať myšlienky.", "reflectionPrompt": "Nevyslovené očakávania sú vopred naplánované krivdy." },
+    "44": { "text": "Na citlivé rozhovory si volím vhodný spôsob (osobne, hlasom, písomne), namiesto toho, aby som sa schovával za krátke správy.", "reflectionPrompt": "Citlivé témy patria do živého hlasu a prítomnosti." },
+    "45": { "text": "Keď sa ospravedlňujem, beriem plnú zodpovednosť za svoj dopad bez pridávania ospravedlňujúcich „ale“ alebo výhovoriek.", "reflectionPrompt": "Čisté ospravedlnenie lieči to, čo obhajoba ešte viac rozbíja." },
+    "46": { "text": "Počúvam s cieľom porozumieť, nie preto, aby som si v hlave chystal protiargument, kým druhý ešte hovorí.", "reflectionPrompt": "Prítomnosť počas rozhovoru je protiliekom na nedorozumenia." },
+    "47": { "text": "Dokážem nesúhlasiť s niečím názorom a zároveň zachovať úctu a dôstojnosť voči nemu ako človeku.", "reflectionPrompt": "Oddelenie myšlienok od ľudskej hodnoty pozdvihuje rozhovor." },
+    "48": { "text": "Hovorím s rozvážnym zámerom a volím slová, ktoré objasňujú a budujú, nie provokujú či roznecujú spor.", "reflectionPrompt": "Vedomé slová podporujú porozumenie a pokoj." }
+  }
+}

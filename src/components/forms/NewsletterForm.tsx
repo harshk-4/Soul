@@ -4,8 +4,10 @@ import React, { useState } from 'react';
 import { ArrowRight, Check, Loader2 } from 'lucide-react';
 import { newsletterSchema } from '@/lib/validation/schemas';
 import { OFFICIAL_EMAIL } from '@/lib/seo/metadata';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export function NewsletterForm() {
+  const { t } = useLanguage();
   const [email, setEmail] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -18,7 +20,7 @@ export function NewsletterForm() {
     setError(null);
     const parsed = newsletterSchema.safeParse({ email });
     if (!parsed.success) {
-      setError(parsed.error.issues[0]?.message || 'Please enter a valid email address');
+      setError(t.newsletter.invalidEmail);
       return;
     }
 
@@ -37,8 +39,7 @@ export function NewsletterForm() {
 
       if (!response.ok || !payload?.ok) {
         setError(
-          payload?.error ||
-            `Unable to subscribe right now. You can reach us at ${OFFICIAL_EMAIL}.`
+          payload?.error || `${t.newsletter.unablePrefix} ${OFFICIAL_EMAIL}.`
         );
         return;
       }
@@ -46,9 +47,7 @@ export function NewsletterForm() {
       setSubscribed(true);
       setEmail('');
     } catch {
-      setError(
-        `Network error while subscribing. Please try again or email ${OFFICIAL_EMAIL}.`
-      );
+      setError(`${t.newsletter.networkErrorPrefix} ${OFFICIAL_EMAIL}.`);
     } finally {
       setIsSubmitting(false);
     }
@@ -61,7 +60,7 @@ export function NewsletterForm() {
         className="inline-flex items-center gap-2 text-sm text-secondary-fixed-dim bg-surface-bright/10 px-4 py-2.5 rounded"
       >
         <Check className="w-4 h-4 text-secondary-fixed shrink-0" />
-        <span>You are subscribed to our quiet dispatches.</span>
+        <span>{t.newsletter.success}</span>
       </div>
     );
   }
@@ -70,7 +69,7 @@ export function NewsletterForm() {
     <div className="space-y-2 max-w-md">
       <form onSubmit={handleSubscribe} noValidate className="flex w-full">
         <label htmlFor="newsletter-email" className="sr-only">
-          Email address for The Quiet Dispatch newsletter
+          {t.newsletter.inputLabel}
         </label>
         <input
           id="newsletter-email"
@@ -82,7 +81,7 @@ export function NewsletterForm() {
             setEmail(e.target.value);
             if (error) setError(null);
           }}
-          placeholder="Enter your email address"
+          placeholder={t.newsletter.placeholder}
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? 'newsletter-error' : undefined}
           className="min-w-0 flex-1 bg-surface-bright/10 px-4 py-3 rounded-l text-surface-bright placeholder:text-surface-container-high/60 text-sm focus:outline-none focus:bg-surface-bright/15 focus-visible:ring-2 focus-visible:ring-secondary-fixed border-y border-l border-surface-bright/20"
@@ -91,7 +90,7 @@ export function NewsletterForm() {
           type="submit"
           disabled={isSubmitting}
           className="bg-surface-bright text-primary px-5 py-3 rounded-r text-sm font-medium hover:bg-surface-container-high transition-colors flex items-center justify-center disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-fixed"
-          aria-label="Subscribe to newsletter"
+          aria-label={t.newsletter.submitAria}
         >
           {isSubmitting ? (
             <Loader2 className="w-4 h-4 animate-spin" />

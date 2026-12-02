@@ -1,0 +1,840 @@
+{
+  "routeMeta": {
+    "/": {
+      "title": "SoulfulI – Emotional Intelligence & Holistic Wellbeing",
+      "description": "Discover SoulfulI, a space for emotional intelligence, holistic wellbeing, experiential learning and transformative retreats. Explore workshops, corporate training and the Soulful Intelligence EQ Audit."
+    },
+    "/our-story": {
+      "title": "Our Story — SoulfulI",
+      "description": "Becoming more yourself. SoulfulI began with a simple question: what happens when we stop treating personal growth as something to complete, and start experiencing it as something to live?"
+    },
+    "/what-we-offer": {
+      "title": "Emotional Intelligence, Wellbeing & Experiences | SoulfulI",
+      "description": "Explore SoulfulI offerings: Experiential Workshops for Schools & Colleges, Corporate Training, the Soulful Intelligence EQ Audit, and Quiet Bloom Retreats."
+    },
+    "/what-makes-us-different": {
+      "title": "Beyond the Ordinary – The SoulfulI Approach",
+      "description": "Explore how SoulfulI goes beyond the ordinary by integrating emotional intelligence, holistic wellbeing, mindfulness, lived experience, and Indian wisdom into conscious living."
+    },
+    "/community": {
+      "title": "Join Our Community | SoulfulI",
+      "description": "Be part of the SoulfulI community for emotional intelligence, holistic wellbeing, experiential workshops, retreats, and meaningful conversations."
+    },
+    "/contact": {
+      "title": "Contact SoulfulI | SOULFULL Collective LLP",
+      "description": "Contact SoulfulI (SOULFULL Collective LLP) in East of Kailash, New Delhi, India. Reach us by phone, email, or direct message regarding workshops, corporate training, and retreats."
+    },
+    "/eq-audit": {
+      "title": "Soulful Intelligence EQ Audit | SoulfulI",
+      "description": "Take the Soulful Intelligence EQ Audit by SoulfulI — a quiet 48-question reflective self-discovery mirror across six dimensions of emotional awareness, regulation, empathy, and intentional communication."
+    },
+    "/schools-colleges": {
+      "title": "Emotional Intelligence Workshops for Schools & Colleges | SoulfulI",
+      "description": "Nurturing Emotionally Intelligent Minds through experiential workshops for schools and colleges. SoulfulI brings emotional literacy, self-awareness, and mindful communication into classrooms."
+    },
+    "/organisations": {
+      "title": "Corporate Emotional Intelligence Training | SoulfulI",
+      "description": "Corporate emotional intelligence training and conscious leadership programs by SoulfulI. Strengthen self-awareness, team wellbeing, and intentional workplace communication."
+    },
+    "/quiet-bloom": {
+      "title": "Quiet Bloom Retreat – February 2027 | SoulfulI",
+      "description": "Join SoulfulI’s Quiet Bloom Retreat from 12 February – 17 February, 2027 in Dharamshala, Himachal Pradesh. Download the official brochure and register for our Himalayan gathering."
+    },
+    "/privacy": {
+      "title": "Privacy Policy | SoulfulI",
+      "description": "How SoulfulI (SOULFULL Collective LLP) collects, protects, and respects your personal and reflective information."
+    },
+    "/terms": {
+      "title": "Terms of Service | SoulfulI",
+      "description": "Terms of Service governing the use of the SoulfulI (SOULFULL Collective LLP) website, EQ Audit, workshops, corporate training, and retreats."
+    }
+  },
+  "shared": {
+    "closingCta": {
+      "eyebrow": "The Blooming Continues",
+      "title": "What might change first?",
+      "description": "Personal transformation does not happen by accumulating information. It begins when you pause, listen to your inner world, and choose to live intentionally.",
+      "primaryCtaText": "Take the EQ Audit",
+      "secondaryCtaText": "Explore Our Story"
+    },
+    "offeringCard": {
+      "defaultCta": "Explore Pathway"
+    },
+    "whatsappSection": {
+      "badge": "Quiet Bloom Retreat by SoulfulI",
+      "heading": "Stay Connected with Quiet Bloom",
+      "description": "Follow our WhatsApp channel for retreat updates, announcements, important information, and moments from our Quiet Bloom journey.",
+      "cards": [
+        {
+          "title": "Retreat Updates",
+          "description": "Announcements, logistical details, and gathering timelines."
+        },
+        {
+          "title": "Journey Moments",
+          "description": "Quiet reflections, nature vignettes, and stories from the valley."
+        },
+        {
+          "title": "Noise-Free Space",
+          "description": "Intentional channel broadcasts with zero group chat noise."
+        }
+      ],
+      "cta": "Follow Our WhatsApp Channel",
+      "ctaAria": "Follow Our WhatsApp Channel (opens in a new tab)"
+    }
+  },
+  "system": {
+    "error": {
+      "eyebrow": "A Momentary Disruption",
+      "heading": "Even the calmest waters experience a ripple.",
+      "description": "An unexpected interruption occurred while loading this page. Please try refreshing or return to the sanctuary.",
+      "tryAgain": "Try Again",
+      "returnHome": "Return Home"
+    },
+    "notFound": {
+      "eyebrow": "404 · Uncharted Pathway",
+      "heading": "A quiet pause on an unmapped trail.",
+      "description": "The page you are looking for has been moved or does not exist. Take a breath and return to familiar ground.",
+      "returnHome": "Return Home",
+      "exploreOfferings": "Explore Offerings"
+    }
+  },
+  "ourStory": {
+    "hero": {
+      "badge": "Origin Narrative",
+      "title": "Becoming more yourself.",
+      "subtitle": "SoulfulI began with a simple question: what happens when we stop treating personal growth as something to complete, and start experiencing it as something to live?",
+      "imageCaption": "Path of Unhurried Attention — Chapter I",
+      "videoAria": "Calm editorial video representing reflection and personal growth"
+    },
+    "manifesto": {
+      "eyebrow": "Our Stance",
+      "quote": "We do not believe human beings are broken machines needing fixing. We believe human beings are living organisms needing understanding, ground, and room to breathe.",
+      "subtext": "SoulfulI exists to build quiet spaces, diagnostics, and guided frameworks where understanding becomes lived reality."
+    },
+    "deeper": {
+      "imageAlt": "Person meditating peacefully on wooden dock at sunset",
+      "eyebrow": "A Deeper Story",
+      "headingLine1": "Not a Grand Revelation.",
+      "headingLine2": "Just a Quiet Awakening.",
+      "lead": "SoulfulI began with a simple question: what happens when we stop treating personal growth as something to complete and start experiencing it as something to live?",
+      "p1": "Our journey is rooted in the understanding that difficult chapters can become teachers. Self-worth, vulnerability, wellbeing, and personal growth are not separate parts of life. They are connected experiences that shape how we understand ourselves and the world around us.",
+      "p2": "This understanding became the foundation for SoulfulI and the work we are developing through emotional intelligence, mindfulness, and practical spirituality.",
+      "p3": "We believe growth is not about becoming someone entirely different. It is about becoming more yourself, with greater awareness, empathy, resilience, and intention."
+    },
+    "triad": {
+      "eyebrow": "The Triad",
+      "title": "The Three Essential Human Inquiries",
+      "subtitle": "How we bridge emotional intelligence, conscious mindfulness, and non-dogmatic spirituality.",
+      "items": [
+        {
+          "title": "The Inquiry of the Mind (Emotional Intelligence)",
+          "description": "Cognitive clarity alone is insufficient without emotional literacy. We cultivate the ability to recognize, name, and understand the internal currents that govern our thoughts and behaviors."
+        },
+        {
+          "title": "The Inquiry of the Heart (Human Connection & Mindfulness)",
+          "description": "Living without presence isolates us in our own heads. We develop grounded empathy, conscious listening, and the vulnerability required to connect authentically with others."
+        },
+        {
+          "title": "The Inquiry of the Spirit (Meaning & Intention)",
+          "description": "Spirituality without dogma is the pursuit of purpose, reverence, and alignment. We help you anchor your daily labor and choices in what is deeply enduring."
+        }
+      ]
+    },
+    "tenets": {
+      "eyebrow": "Principles",
+      "title": "What We Believe About Transformation",
+      "subtitle": "The fundamental commitments that guide every program, assessment, and retreat we design.",
+      "items": [
+        {
+          "number": "01",
+          "title": "A Mirror, Not a Verdict",
+          "description": "Self-discovery should never feel like a clinical trial or performance review. We provide quiet reflective mirrors that illuminate without judging."
+        },
+        {
+          "number": "02",
+          "title": "Integration over Accumulation",
+          "description": "True personal growth is not about reading fifty more books or checking off habits. It is about deeply integrating one truth into how you speak and live."
+        },
+        {
+          "number": "03",
+          "title": "Unhurried Pacing",
+          "description": "The nervous system cannot transform under artificial urgency. Real change requires spaciousness, patience, and natural rhythm."
+        },
+        {
+          "number": "04",
+          "title": "Grounded in Reality",
+          "description": "Wisdom is meaningless if it cannot survive a difficult Monday morning meeting or a strained family dinner. Our practices are built for everyday human existence."
+        }
+      ]
+    },
+    "closing": {
+      "eyebrow": "The Journey Awaits",
+      "title": "Begin with where you are right now.",
+      "description": "The first step is simply noticing your internal weather with honest clarity.",
+      "primaryCta": "Take the EQ Audit",
+      "secondaryCta": "Explore Offerings"
+    }
+  },
+  "whatWeOffer": {
+    "hero": {
+      "imageAlt": "Solitary figure walking along a green hillside path toward misty hills",
+      "eyebrow": "Ecosystem Overview",
+      "title": "Portals into self-knowledge and intentional living.",
+      "subtitle": "Whether you are beginning with personal self-discovery, stepping into a mountain retreat, or transforming how your organisation communicates, SoulfulI offers grounded human pathways."
+    },
+    "ecosystem": {
+      "eyebrow": "The SoulfulI Ecosystem",
+      "title": "Ways to begin your journey",
+      "subtitle": "One ecosystem. Four distinct pathways. Begin where you are and grow at your own pace.",
+      "ctaText": "Explore Pathway",
+      "items": {
+        "schools-colleges": {
+          "title": "Nurturing Emotionally Intelligent Minds",
+          "tagline": "Experiential Workshops for Schools & Colleges",
+          "fullDescription": "Modern education trains analytical aptitude while leaving emotional resilience and self-awareness untended. SoulfulI partners with schools and colleges to offer foundational emotional intelligence and dialogue practices.",
+          "badgeText": "Schools & Colleges",
+          "imageAlt": "Young Indian peers engaged in warm, thoughtful conversation outdoors in a meadow",
+          "outcomes": [
+            "Emotional literacy and regulation tools",
+            "Non-defensive dialogue and conflict care",
+            "Stress and performance anxiety mitigation",
+            "Cultivation of intrinsic purpose and agency"
+          ]
+        },
+        "organisations": {
+          "title": "Corporate Training",
+          "tagline": "Leading with the heart, not just the numbers.",
+          "fullDescription": "Organisations invest heavily in skills and strategy, yet leaders and teams often carry pressure, friction, and disconnection quietly. SoulfulI brings emotional intelligence, self-awareness, and human-centred communication into the way people work and lead.",
+          "badgeText": "Corporate Training",
+          "imageAlt": "Team members participating in a guided corporate wellness and mindfulness training session in a bright office space",
+          "outcomes": [
+            "Emotional intelligence to recognize reactive states",
+            "Reflective space for self-aware leadership",
+            "Intentional, non-defensive communication",
+            "Strengthened trust and empathetic team dynamics"
+          ]
+        },
+        "eq-audit": {
+          "title": "Take the EQ Audit",
+          "tagline": "A mirror, not a verdict.",
+          "fullDescription": "The EQ Audit is a quiet diagnostic mirror designed to help you perceive your habitual emotional dynamics with clarity and compassion. In twenty unhurried minutes, you map your inner landscape and uncover where intentional growth begins.",
+          "badgeText": "Self-Discovery Mirror",
+          "imageAlt": "Person standing in calm shallow reflective water beneath a soft twilight sky",
+          "outcomes": [
+            "Visual 6-dimension Inner Map profile",
+            "Identification of core emotional strengths",
+            "Insight into unconscious reactive patterns",
+            "Personalized reflective growth recommendations"
+          ]
+        },
+        "quiet-bloom": {
+          "title": "Quiet Bloom Retreats",
+          "tagline": "12–17 February 2027 · Slow down without falling behind.",
+          "fullDescription": "Quiet Bloom Retreat is a sanctuary for conscious stillness. Set in Dharamshala, Himachal Pradesh, with our upcoming gathering scheduled for 12 February – 17 February, 2027, this unhurried experience brings together mindful movement, guided reflection, and mountain solitude.",
+          "badgeText": "12–17 Feb 2027 · Retreat",
+          "imageAlt": "Misty green Himalayan hillside village overlooking terraced mountain slopes",
+          "outcomes": [
+            "Deep nervous system restoration in nature",
+            "Guided meditation and walking contemplation",
+            "Intimate dialogue circles with fellow seekers",
+            "Unstructured time for journaling and mountain air"
+          ]
+        }
+      }
+    }
+  },
+  "whatMakesUsDifferent": {
+    "hero": {
+      "imageAlt": "Moss-covered meditating stone statue in a tranquil sunlit green forest sanctuary",
+      "eyebrow": "The SoulfulI Philosophy",
+      "title": "Beyond the Ordinary",
+      "subtitleItalic": "We Do Not Separate the Mind, the Heart, and the Spirit.",
+      "description": "We do not treat spirituality as a mood board, mindfulness as a five-minute app notification, or emotional intelligence as a productivity hack for the workplace."
+    },
+    "intro": {
+      "lead": "We treat all three as disciplines—practical, learnable, and grounded in real life rather than performance.",
+      "body": "Every framework we teach has been lived before it was taught. Every practice we offer is meant to be carried home, not left behind in the workshop room."
+    },
+    "differentiators": {
+      "eyebrow": "Beyond the Ordinary",
+      "title": "Seven principles that shape our approach.",
+      "subtitle": "A different way of understanding emotional intelligence, mindfulness, spirituality, and human growth.",
+      "items": [
+        {
+          "number": "01",
+          "title": "We Refuse to Separate the Mind, the Heart, and the Spirit",
+          "description": "Most Emotional Intelligence programmes stop at the workplace. Most spiritual offerings stop at the self. Most mindfulness content stops at an app notification. SoulfulI was built in the space between all three, because we do not believe those boundaries reflect how people actually experience their lives.",
+          "imageAlt": "Silhouette standing on a calm beach at sunset with arms open toward the horizon"
+        },
+        {
+          "number": "02",
+          "title": "Practical Spirituality, Not Performance Spirituality",
+          "description": "We approach spirituality as a journey of self-discovery, meaning, and connection, not a set of rules to follow or a brand aesthetic to adopt. Our spaces for reflection, meditation, and conscious living are intentionally non-dogmatic, so that people from every belief system can engage with purpose and interconnectedness on their own terms.",
+          "imageAlt": "Silent figure meditating over tranquil blue dusk water"
+        },
+        {
+          "number": "03",
+          "title": "Mindfulness as Practice, Not Product",
+          "description": "We do not treat mindfulness as a feature to bolt onto a workshop. It is the discipline of noticing—breath, body, emotion, moment—that runs underneath everything else we teach. Every session, retreat, and course we design carries mindfulness as its foundation, not its garnish.",
+          "imageAlt": "Person seated cross-legged on dark coastal rocks overlooking the evening ocean"
+        },
+        {
+          "number": "04",
+          "title": "Lived Experience Over Borrowed Theory",
+          "description": "Our facilitators do not teach emotional intelligence from a place of having mastered it. They teach it as people still practising it, using real chapters of real lives to illustrate each competency, so participants encounter self-awareness, empathy, and emotional agility as lived realities rather than definitions on a slide.",
+          "imageAlt": "Three young adults seated outdoors in authentic, unhurried dialogue"
+        },
+        {
+          "number": "05",
+          "title": "Indian Wisdom, Modern Application",
+          "description": "Through our collaboration with Window to Bharat, we bring India's long-standing traditions of inner balance, holistic healing, and mindful living into contemporary settings, corporate teams, college classrooms, and personal growth journeys, without diluting either the tradition or the science.",
+          "imageAlt": "People working harmoniously in golden fields beneath forested Indian foothills"
+        },
+        {
+          "number": "06",
+          "title": "Holistic by Design, Not by Add-On",
+          "description": "Yoga, meditation, emotional intelligence training, village immersion, nature connection, and reflective community—these are not separate modules bolted together. They are treated as one integrated way of being, because emotional health, spiritual grounding, and everyday living were never meant to be managed in separate compartments.",
+          "imageAlt": "Figure meditating on a wooden dock over a still lake at golden dawn"
+        },
+        {
+          "number": "07",
+          "title": "Community Over Content",
+          "description": "We are not building a library of content to be consumed and forgotten. We are building a community that shows up for each other's growth, through the EQ Audit, through courses, through workshops, through retreats, and through the conversations that continue long after each of those ends.",
+          "imageAlt": "Friends gathered peacefully together on a mountain ridge at sunset"
+        }
+      ]
+    },
+    "closingMessage": {
+      "eyebrow": "A Different Way Forward",
+      "title": "Growth is not a checklist.",
+      "body": "It is a practice that becomes part of how we live, relate, decide, and show up in the world."
+    },
+    "closing": {
+      "eyebrow": "Experience the Difference",
+      "title": "Start by seeing where you are.",
+      "description": "The EQ Audit offers a clearer mirror into your emotional patterns. Not a verdict, but an invitation to grow.",
+      "primaryCta": "Take the EQ Audit",
+      "secondaryCta": "Read Our Story"
+    }
+  },
+  "communityPage": {
+    "hero": {
+      "imageAlt": "Group of friends sitting together on a grassy mountain ridge overlooking sunset peaks",
+      "eyebrow": "Join Our Community",
+      "title": "This Is Just the Beginning.",
+      "subtitle": "SoulfulI is growing into a community, not just a company. We are building this space one honest conversation, one workshop, and one retreat at a time."
+    },
+    "intro": {
+      "eyebrow": "Be Part of What Comes Next",
+      "title": "Grow slowly with the right people.",
+      "body": "We would rather grow slowly with the right people than grow fast with the wrong incentives. If any part of our work resonates with you, there are several ways to be part of what comes next."
+    },
+    "ways": {
+      "eyebrow": "Ways to Connect",
+      "title": "Find Your Way Into the Community",
+      "subtitle": "Start wherever you are. Take a step that feels meaningful to you.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Take the EQ Audit",
+          "description": "Get a clearer mirror into your own emotional patterns. The EQ Audit is an invitation to look inward, understand yourself, and discover where growth may begin.",
+          "imageAlt": "Person standing in calm shallow water reflecting the soft twilight sky",
+          "cta": "Take the EQ Audit"
+        },
+        {
+          "number": "02",
+          "title": "Follow Our Journey",
+          "description": "Follow SoulfulI on Instagram, LinkedIn, and our WhatsApp Channel for daily reflections, emotional intelligence insights, and behind-the-scenes updates from what we are building.",
+          "imageAlt": "Three young adults seated outdoors in warm candid conversation",
+          "cta": "Follow Our Channels"
+        },
+        {
+          "number": "03",
+          "title": "Join Upcoming Experiences",
+          "description": "Explore the upcoming Quiet Bloom Retreat (12 February – 17 February, 2027) in Dharamshala and register to be part of our Himalayan gathering.",
+          "imageAlt": "Misty green Himalayan hillside village overlooking terraced mountain slopes",
+          "cta": "Explore Quiet Bloom Retreat"
+        },
+        {
+          "number": "04",
+          "title": "Bring SoulfulI to Your Community",
+          "description": "If you are part of a school, college, or organisation, reach out to explore our Emotional Intelligence Course or a wellness programme for your community.",
+          "imageAlt": "People working together in golden fields beneath forested hills",
+          "cta": "Start a Conversation"
+        }
+      ]
+    },
+    "statement": {
+      "quote": "“The gap between where you are and where you can be is not a flaw. It is an invitation.”",
+      "body": "We are creating a space where emotional intelligence, mindfulness, and meaningful personal growth can continue beyond an audit, a workshop, or a retreat."
+    },
+    "social": {
+      "eyebrow": "Follow Our Journey",
+      "title": "Follow Along With What We Are Building",
+      "subtitle": "Discover reflections, insights, and updates across Instagram, LinkedIn, and our WhatsApp Channel.",
+      "instagram": "Instagram",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp Channel",
+      "contactUs": "Contact Us"
+    },
+    "closing": {
+      "eyebrow": "The Blooming Continues",
+      "title": "What might change first?",
+      "description": "If your mind, your heart, and your spirit were finally allowed to grow in the same direction at the same time, what might change first?",
+      "primaryCta": "Explore Quiet Bloom Retreat",
+      "secondaryCta": "Explore Our Offerings"
+    }
+  },
+  "schoolsPage": {
+    "hero": {
+      "badge": "Schools & Colleges",
+      "title": "Nurturing Emotionally Intelligent Minds",
+      "subtitleItalic": "Experiential Workshops for Schools & Colleges",
+      "description": "Academic institutions train critical thinking and technical acumen, yet students and faculty frequently navigate acute emotional overwhelm in silence. SoulfulI brings grounded self-awareness and emotional literacy into the classroom.",
+      "primaryCta": "Discuss an Academic Program",
+      "secondaryCta": "Explore Curriculum",
+      "imageAlt": "Young Indian peers engaged in calm, thoughtful dialogue outdoors in golden sunlight",
+      "badgeLabel": "Human-Centred Pedagogy",
+      "badgeQuote": "Cultivating emotional literacy alongside intellectual aptitude."
+    },
+    "threads": {
+      "eyebrow": "Core Competencies",
+      "title": "Four Pillars of Student Well-being",
+      "subtitle": "Modular curriculum tailored for high school seniors, undergraduates, and educator development.",
+      "moduleFooter": "Curricular Practice Module",
+      "items": [
+        {
+          "number": "01",
+          "category": "RECOGNITION",
+          "title": "Emotional Intelligence",
+          "description": "Developing the quiet capacity to recognize and name internal emotional states before they harden into reactive behavior or persistent anxiety."
+        },
+        {
+          "number": "02",
+          "category": "OBSERVATION",
+          "title": "Self-Awareness",
+          "description": "Creating non-evaluative space to observe personal habits, coping mechanisms, and unspoken internal pressures without fear of institutional judgment."
+        },
+        {
+          "number": "03",
+          "category": "DISCOURSE",
+          "title": "Mindful Communication",
+          "description": "Learning to speak with clarity, listen without immediate defense, and navigate disagreements with relational care and intellectual humility."
+        },
+        {
+          "number": "04",
+          "category": "RESILIENCE",
+          "title": "Nervous System Regulation",
+          "description": "Equipping youth and educators with daily somatic and reflective tools to mitigate performance pressure and chronic exam stress."
+        }
+      ]
+    },
+    "formSection": {
+      "badge": "Institutional Partnership",
+      "title": "Discuss a Program for Your Institution",
+      "subtitle": "Connect with our academic lead to explore guest workshops, semester curriculums, or educator retreats."
+    }
+  },
+  "organisationsPage": {
+    "hero": {
+      "badge": "Corporate Training",
+      "title": "Corporate Training",
+      "subtitleItalic": "Leading with the heart, not just the numbers.",
+      "description": "Organisations invest heavily in skills and strategy, yet leaders and teams often carry pressure, friction, and disconnection quietly. SoulfulI brings emotional intelligence, self-awareness, and human-centred communication into the way people work and lead.",
+      "primaryCta": "Discuss a Corporate Training Program",
+      "secondaryCta": "Explore Our Approach",
+      "imageAlt": "Team members participating in a guided corporate wellness and mindfulness training session in a bright office space",
+      "captionEyebrow": "Corporate Training & Conscious Leadership",
+      "captionQuote": "Emotional agility and human-centred communication under pressure."
+    },
+    "pillars": {
+      "eyebrow": "Core Competencies",
+      "title": "Four Pillars of Human-Centred Leadership",
+      "subtitle": "Modular programs tailored for emerging leaders, managers, and whole teams.",
+      "moduleFooter": "Program Module",
+      "items": [
+        {
+          "number": "01",
+          "category": "RECOGNITION",
+          "title": "Emotional Intelligence",
+          "description": "Building the capacity to recognize and name emotional states in oneself and others before they turn into reactive decisions or strained relationships."
+        },
+        {
+          "number": "02",
+          "category": "OBSERVATION",
+          "title": "Self-Aware Leadership",
+          "description": "Creating reflective space to examine leadership habits, blind spots, and unspoken pressures without fear of judgment."
+        },
+        {
+          "number": "03",
+          "category": "DISCOURSE",
+          "title": "Intentional Communication",
+          "description": "Learning to speak clearly, listen without defensiveness, and handle difficult conversations with care and honesty."
+        },
+        {
+          "number": "04",
+          "category": "CONNECTION",
+          "title": "Team Dynamics",
+          "description": "Strengthening trust, empathy, and shared understanding so teams collaborate with less friction and more ease."
+        }
+      ]
+    },
+    "formSection": {
+      "badge": "Corporate Training Inquiry",
+      "title": "Discuss a Corporate Training Program",
+      "subtitle": "Connect with our team to explore workshops, leadership programs, or team development engagements."
+    }
+  },
+  "quietBloomPage": {
+    "hero": {
+      "imageAlt": "Lush misty green Himalayan hillside village overlooking terraced mountain slopes",
+      "eyebrow": "Quiet Bloom Retreat · Dharamshala, Himachal Pradesh",
+      "datesPill": "Upcoming Retreat: 12 February – 17 February, 2027",
+      "title": "Quiet Bloom Retreat",
+      "subtitle": "Slow down without falling behind. A retreat for returning to conscious movement, grounded contemplation, and mountain silence.",
+      "registerCta": "Register Now",
+      "brochureCta": "Download Brochure"
+    },
+    "announcement": {
+      "badge": "Upcoming Retreat Announcement",
+      "title": "Quiet Bloom Retreat — February 2027",
+      "datesLabel": "Retreat Dates: 12 February – 17 February, 2027",
+      "description": "Registrations are now open for our upcoming Himalayan gathering in Dharamshala. Download the official brochure for complete programme details, and submit your registration below so our facilitator team can personally connect with you.",
+      "boxEyebrow": "Registration & Brochure",
+      "boxDescription": "Every registration is personally reviewed by our facilitators to preserve a quiet, deeply aligned cohort.",
+      "registerCta": "Register Now",
+      "brochureCta": "Download Brochure (PDF)"
+    },
+    "sanctuary": {
+      "badge": "The Mountain Sanctuary",
+      "title": "Stillness is not an indulgence. It is essential maintenance for the soul.",
+      "description": "Quiet Bloom gathers 12 thoughtful individuals in the cedar-covered hills above Dharamshala. We step away from the velocity of screens and endless production to reconnect with what is steady.",
+      "highlights": [
+        {
+          "title": "Dharamshala, HP",
+          "description": "Nestled in peaceful Himalayan pine and deodar forests overlooking the Kangra Valley."
+        },
+        {
+          "title": "12 Participants Max",
+          "description": "Intentionally small cohort to ensure privacy, spaciousness, and intimate conversation."
+        },
+        {
+          "title": "6 Days & 5 Nights",
+          "description": "Unhurried schedule designed to allow deep nervous system down-regulation."
+        },
+        {
+          "title": "Contemplative Immersion",
+          "description": "Guided morning stillness, village walking meditation, and tea pavilion inquiry circles."
+        }
+      ]
+    },
+    "rhythm": {
+      "eyebrow": "The Cadence of Presence",
+      "title": "A Sample Day in the Valley",
+      "subtitle": "No forced schedules. Everything is an invitation to listen to your natural rhythm.",
+      "schedule": [
+        {
+          "time": "06:30 — Morning",
+          "title": "Dawn Meditation & Tea",
+          "description": "Quiet sitting overlooking the valley mist followed by warm herbal infusions."
+        },
+        {
+          "time": "10:00 — Mid-Morning",
+          "title": "Forest Contemplation",
+          "description": "Guided walking practice through ancient deodar trails and stream crossings."
+        },
+        {
+          "time": "15:00 — Afternoon",
+          "title": "Spacious Solitude",
+          "description": "Dedicated unstructured time for journaling, reading, resting, or quiet dialogue."
+        },
+        {
+          "time": "18:30 — Evening",
+          "title": "Fireside Inquiry Circle",
+          "description": "Intimate shared evening reflections and nourishing locally sourced mountain dinner."
+        }
+      ]
+    },
+    "apply": {
+      "badge": "12 February – 17 February, 2027 · Registration",
+      "title": "Register for Quiet Bloom Retreat",
+      "description": "Complete the registration form below to express your interest in the February 2027 gathering. Our facilitators personally review every submission and respond within two business days."
+    }
+  },
+  "contactPage": {
+    "badge": "Contact Us",
+    "title": "Start a deliberate conversation.",
+    "subtitle": "We treat every dispatch with personal care. You will receive a thoughtful human reply within two business days. Zero automated marketing drip campaigns.",
+    "detailsEyebrow": "Official Contact Details",
+    "detailsHeading": "Contact Us",
+    "mobileNumbersLabel": "Mobile Numbers",
+    "officialEmailLabel": "Official Email",
+    "loadingForm": "Loading contact form…",
+    "commitmentsHeading": "Correspondence Commitments",
+    "responseCadenceTitle": "Response Cadence",
+    "responseCadenceText": "Personal replies within 48 business hours.",
+    "confidentialityTitle": "Complete Confidentiality",
+    "confidentialityText": "Your inquiries and reflective context remain strictly private.",
+    "officeLocationTitle": "Office Location",
+    "officeLocationText": "New Delhi, India",
+    "directEmailTitle": "Direct Electronic Mail",
+    "directEmailText": "For direct press, publishing, partnerships, or personal correspondence:",
+    "followJourneyTitle": "Follow Our Journey",
+    "followJourneyText": "Follow our ongoing reflections, contemplative dispatches, and community updates:"
+  },
+  "privacyPage": {
+    "badge": "Legal & Privacy",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last Updated: March 2026",
+    "sections": [
+      {
+        "heading": "1. Our Stance on Privacy & Self-Discovery Data",
+        "paragraphs": [
+          "SoulfulI operates as a contemplative sanctuary. Because our tools (such as the EQ Audit) involve introspective and personal self-reflection, we hold your responses with absolute respect. We collect only the minimum information necessary to calculate your results and facilitate direct correspondence."
+        ]
+      },
+      {
+        "heading": "2. Information We Collect",
+        "bullets": [
+          {
+            "label": "Self-Discovery Responses:",
+            "text": "Numerical answers provided during the EQ Audit to compute dimension metrics. Answers are processed securely on the server."
+          },
+          {
+            "label": "Inquiry Information:",
+            "text": "Name, email, phone number, and context provided willingly in lead and application forms."
+          },
+          {
+            "label": "Technical Telemetry:",
+            "text": "Minimal, privacy-first analytics to understand aggregate page interaction without personal profiling."
+          }
+        ]
+      },
+      {
+        "heading": "3. How We Use Information",
+        "paragraphs": [
+          "Your information is used exclusively to deliver your assessment insights, process retreat or corporate applications, and provide dispatch newsletters when opted in. We never sell, rent, or monetize personal or assessment data."
+        ]
+      },
+      {
+        "heading": "4. Non-Clinical Disclaimer",
+        "paragraphs": [
+          "SoulfulI assessments and programs are educational tools for personal growth and self-awareness. They do not constitute medical, psychiatric, or clinical psychological diagnoses."
+        ]
+      },
+      {
+        "heading": "5. Contact Regarding Privacy",
+        "paragraphs": [
+          "For data access, deletion, or inquiries, please contact our team at"
+        ],
+        "hasEmail": true
+      }
+    ]
+  },
+  "termsPage": {
+    "badge": "Terms & Agreements",
+    "title": "Terms of Service",
+    "lastUpdated": "Last Updated: March 2026",
+    "sections": [
+      {
+        "heading": "1. Acceptance of Terms",
+        "body": "By accessing SoulfulI websites, participating in the EQ Audit, or enrolling in programs and retreats, you agree to these Terms of Service."
+      },
+      {
+        "heading": "2. Intellectual Property & Reflection Materials",
+        "body": "All curriculum frameworks, reflection texts, Inner Map models, and design assets are the intellectual property of SoulfulI. They are provided for your personal reflection and may not be reproduced commercially without express written consent."
+      },
+      {
+        "heading": "3. Retreat Policies",
+        "body": "Quiet Bloom retreats maintain intimate group sizing. Detailed cancellation and transfer logistics are provided during enrollment confirmation."
+      },
+      {
+        "heading": "4. Mutual Respect in Communal Spaces",
+        "body": "Participants in SoulfulI virtual salons and retreat circles agree to uphold confidentiality, unhurried listening, and mutual human dignity."
+      }
+    ]
+  },
+  "forms": {
+    "common": {
+      "emailLinkPrefix": "Email",
+      "submitting": "Submitting...",
+      "discussProgram": "Discuss a Program",
+      "validation": {
+        "name": "Please provide your full name",
+        "email": "Please enter a valid email address",
+        "workEmail": "Please enter a valid work email address",
+        "institutionalEmail": "Please enter a valid institutional email address",
+        "phone": "Please enter a valid phone number (7–20 digits)",
+        "message": "Please include a brief message (at least 10 characters)",
+        "organisation": "Please provide your organisation name",
+        "designation": "Please provide your designation / department",
+        "programInterest": "Please select a program interest",
+        "targetAudience": "Please select a target audience",
+        "groupSize": "Please select estimated group size",
+        "goals": "Please tell us about your goals and context (at least 10 characters)",
+        "institution": "Please provide your school or college name",
+        "cohortSize": "Please select estimated participant count",
+        "institutionalGoals": "Please describe your institutional goals (at least 10 characters)"
+      }
+    },
+    "contact": {
+      "successTitle": "Your dispatch has been received.",
+      "successBody": "Thank you for reaching out with intentional care. A member of our team will respond personally within two business days.",
+      "sendAnother": "Send another dispatch",
+      "submitErrorFallback": "We could not send your message right now. Please email",
+      "networkError": "A network error prevented your dispatch from sending. Please check your connection or email",
+      "directlySuffix": "directly.",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Your full name",
+      "emailLabel": "Preferred Email",
+      "emailPlaceholder": "you@example.com",
+      "phoneLabel": "Phone / WhatsApp (Optional)",
+      "phonePlaceholder": "Include country code",
+      "pathwayLabel": "I'm Interested In",
+      "pathways": {
+        "general": "General Inquiry & Connection",
+        "eq-audit": "EQ Audit & Results Consultation",
+        "quiet-bloom": "Quiet Bloom Himalayan Retreat",
+        "schools": "Schools & Colleges Curriculum",
+        "organisations": "Corporate Training & Leadership Engagement",
+        "community": "Community & Upcoming Experiences"
+      },
+      "messageLabel": "Message / Intent",
+      "messagePlaceholder": "Please share a few words about what you are seeking or where you are in your journey...",
+      "sendingBtn": "Sending Dispatch...",
+      "sendBtn": "Send Message"
+    },
+    "organisation": {
+      "successTitle": "Program Inquiry Received",
+      "successBody": "Thank you for connecting with SoulfulI. Our team will review your objectives and reach out to discuss workshops, leadership programs, or team development engagements.",
+      "submitErrorFallback": "We could not submit your enquiry right now. Please email",
+      "networkError": "A network error prevented submission. Please try again or email",
+      "directlySuffix": "directly.",
+      "nameLabel": "Your Full Name",
+      "namePlaceholder": "Your full name",
+      "emailLabel": "Work Email",
+      "emailPlaceholder": "you@organisation.org",
+      "phoneLabel": "Phone (optional)",
+      "phonePlaceholder": "Include country code",
+      "organisationLabel": "Organisation Name",
+      "organisationPlaceholder": "Your organisation name",
+      "designationLabel": "Designation / Department",
+      "designationPlaceholder": "Your role or department",
+      "programLabel": "Program Interest",
+      "programPlaceholder": "Select program focus",
+      "programOptions": {
+        "Emotional Intelligence": "Emotional Intelligence",
+        "Leadership Development": "Leadership Development",
+        "Communication & Team Dynamics": "Communication & Team Dynamics",
+        "Workplace Wellbeing": "Workplace Wellbeing"
+      },
+      "audienceLabel": "Target Audience",
+      "audiencePlaceholder": "Select target audience",
+      "audienceOptions": {
+        "Emerging Leaders": "Emerging Leaders",
+        "Managers & Team Leads": "Managers & Team Leads",
+        "Senior Leadership": "Senior Leadership",
+        "Whole Teams": "Whole Teams"
+      },
+      "groupSizeLabel": "Estimated Group Size",
+      "groupSizePlaceholder": "Select group size",
+      "groupSizeOptions": {
+        "10 - 30 People": "10 - 30 People",
+        "30 - 100 People": "30 - 100 People",
+        "100+ People": "100+ People"
+      },
+      "goalsLabel": "Goals & Context",
+      "goalsPlaceholder": "Briefly describe the team dynamics, leadership priorities, or workplace culture goals you would like to address..."
+    },
+    "school": {
+      "successTitle": "Institutional Inquiry Received",
+      "successBody": "Thank you. Our educational programs lead will connect with you to discuss curriculum alignment and workshop logistics.",
+      "submitErrorFallback": "We could not submit your institutional enquiry right now. Please email",
+      "networkError": "A network error prevented submission. Please try again or email",
+      "directlySuffix": "directly.",
+      "nameLabel": "Your Full Name",
+      "namePlaceholder": "Your full name",
+      "emailLabel": "Institutional Email",
+      "emailPlaceholder": "you@institution.edu",
+      "institutionLabel": "School / University / College Name",
+      "institutionPlaceholder": "Your school or college name",
+      "roleLabel": "Designation / Department",
+      "rolePlaceholder": "Your designation or department",
+      "cohortLabel": "Target Audience",
+      "cohortPlaceholder": "Select target audience",
+      "cohortOptions": {
+        "undergraduate-students": "Undergraduate Students",
+        "high-school-seniors": "High School Seniors & Youth",
+        "faculty-educators": "Faculty & Educator Wellbeing",
+        "institutional-leadership": "Academic Leadership Circle"
+      },
+      "sizeLabel": "Estimated Group Size",
+      "sizePlaceholder": "Select estimated cohort size",
+      "sizeOptions": {
+        "20-50": "20 - 50 Students (Intensive Workshop)",
+        "50-150": "50 - 150 Students (Batch Curriculum)",
+        "150+": "150+ Campus-Wide Immersion"
+      },
+      "messageLabel": "Goals & Context",
+      "messagePlaceholder": "What emotional or self-awareness needs are you looking to support in your institution?"
+    },
+    "quietBloom": {
+      "validation": {
+        "name": "Please provide your full name.",
+        "email": "Please enter a valid email address.",
+        "phone": "Please provide an active WhatsApp number with country code.",
+        "age": "Please enter your age.",
+        "residence": "Please provide your city and country of residence.",
+        "emergencyContact": "Please provide an emergency contact (Name, Relationship & Phone Number).",
+        "intention": "Please share your hope or intention for this retreat (at least 10 characters).",
+        "consent": "You must confirm the accuracy of information and communication consent to proceed."
+      },
+      "reviewFieldsPrefix": "Please review the following fields:",
+      "submitErrorFallback": "We could not submit your retreat registration right now. Please email",
+      "networkError": "A network connection error prevented registration. Please try again or email",
+      "directlySuffix": "directly.",
+      "writeUsPrefix": "You can also write to us at",
+      "successDuplicateTitle": "Registration Confirmed 🌿",
+      "successTitle": "Thank you for registering for the Quiet Bloom Retreat. 🌿",
+      "successDefaultMsg": "Your registration details have been received. Our team will contact you on WhatsApp with further information regarding confirmation, accommodation, transportation and the retreat schedule.",
+      "syncedBadge": "Synchronized with Google Forms Responses",
+      "datesFooter": "12–17 February 2027 | Dharamshala, India",
+      "teamSignoff": "SoulfulI Team",
+      "section1Title": "1. Participant Information",
+      "section1Subtitle": "Details required for retreat coordination and official participant registration.",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Anandita Sen",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "phoneLabel": "WhatsApp Number (with country code)",
+      "phonePlaceholder": "e.g. +91 98765 43210",
+      "ageLabel": "Age",
+      "agePlaceholder": "e.g. 34",
+      "residenceLabel": "City & Country of Residence",
+      "residencePlaceholder": "e.g. New Delhi, India or London, United Kingdom",
+      "section2Title": "2. Retreat Preferences & Stay",
+      "section2Subtitle": "Helping our retreat team prepare comfortable arrangements for your Himalayan gathering.",
+      "accommodationLabel": "Accommodation Preference",
+      "accYesTitle": "Yes — Retreat Accommodation",
+      "accYesDesc": "I would like retreat accommodation arranged by SoulfulI in Dharamshala.",
+      "accNoTitle": "No — Self-arranged Lodging",
+      "accNoDesc": "I will arrange my own local lodging or accommodation in Dharamshala.",
+      "transportTitle": "Transportation Arrangement",
+      "transportPrefix": "Check this if: ",
+      "transportBold": "I will arrange my own transportation",
+      "transportSuffix": " to Dharamshala.",
+      "dietaryLabel": "Dietary Preferences, Allergies or Food Restrictions (Optional)",
+      "dietaryPlaceholder": "e.g. Vegetarian, vegan, gluten-free, nut allergy, lactose intolerance...",
+      "medicalLabel": "Medical, Accessibility or Other Requirements (Optional)",
+      "medicalPlaceholder": "Please mention any health considerations, mobility requirements, or notes our team should be aware of.",
+      "emergencyLabel": "Emergency Contact (Name + Relationship + Phone Number)",
+      "emergencyPlaceholder": "e.g. Priya Sen (Sister) — +91 98111 22334",
+      "intentionLabel": "What are you hoping to experience or gain from the Quiet Bloom Retreat?",
+      "intentionPlaceholder": "Share what calls you to Dharamshala at this juncture of your journey. What would you like to pause, understand, or explore?",
+      "consentText": "I confirm that the information provided above is accurate, and I agree to receive retreat-related communication and updates through WhatsApp. I understand that photographs/videos may be taken during the retreat for documentation and communication purposes.",
+      "submittingBtn": "Submitting Registration...",
+      "submitBtn": "Submit Registration",
+      "privacyNote": "Your information is held in strict confidence and sent directly to the SoulfulI Retreat Facilitator team."
+    }
+  }
+}

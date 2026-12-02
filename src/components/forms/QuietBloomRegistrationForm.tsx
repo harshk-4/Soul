@@ -6,6 +6,7 @@ import Input from '@/components/ui/Input';
 import Textarea from '@/components/ui/Textarea';
 import Button from '@/components/ui/Button';
 import { CheckCircle2, AlertCircle, Loader2, Sparkles, ShieldCheck } from 'lucide-react';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 interface QuietBloomFormState {
   name: string;
@@ -23,6 +24,9 @@ interface QuietBloomFormState {
 }
 
 export function QuietBloomRegistrationForm() {
+  const { t } = useLanguage();
+  const f = t.forms.quietBloom;
+
   const [formData, setFormData] = useState<QuietBloomFormState>({
     name: '',
     email: '',
@@ -71,37 +75,37 @@ export function QuietBloomRegistrationForm() {
     const newErrors: Partial<Record<keyof QuietBloomFormState, string>> = {};
 
     if (!formData.name.trim() || formData.name.trim().length < 2) {
-      newErrors.name = 'Please provide your full name.';
+      newErrors.name = f.validation.name;
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!formData.email.trim() || !emailRegex.test(formData.email.trim())) {
-      newErrors.email = 'Please enter a valid email address.';
+      newErrors.email = f.validation.email;
     }
 
     const phoneDigits = formData.phone.replace(/\D/g, '');
     if (!formData.phone.trim() || phoneDigits.length < 7) {
-      newErrors.phone = 'Please provide an active WhatsApp number with country code.';
+      newErrors.phone = f.validation.phone;
     }
 
     if (!formData.age.trim()) {
-      newErrors.age = 'Please enter your age.';
+      newErrors.age = f.validation.age;
     }
 
     if (!formData.residence.trim() || formData.residence.trim().length < 2) {
-      newErrors.residence = 'Please provide your city and country of residence.';
+      newErrors.residence = f.validation.residence;
     }
 
     if (!formData.emergencyContact.trim() || formData.emergencyContact.trim().length < 3) {
-      newErrors.emergencyContact = 'Please provide an emergency contact (Name, Relationship & Phone Number).';
+      newErrors.emergencyContact = f.validation.emergencyContact;
     }
 
     if (!formData.intention.trim() || formData.intention.trim().length < 10) {
-      newErrors.intention = 'Please share your hope or intention for this retreat (at least 10 characters).';
+      newErrors.intention = f.validation.intention;
     }
 
     if (!formData.consent) {
-      newErrors.consent = 'You must confirm the accuracy of information and communication consent to proceed.';
+      newErrors.consent = f.validation.consent;
     }
 
     setErrors(newErrors);
@@ -143,14 +147,6 @@ export function QuietBloomRegistrationForm() {
       honeypot,
     };
 
-    console.log('[QuietBloomRegistration] Submitting payload structure:', {
-      type: requestPayload.type,
-      fieldsCount: Object.keys(requestPayload.data).length,
-      accommodation: formData.accommodation,
-      transportation: formData.transportation,
-      consentConfirmed: formData.consent,
-    });
-
     try {
       const response = await fetch('/api/enquiries', {
         method: 'POST',
@@ -170,13 +166,6 @@ export function QuietBloomRegistrationForm() {
       } | null;
 
       if (!response.ok || !payload?.ok) {
-        console.error('[QuietBloomRegistration] Submission returned error status:', {
-          status: response.status,
-          statusText: response.statusText,
-          backendMessage: payload?.error || payload?.message,
-          fieldErrors: payload?.fieldErrors,
-        });
-
         if (payload?.fieldErrors) {
           setErrors((prev) => ({
             ...prev,
@@ -186,17 +175,16 @@ export function QuietBloomRegistrationForm() {
 
         const specificError =
           payload?.fieldErrors && Object.keys(payload.fieldErrors).length > 0
-            ? `Please review the following fields: ${Object.values(payload.fieldErrors).join('; ')}`
+            ? `${f.reviewFieldsPrefix} ${Object.values(payload.fieldErrors).join('; ')}`
             : payload?.error || payload?.message;
 
         setSubmitError(
           specificError ||
-            `We could not submit your retreat registration right now. Please email ${OFFICIAL_EMAIL} directly.`
+            `${f.submitErrorFallback} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
         );
         return;
       }
 
-      console.log('[QuietBloomRegistration] Registration succeeded:', payload);
       setRegistrationMeta({
         duplicate: payload.duplicate,
         googleFormsSynced: payload.googleFormsSynced,
@@ -204,10 +192,9 @@ export function QuietBloomRegistrationForm() {
         message: payload.message,
       });
       setIsSubmitted(true);
-    } catch (networkError) {
-      console.error('[QuietBloomRegistration] Network error during submission:', networkError);
+    } catch {
       setSubmitError(
-        `A network connection error prevented registration. Please try again or email ${OFFICIAL_EMAIL} directly.`
+        `${f.networkError} ${OFFICIAL_EMAIL} ${f.directlySuffix}`
       );
     } finally {
       setIsSubmitting(false);
@@ -227,27 +214,24 @@ export function QuietBloomRegistrationForm() {
           <CheckCircle2 className="w-7 h-7 text-secondary" />
         </div>
         <h3 className="font-serif text-[24px] sm:text-headline-md text-primary font-normal leading-snug">
-          {isDuplicate
-            ? 'Registration Confirmed 🌿'
-            : 'Thank you for registering for the Quiet Bloom Retreat. 🌿'}
+          {isDuplicate ? f.successDuplicateTitle : f.successTitle}
         </h3>
         <p className="font-sans text-body-md text-on-surface-variant max-w-lg mx-auto leading-relaxed">
-          {registrationMeta?.message ||
-            'Your registration details have been received. Our team will contact you on WhatsApp with further information regarding confirmation, accommodation, transportation and the retreat schedule.'}
+          {registrationMeta?.message || f.successDefaultMsg}
         </p>
 
         {isSynced && (
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed/40 text-secondary text-xs font-sans font-medium">
             <ShieldCheck className="w-3.5 h-3.5 text-secondary" />
-            <span>Synchronized with Google Forms Responses</span>
+            <span>{f.syncedBadge}</span>
           </div>
         )}
 
         <div className="pt-2 text-xs sm:text-sm font-sans font-semibold tracking-wider uppercase text-tertiary">
-          12–17 February 2027 | Dharamshala, India
+          {f.datesFooter}
         </div>
         <p className="font-serif text-sm text-primary/80 italic">
-          Soulfuli Team
+          {f.teamSignoff}
         </p>
       </div>
     );
@@ -276,7 +260,7 @@ export function QuietBloomRegistrationForm() {
           <div className="space-y-1">
             <p className="font-medium">{submitError}</p>
             <p className="text-xs text-on-error-container/80">
-              You can also write to us at{' '}
+              {f.writeUsPrefix}{' '}
               <a
                 href={`mailto:${OFFICIAL_EMAIL}`}
                 className="underline underline-offset-2 hover:opacity-80 font-semibold"
@@ -292,10 +276,10 @@ export function QuietBloomRegistrationForm() {
       <div className="space-y-5">
         <div className="border-b border-border-alt pb-3">
           <h3 className="font-serif text-xl sm:text-2xl text-primary font-normal">
-            1. Participant Information
+            {f.section1Title}
           </h3>
           <p className="text-xs sm:text-sm text-on-surface-variant mt-0.5">
-            Details required for retreat coordination and official participant registration.
+            {f.section1Subtitle}
           </p>
         </div>
 
@@ -303,10 +287,10 @@ export function QuietBloomRegistrationForm() {
           <Input
             id="participant-name"
             name="name"
-            label="Full Name"
+            label={f.nameLabel}
             required
             autoComplete="name"
-            placeholder="e.g. Anandita Sen"
+            placeholder={f.namePlaceholder}
             value={formData.name}
             onChange={handleChange}
             error={errors.name}
@@ -316,10 +300,10 @@ export function QuietBloomRegistrationForm() {
             id="participant-email"
             name="email"
             type="email"
-            label="Email Address"
+            label={f.emailLabel}
             required
             autoComplete="email"
-            placeholder="you@example.com"
+            placeholder={f.emailPlaceholder}
             value={formData.email}
             onChange={handleChange}
             error={errors.email}
@@ -331,10 +315,10 @@ export function QuietBloomRegistrationForm() {
             id="participant-phone"
             name="phone"
             type="tel"
-            label="WhatsApp Number (with country code)"
+            label={f.phoneLabel}
             required
             autoComplete="tel"
-            placeholder="e.g. +91 98765 43210"
+            placeholder={f.phonePlaceholder}
             value={formData.phone}
             onChange={handleChange}
             error={errors.phone}
@@ -344,9 +328,9 @@ export function QuietBloomRegistrationForm() {
             id="participant-age"
             name="age"
             type="text"
-            label="Age"
+            label={f.ageLabel}
             required
-            placeholder="e.g. 34"
+            placeholder={f.agePlaceholder}
             value={formData.age}
             onChange={handleChange}
             error={errors.age}
@@ -356,10 +340,10 @@ export function QuietBloomRegistrationForm() {
         <Input
           id="participant-residence"
           name="residence"
-          label="City & Country of Residence"
+          label={f.residenceLabel}
           required
           autoComplete="address-level2"
-          placeholder="e.g. New Delhi, India or London, United Kingdom"
+          placeholder={f.residencePlaceholder}
           value={formData.residence}
           onChange={handleChange}
           error={errors.residence}
@@ -370,17 +354,17 @@ export function QuietBloomRegistrationForm() {
       <div className="space-y-5 pt-4">
         <div className="border-b border-border-alt pb-3">
           <h3 className="font-serif text-xl sm:text-2xl text-primary font-normal">
-            2. Retreat Preferences &amp; Stay
+            {f.section2Title}
           </h3>
           <p className="text-xs sm:text-sm text-on-surface-variant mt-0.5">
-            Helping our retreat team prepare comfortable arrangements for your Himalayan gathering.
+            {f.section2Subtitle}
           </p>
         </div>
 
         {/* Accommodation Preference Radio Group */}
         <div className="space-y-2">
           <label className="block font-sans text-label-md uppercase tracking-wider text-on-surface-variant">
-            Accommodation Preference <span className="text-tertiary">*</span>
+            {f.accommodationLabel} <span className="text-tertiary">*</span>
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
             <label
@@ -399,9 +383,9 @@ export function QuietBloomRegistrationForm() {
                 className="mt-1 h-4 w-4 text-primary accent-primary focus:ring-primary"
               />
               <div className="text-sm">
-                <span className="font-medium text-primary block">Yes — Retreat Accommodation</span>
+                <span className="font-medium text-primary block">{f.accYesTitle}</span>
                 <span className="text-xs text-on-surface-variant mt-0.5 block leading-relaxed">
-                  I would like retreat accommodation arranged by SoulfulI in Dharamshala.
+                  {f.accYesDesc}
                 </span>
               </div>
             </label>
@@ -422,9 +406,9 @@ export function QuietBloomRegistrationForm() {
                 className="mt-1 h-4 w-4 text-primary accent-primary focus:ring-primary"
               />
               <div className="text-sm">
-                <span className="font-medium text-primary block">No — Self-arranged Lodging</span>
+                <span className="font-medium text-primary block">{f.accNoTitle}</span>
                 <span className="text-xs text-on-surface-variant mt-0.5 block leading-relaxed">
-                  I will arrange my own local lodging or accommodation in Dharamshala.
+                  {f.accNoDesc}
                 </span>
               </div>
             </label>
@@ -442,9 +426,11 @@ export function QuietBloomRegistrationForm() {
               className="mt-1 h-4 w-4 text-primary accent-primary rounded focus:ring-primary"
             />
             <div className="text-sm">
-              <span className="font-medium text-primary">Transportation Arrangement</span>
+              <span className="font-medium text-primary">{f.transportTitle}</span>
               <p className="text-xs text-on-surface-variant mt-0.5">
-                Check this if: <strong className="font-medium text-primary">I will arrange my own transportation</strong> to Dharamshala.
+                {f.transportPrefix}
+                <strong className="font-medium text-primary">{f.transportBold}</strong>
+                {f.transportSuffix}
               </p>
             </div>
           </label>
@@ -454,9 +440,9 @@ export function QuietBloomRegistrationForm() {
         <Textarea
           id="participant-dietary"
           name="dietary"
-          label="Dietary Preferences, Allergies or Food Restrictions (Optional)"
+          label={f.dietaryLabel}
           rows={3}
-          placeholder="e.g. Vegetarian, vegan, gluten-free, nut allergy, lactose intolerance..."
+          placeholder={f.dietaryPlaceholder}
           value={formData.dietary}
           onChange={handleChange}
         />
@@ -465,9 +451,9 @@ export function QuietBloomRegistrationForm() {
         <Textarea
           id="participant-medical"
           name="medical"
-          label="Medical, Accessibility or Other Requirements (Optional)"
+          label={f.medicalLabel}
           rows={3}
-          placeholder="Please mention any health considerations, mobility requirements, or notes our team should be aware of."
+          placeholder={f.medicalPlaceholder}
           value={formData.medical}
           onChange={handleChange}
         />
@@ -476,9 +462,9 @@ export function QuietBloomRegistrationForm() {
         <Input
           id="participant-emergency"
           name="emergencyContact"
-          label="Emergency Contact (Name + Relationship + Phone Number)"
+          label={f.emergencyLabel}
           required
-          placeholder="e.g. Priya Sen (Sister) — +91 98111 22334"
+          placeholder={f.emergencyPlaceholder}
           value={formData.emergencyContact}
           onChange={handleChange}
           error={errors.emergencyContact}
@@ -488,10 +474,10 @@ export function QuietBloomRegistrationForm() {
         <Textarea
           id="participant-intention"
           name="intention"
-          label="What are you hoping to experience or gain from the Quiet Bloom Retreat?"
+          label={f.intentionLabel}
           required
           rows={4}
-          placeholder="Share what calls you to Dharamshala at this juncture of your journey. What would you like to pause, understand, or explore?"
+          placeholder={f.intentionPlaceholder}
           value={formData.intention}
           onChange={handleChange}
           error={errors.intention}
@@ -509,7 +495,7 @@ export function QuietBloomRegistrationForm() {
             className="mt-1 h-4 w-4 text-primary accent-primary rounded focus:ring-primary shrink-0"
           />
           <span className="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-            I confirm that the information provided above is accurate, and I agree to receive retreat-related communication and updates through WhatsApp. I understand that photographs/videos may be taken during the retreat for documentation and communication purposes. <span className="text-tertiary">*</span>
+            {f.consentText} <span className="text-tertiary">*</span>
           </span>
         </label>
         {errors.consent && (
@@ -531,18 +517,18 @@ export function QuietBloomRegistrationForm() {
           {isSubmitting ? (
             <span className="inline-flex items-center gap-2">
               <Loader2 className="w-4 h-4 animate-spin" />
-              Submitting Registration...
+              {f.submittingBtn}
             </span>
           ) : (
             <span className="inline-flex items-center gap-2">
-              Submit Registration
+              {f.submitBtn}
               <Sparkles className="w-4 h-4" />
             </span>
           )}
         </Button>
         <p className="text-xs text-on-surface-variant/75 mt-3 flex items-center gap-1.5">
           <ShieldCheck className="w-4 h-4 text-secondary shrink-0" />
-          <span>Your information is held in strict confidence and sent directly to the SoulfulI Retreat Facilitator team.</span>
+          <span>{f.privacyNote}</span>
         </p>
       </div>
     </form>

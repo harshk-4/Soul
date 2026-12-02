@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { DimensionScore } from '@/lib/audit/scoring';
+import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export interface InnerMapRadarProps {
   scores: DimensionScore[];
@@ -9,6 +10,7 @@ export interface InnerMapRadarProps {
 }
 
 export function InnerMapRadar({ scores }: InnerMapRadarProps) {
+  const { t } = useLanguage();
   const width = 520;
   const height = 400;
   const centerX = width / 2;
@@ -34,14 +36,17 @@ export function InnerMapRadar({ scores }: InnerMapRadarProps) {
 
   const polygonPath = points.map((p) => `${p.x},${p.y}`).join(' ');
   const accessibleSummary = scores
-    .map((s) => `${s.info.name}: ${s.percentage}%`)
+    .map((s) => {
+      const dimName = t.audit.dimensions[s.dimensionId]?.name ?? s.info.name;
+      return `${dimName}: ${s.percentage}%`;
+    })
     .join(', ');
 
   return (
     <div className="w-full flex flex-col items-center justify-center relative select-none">
       <svg
         role="img"
-        aria-label={`Inner Map six-dimension profile: ${accessibleSummary}`}
+        aria-label={`${t.audit.ui.radarAriaPrefix}: ${accessibleSummary}`}
         viewBox={`0 0 ${width} ${height}`}
         className="w-full max-w-[480px] h-auto"
       >
@@ -107,6 +112,9 @@ export function InnerMapRadar({ scores }: InnerMapRadarProps) {
           const cos = Math.cos(angle);
           const textAnchor =
             cos > 0.2 ? 'start' : cos < -0.2 ? 'end' : 'middle';
+          const shortName =
+            t.audit.dimensions[score.dimensionId]?.shortName ??
+            score.info.shortName;
 
           return (
             <text
@@ -117,7 +125,7 @@ export function InnerMapRadar({ scores }: InnerMapRadarProps) {
               dominantBaseline="middle"
               className="text-[11px] font-sans font-semibold uppercase tracking-wider fill-primary"
             >
-              {score.info.shortName} ({score.percentage}%)
+              {shortName} ({score.percentage}%)
             </text>
           );
         })}
