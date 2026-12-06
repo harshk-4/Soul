@@ -1,5 +1,15 @@
 {
-  "viewFullItinerary": "Смотреть полную программу",
+  "viewFullItinerary": "СМОТРЕТЬ ПОЛНУЮ ПРОГРАММУ ↓",
+  "dayWiseHeading": "ВАШЕ 6-ДНЕВНОЕ ВНУТРЕННЕЕ ПУТЕШЕСТВИЕ",
+  "pdfDropdown": {
+    "viewAction": "Открыть PDF",
+    "downloadAction": "Скачать",
+    "languages": {
+      "en": "Английский – Открыть / Скачать PDF",
+      "ru": "Русский – Открыть / Скачать PDF",
+      "sk": "Словацкий – Открыть / Скачать PDF"
+    }
+  },
   "seeFullItinerary": "ПОСМОТРЕТЬ ПОЛНУЮ ПРОГРАММУ →",
   "showLessItinerary": "СВЕРНУТЬ",
   "downloadItineraryPdf": "СКАЧАТЬ ПОЛНУЮ ПРОГРАММУ (PDF)",

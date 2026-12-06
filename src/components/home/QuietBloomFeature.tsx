@@ -3,11 +3,10 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Calendar, MapPin, Users, Download, ArrowRight, Feather } from 'lucide-react';
+import { Calendar, MapPin, Users, ArrowRight, Feather } from 'lucide-react';
 import Badge from '@/components/ui/Badge';
 import Button from '@/components/ui/Button';
 import { getBlurProps } from '@/lib/media/imagePlaceholders';
-import { RETREAT_BROCHURE_URL } from '@/lib/seo/metadata';
 import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export default function QuietBloomFeature() {
@@ -83,17 +82,6 @@ export default function QuietBloomFeature() {
               >
                 {t.quietBloom.registerCta}
               </Button>
-
-              <a
-                href={RETREAT_BROCHURE_URL}
-                download="Soulfuli-Quiet-Bloom-Retreat-Brochure.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 py-3 sm:py-3.5 text-[14px] font-medium rounded-full bg-surface border border-border-alt text-primary hover:border-primary hover:bg-surface-alt transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shadow-xs"
-              >
-                <Download className="w-4 h-4 text-secondary" aria-hidden="true" />
-                <span>{t.quietBloom.brochureCta}</span>
-              </a>
 
               <Link
                 href="/quiet-bloom"

@@ -1,5 +1,15 @@
 {
-  "viewFullItinerary": "View Full Itinerary",
+  "viewFullItinerary": "VIEW FULL ITINERARY ↓",
+  "dayWiseHeading": "YOUR 6-DAY INNER JOURNEY",
+  "pdfDropdown": {
+    "viewAction": "View PDF",
+    "downloadAction": "Download",
+    "languages": {
+      "en": "English – View / Download PDF",
+      "ru": "Russian – View / Download PDF",
+      "sk": "Slovak – View / Download PDF"
+    }
+  },
   "seeFullItinerary": "SEE FULL ITINERARY →",
   "showLessItinerary": "SHOW LESS",
   "downloadItineraryPdf": "DOWNLOAD FULL ITINERARY (PDF)",

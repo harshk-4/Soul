@@ -366,7 +366,7 @@ export function QuietBloomRegistrationForm() {
           <label className="block font-sans text-label-md uppercase tracking-wider text-on-surface-variant">
             {f.accommodationLabel} <span className="text-tertiary">*</span>
           </label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <div className="grid grid-cols-1 gap-3 pt-1">
             <label
               className={`flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${
                 formData.accommodation === 'Yes'
@@ -386,29 +386,6 @@ export function QuietBloomRegistrationForm() {
                 <span className="font-medium text-primary block">{f.accYesTitle}</span>
                 <span className="text-xs text-on-surface-variant mt-0.5 block leading-relaxed">
                   {f.accYesDesc}
-                </span>
-              </div>
-            </label>
-
-            <label
-              className={`flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${
-                formData.accommodation === 'No'
-                  ? 'border-primary bg-surface shadow-sm'
-                  : 'border-border-alt bg-surface-alt/70 hover:bg-surface'
-              }`}
-            >
-              <input
-                type="radio"
-                name="accommodation"
-                value="No"
-                checked={formData.accommodation === 'No'}
-                onChange={() => setFormData((prev) => ({ ...prev, accommodation: 'No' }))}
-                className="mt-1 h-4 w-4 text-primary accent-primary focus:ring-primary"
-              />
-              <div className="text-sm">
-                <span className="font-medium text-primary block">{f.accNoTitle}</span>
-                <span className="text-xs text-on-surface-variant mt-0.5 block leading-relaxed">
-                  {f.accNoDesc}
                 </span>
               </div>
             </label>

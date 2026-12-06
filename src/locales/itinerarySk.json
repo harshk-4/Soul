@@ -1,5 +1,15 @@
 {
-  "viewFullItinerary": "Zobraziť celý program",
+  "viewFullItinerary": "ZOBRAZIŤ CELÝ PROGRAM ↓",
+  "dayWiseHeading": "VAŠA 6-DŇOVÁ VNÚTORNÁ CESTA",
+  "pdfDropdown": {
+    "viewAction": "Zobraziť PDF",
+    "downloadAction": "Stiahnuť",
+    "languages": {
+      "en": "Angličtina – Zobraziť / Stiahnuť PDF",
+      "ru": "Ruština – Zobraziť / Stiahnuť PDF",
+      "sk": "Slovenčina – Zobraziť / Stiahnuť PDF"
+    }
+  },
   "seeFullItinerary": "ZOBRAZIŤ CELÝ PROGRAM →",
   "showLessItinerary": "ZOBRAZIŤ MENEJ",
   "downloadItineraryPdf": "STIAHNUŤ CELÝ PROGRAM (PDF)",

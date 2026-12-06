@@ -18,6 +18,23 @@ export const RETREAT_BROCHURE_URL =
   '/brochures/soulfulli-retreat-brochure.pdf';
 export const ITINERARY_PDF_URL =
   '/brochures/Quiet_Bloom_Full_6_Day_Itinerary_One_Page.pdf';
+export const ITINERARY_PDF_OPTIONS = [
+  {
+    code: 'en',
+    url: '/brochures/Quiet_Bloom_Full_6_Day_Itinerary_One_Page.pdf',
+    filename: 'Quiet_Bloom_Full_6_Day_Itinerary_English.pdf',
+  },
+  {
+    code: 'ru',
+    url: '/brochures/Quiet_Bloom_Full_6_Day_Itinerary_Russian.pdf',
+    filename: 'Quiet_Bloom_Full_6_Day_Itinerary_Russian.pdf',
+  },
+  {
+    code: 'sk',
+    url: '/brochures/Quiet_Bloom_Full_6_Day_Itinerary_Slovak.pdf',
+    filename: 'Quiet_Bloom_Full_6_Day_Itinerary_Slovak.pdf',
+  },
+] as const;
 
 export const OFFICIAL_LOGO_PATH = '/images/soulfulli-logo.png';
 export const OFFICIAL_LOGO_WIDTH = 379;
