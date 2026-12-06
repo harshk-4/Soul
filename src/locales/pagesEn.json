@@ -488,31 +488,39 @@
   "quietBloomPage": {
     "hero": {
       "imageAlt": "Lush misty green Himalayan hillside village overlooking terraced mountain slopes",
-      "eyebrow": "Quiet Bloom Retreat · Dharamshala, Himachal Pradesh",
-      "datesPill": "Upcoming Retreat: 12 February – 17 February, 2027",
-      "title": "Quiet Bloom Retreat",
-      "subtitle": "Slow down without falling behind. A retreat for returning to conscious movement, grounded contemplation, and mountain silence.",
+      "eyebrow": "12 February – 17 February 2027 | Dharamshala, Himachal Pradesh, India | 5 Nights | 6 Days",
+      "datesPill": "12 February – 17 February 2027 | Dharamshala, Himachal Pradesh, India | 5 Nights | 6 Days",
+      "title": "QUIET BLOOM RETREAT",
+      "subtitle": "Slow down. Look within. Return differently. A thoughtfully designed Himalayan retreat for those seeking space to pause, reconnect and return with greater clarity.",
       "registerCta": "Register Now",
       "brochureCta": "Download Brochure"
     },
     "announcement": {
-      "badge": "Upcoming Retreat Announcement",
-      "title": "Quiet Bloom Retreat — February 2027",
-      "datesLabel": "Retreat Dates: 12 February – 17 February, 2027",
-      "description": "Registrations are now open for our upcoming Himalayan gathering in Dharamshala. Download the official brochure for complete programme details, and submit your registration below so our facilitator team can personally connect with you.",
-      "boxEyebrow": "Registration & Brochure",
-      "boxDescription": "Every registration is personally reviewed by our facilitators to preserve a quiet, deeply aligned cohort.",
+      "badge": "Retreat Experience",
+      "title": "QUIET BLOOM RETREAT",
+      "datesLabel": "12 February – 17 February 2027 | Dharamshala, Himachal Pradesh, India | 5 Nights | 6 Days",
+      "description": "A thoughtfully designed Himalayan retreat for those seeking space to pause, reconnect and return with greater clarity.",
+      "boxEyebrow": "READY TO PAUSE?",
+      "boxDescription": "Take six days for yourself. Limited places available | International & Indian participants welcome",
       "registerCta": "Register Now",
       "brochureCta": "Download Brochure (PDF)"
     },
+    "themes": [
+      "Mindfulness",
+      "Emotional Intelligence",
+      "Yoga & Tai Chi",
+      "Self-Awareness",
+      "Reflection & Journaling",
+      "Nature & Silence"
+    ],
     "sanctuary": {
-      "badge": "The Mountain Sanctuary",
-      "title": "Stillness is not an indulgence. It is essential maintenance for the soul.",
-      "description": "Quiet Bloom gathers 12 thoughtful individuals in the cedar-covered hills above Dharamshala. We step away from the velocity of screens and endless production to reconnect with what is steady.",
-      "partnersLabel": "Presented by SoulfulI · Venue & Retreat Partner PGA",
-      "galleryEyebrow": "The Retreat Sanctuary",
-      "galleryTitle": "Inside Our Himalayan Setting",
-      "gallerySubtitle": "Quiet spaces, mountain air, and serene accommodations in Dharamshala.",
+      "badge": "WHY DHARAMSHALA?",
+      "title": "Come for the retreat. Stay for the Himalayas.",
+      "description": "Extend your journey and explore the beauty of Himachal Pradesh. Dharamshala • Shimla • Kullu–Manali",
+      "partnersLabel": "SOULFULI · Bridging intellect & emotion · In association with PGA.",
+      "galleryEyebrow": "YOUR STAY",
+      "galleryTitle": "YOUR STAY",
+      "gallerySubtitle": "Comfortable 3★ resort-type accommodation surrounded by the Himalayan landscape.",
       "galleryAlts": [
         "Quiet Bloom Retreat sanctuary grounds in Dharamshala",
         "Peaceful Himalayan retreat room and natural wood interior",
@@ -523,25 +531,67 @@
       ],
       "highlights": [
         {
-          "title": "Dharamshala, HP",
-          "description": "Nestled in peaceful Himalayan pine and deodar forests overlooking the Kangra Valley."
+          "title": "TWIN SHARING",
+          "description": "Shared accommodation — US$ 600 / person"
         },
         {
-          "title": "12 Participants Max",
-          "description": "Intentionally small cohort to ensure privacy, spaciousness, and intimate conversation."
+          "title": "PRIVATE ROOM",
+          "description": "Single occupancy — US$ 750 / person"
         },
         {
-          "title": "6 Days & 5 Nights",
-          "description": "Unhurried schedule designed to allow deep nervous system down-regulation."
+          "title": "CHOOSE YOUR STAY",
+          "description": "3★ Resort-Type Accommodation | +12% Goods & Service Tax applicable"
         },
         {
-          "title": "Contemplative Immersion",
-          "description": "Guided morning stillness, village walking meditation, and tea pavilion inquiry circles."
+          "title": "READY TO PAUSE?",
+          "description": "WhatsApp / Telegram: +91 9990821680 | Email: connect@soulfuli.org"
         }
       ]
     },
+    "included": {
+      "heading": "WHAT'S INCLUDED",
+      "items": [
+        "3★ Resort-Type Accommodation",
+        "Three Meals Daily",
+        "Complete 6-Day Retreat Programme",
+        "Yoga, Tai Chi & Meditation Practices",
+        "Group Activities & Learning Circles",
+        "Nature & Reflection Experiences",
+        "Pick-up & Drop-off from/to Delhi Airport"
+      ],
+      "internationalNote": "International Participants: Visa and ticket assistance available if required."
+    },
+    "notIncluded": {
+      "heading": "WHAT'S NOT INCLUDED",
+      "items": [
+        "International or domestic airfare",
+        "Personal expenses",
+        "Expenses outside the retreat programme",
+        "Travel after the retreat"
+      ],
+      "importantNote": "Important: Airfare is not included in the retreat price."
+    },
+    "forYouIf": {
+      "heading": "A RETREAT FOR YOU IF…",
+      "items": [
+        "You are looking to slow down from a demanding routine",
+        "You want to develop greater self-awareness",
+        "You want to understand your emotions better",
+        "You want to reconnect with yourself and nature",
+        "You want to meet like-minded people",
+        "You want to create space for reflection and conscious living"
+      ]
+    },
+    "finalCta": {
+      "heading": "READY TO PAUSE?",
+      "subheading": "Take six days for yourself.",
+      "learnMore": "Learn more & apply: www.soulfuli.org",
+      "whatsapp": "WhatsApp / Telegram: +91 9990821680",
+      "email": "Email: connect@soulfuli.org",
+      "note": "Limited places available | International & Indian participants welcome"
+    },
     "apply": {
-      "badge": "12 February – 17 February, 2027 · Registration",
+      "badge": "12 February – 17 February 2027 · Registration",
       "title": "Register for Quiet Bloom Retreat",
       "description": "Complete the registration form below to express your interest in the February 2027 gathering. Our facilitators personally review every submission and respond within two business days."
     }

@@ -1,12 +1,40 @@
 {
   "viewFullItinerary": "Zobraziť celý program",
+  "seeFullItinerary": "ZOBRAZIŤ CELÝ PROGRAM →",
+  "showLessItinerary": "ZOBRAZIŤ MENEJ",
   "downloadItineraryPdf": "STIAHNUŤ CELÝ PROGRAM (PDF)",
   "badge": "6-dňová vedená cesta",
-  "title": "Quiet Bloom — Kompletný 6-dňový program",
+  "title": "VAŠA 6-DŇOVÁ VNÚTORNÁ CESTA",
   "dates": "12. februára – 17. februára 2027",
   "location": "Dharamshala, Himáčalpradéš, India",
   "duration": "5 nocí | 6 dní",
-  "intro": "Vedená vnútorná cesta od príchodu a pozorovania cez porozumenie a vedomú odpoveď až k odovzdaniu a preneseniu praxe domov.",
+  "intro": "Premyslene navrhnutý himalájsky pobyt pre tých, ktorí hľadajú priestor na zastavenie, znovunapojenie a návrat s väčšou jasnosťou.",
+  "wordDocDays": [
+    {
+      "day": "Deň 1 — PRÍCHOD A UVOĽNENIE",
+      "activities": "Príchod • Privítanie • Orientácia • Vedomé zabývanie • Otvárací kruh"
+    },
+    {
+      "day": "Deň 2 — UVEDOMENIE",
+      "activities": "Všímavosť • Meditácia • Joga a Tai Chi • Emocionálne uvedomenie • Reflexia"
+    },
+    {
+      "day": "Deň 3 — PREPOJENIE",
+      "activities": "Vnútorná reflexia • Skupinové aktivity • Učiace kruhy • Zážitok v prírode • Písanie denníka"
+    },
+    {
+      "day": "Deň 4 — ÍSŤ HLBŠIE",
+      "activities": "Praktiky všímavosti • Emocionálna inteligencia • Ticho a reflexia • Vedený zážitok v prírode"
+    },
+    {
+      "day": "Deň 5 — INTEGRÁCIA",
+      "activities": "Ranná prax • Reflexia • Skupinové učenie • Osobná integrácia • Záverečný kruh"
+    },
+    {
+      "day": "Deň 6 — NÁVRAT",
+      "activities": "Ranná prax • Osobná reflexia • Záverečné stretnutie • Odchod"
+    }
+  ],
   "journey": {
     "eyebrow": "Cesta pobytu",
     "stages": ["PRÍCHOD", "POZOROVANIE", "POROZUMENIE", "ODPOVEĎ", "ODOVZDANIE", "NÁVRAT"],

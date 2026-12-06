@@ -6,7 +6,7 @@ import { createPageMetadata } from '@/lib/seo/metadata';
 export const metadata: Metadata = createPageMetadata({
   title: 'Quiet Bloom Retreat – February 2027 | SoulfulI',
   description:
-    'Join SoulfulI’s Quiet Bloom Retreat from 12 February – 17 February, 2027 in Dharamshala, Himachal Pradesh. Download the official brochure and register for our Himalayan gathering.',
+    'A thoughtfully designed Himalayan retreat from 12 February – 17 February 2027 in Dharamshala, Himachal Pradesh, India, for those seeking space to pause, reconnect and return with greater clarity.',
   path: '/quiet-bloom',
 });
 

@@ -1,12 +1,40 @@
 {
   "viewFullItinerary": "View Full Itinerary",
+  "seeFullItinerary": "SEE FULL ITINERARY →",
+  "showLessItinerary": "SHOW LESS",
   "downloadItineraryPdf": "DOWNLOAD FULL ITINERARY (PDF)",
   "badge": "6-Day Guided Journey",
-  "title": "Quiet Bloom — Full 6-Day Itinerary",
+  "title": "YOUR 6-DAY INNER JOURNEY",
   "dates": "12 February – 17 February 2027",
   "location": "Dharamshala, Himachal Pradesh, India",
   "duration": "5 Nights | 6 Days",
-  "intro": "A guided inner journey from arriving and observing, through understanding and conscious response, to surrender and carrying the practice home.",
+  "intro": "A thoughtfully designed Himalayan retreat for those seeking space to pause, reconnect and return with greater clarity.",
+  "wordDocDays": [
+    {
+      "day": "Day 1 — ARRIVE & UNWIND",
+      "activities": "Arrival • Welcome • Orientation • Mindful settling-in • Opening circle"
+    },
+    {
+      "day": "Day 2 — AWARENESS",
+      "activities": "Mindfulness • Meditation • Yoga & Tai Chi • Emotional awareness • Reflection"
+    },
+    {
+      "day": "Day 3 — CONNECT",
+      "activities": "Inner reflection • Group activities • Learning circles • Nature experience • Journaling"
+    },
+    {
+      "day": "Day 4 — GO DEEPER",
+      "activities": "Mindfulness practices • Emotional intelligence • Silence & reflection • Guided nature experience"
+    },
+    {
+      "day": "Day 5 — INTEGRATE",
+      "activities": "Morning practice • Reflection • Group learning • Personal integration • Closing circle"
+    },
+    {
+      "day": "Day 6 — RETURN",
+      "activities": "Morning practice • Personal reflection • Closing session • Departure"
+    }
+  ],
   "journey": {
     "eyebrow": "The Journey",
     "stages": ["ARRIVE", "OBSERVE", "UNDERSTAND", "RESPOND", "SURRENDER", "RETURN"],

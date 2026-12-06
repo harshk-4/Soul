@@ -7,13 +7,12 @@ import Button from '@/components/ui/Button';
 import QuietBloomRegistrationForm from '@/components/forms/QuietBloomRegistrationForm';
 import QuietBloomWhatsAppSection from '@/components/sections/QuietBloomWhatsAppSection';
 import QuietBloomItinerarySection from '@/components/sections/QuietBloomItinerarySection';
-import { Feather, Clock, MapPin, Users, Calendar, Download, ArrowDown } from 'lucide-react';
+import { Feather, Clock, MapPin, Users, Calendar, ArrowDown, Check, X } from 'lucide-react';
 import {
   ImageSection,
   ImageEyebrow,
   ImageHeading,
 } from '@/components/shared/ImageSection';
-import { RETREAT_BROCHURE_URL } from '@/lib/seo/metadata';
 import { useLanguage } from '@/components/providers/LanguageProvider';
 
 export function QuietBloomContent() {
@@ -66,18 +65,8 @@ export function QuietBloomContent() {
                 {q.hero.registerCta}
               </Button>
               <Button href="#itinerary" variant="whiteOutline" size="lg" className="w-full sm:w-auto rounded-full text-center">
-                {t.quietBloomItinerary.viewFullItinerary}
+                {t.quietBloomItinerary.seeFullItinerary}
               </Button>
-              <a
-                href={RETREAT_BROCHURE_URL}
-                download="Soulfuli-Quiet-Bloom-Retreat-Brochure.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 text-[14px] sm:text-[15px] font-medium rounded-full bg-transparent text-white border border-white/60 hover:bg-white/15 hover:border-white backdrop-blur-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
-              >
-                <Download className="w-4 h-4" aria-hidden="true" />
-                <span>{q.hero.brochureCta}</span>
-              </a>
             </div>
         </div>
       </ImageSection>
@@ -109,6 +98,17 @@ export function QuietBloomContent() {
               <p className="font-sans text-body-sm sm:text-body-md text-on-surface-variant leading-relaxed max-w-2xl">
                 {q.announcement.description}
               </p>
+
+              <div className="flex flex-wrap gap-2 pt-1">
+                {q.themes.map((theme) => (
+                  <span
+                    key={theme}
+                    className="inline-flex items-center rounded-full bg-surface-alt border border-border-alt px-3.5 py-1.5 text-xs sm:text-sm font-sans font-medium text-primary"
+                  >
+                    {theme}
+                  </span>
+                ))}
+              </div>
             </div>
 
             <div className="lg:col-span-5 bg-surface-alt rounded-xl border border-border-alt p-5 sm:p-6 lg:p-8 space-y-5">
@@ -126,17 +126,6 @@ export function QuietBloomContent() {
                   <span>{q.announcement.registerCta}</span>
                   <ArrowDown className="w-4 h-4" aria-hidden="true" />
                 </Button>
-
-                <a
-                  href={RETREAT_BROCHURE_URL}
-                  download="Soulfuli-Quiet-Bloom-Retreat-Brochure.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex w-full items-center justify-center gap-2 px-6 py-3.5 text-[14px] font-medium rounded-full bg-surface text-primary border border-outline-variant hover:border-primary hover:bg-border-alt/40 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
-                >
-                  <Download className="w-4 h-4 text-secondary" aria-hidden="true" />
-                  <span>{q.announcement.brochureCta}</span>
-                </a>
               </div>
             </div>
           </div>
@@ -201,6 +190,53 @@ export function QuietBloomContent() {
             </div>
           </div>
 
+          {/* WHAT'S INCLUDED, WHAT'S NOT INCLUDED & A RETREAT FOR YOU IF */}
+          <div className="mt-16 sm:mt-20 pt-12 sm:pt-16 border-t border-outline-variant/50 grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div className="p-5 sm:p-6 rounded-xl bg-surface-alt border border-border-alt space-y-4">
+              <h3 className="font-serif text-xl text-primary">{q.included.heading}</h3>
+              <ul className="space-y-2.5 font-sans text-xs sm:text-sm text-on-surface">
+                {q.included.items.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <Check className="w-4 h-4 text-secondary shrink-0 mt-0.5" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="pt-2 border-t border-border-alt font-sans text-xs text-on-surface-variant">
+                {q.included.internationalNote}
+              </p>
+            </div>
+
+            <div className="p-5 sm:p-6 rounded-xl bg-surface-alt border border-border-alt space-y-4 flex flex-col justify-between">
+              <div className="space-y-4">
+                <h3 className="font-serif text-xl text-primary">{q.notIncluded.heading}</h3>
+                <ul className="space-y-2.5 font-sans text-xs sm:text-sm text-on-surface">
+                  {q.notIncluded.items.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <X className="w-4 h-4 text-terracotta shrink-0 mt-0.5" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <p className="pt-2 border-t border-border-alt font-sans text-xs font-medium text-primary">
+                {q.notIncluded.importantNote}
+              </p>
+            </div>
+
+            <div className="p-5 sm:p-6 rounded-xl bg-surface-alt border border-border-alt space-y-4">
+              <h3 className="font-serif text-xl text-primary">{q.forYouIf.heading}</h3>
+              <ul className="space-y-2.5 font-sans text-xs sm:text-sm text-on-surface">
+                {q.forYouIf.items.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <Feather className="w-4 h-4 text-secondary shrink-0 mt-0.5" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
           {/* ACTUAL RESORT PHOTOGRAPHS GALLERY */}
           <div className="mt-16 sm:mt-20 pt-12 sm:pt-16 border-t border-outline-variant/50 space-y-8 sm:space-y-10">
             <div className="max-w-2xl space-y-2">
@@ -258,6 +294,16 @@ export function QuietBloomContent() {
 
             <div className="w-full bg-surface-alt rounded-2xl border border-border-alt shadow-sm p-6 sm:p-8 lg:p-10">
               <QuietBloomRegistrationForm />
+            </div>
+
+            <div className="rounded-2xl bg-surface-alt border border-border-alt p-6 sm:p-8 text-center space-y-3">
+              <h3 className="font-serif text-2xl text-primary">{q.finalCta.heading}</h3>
+              <p className="font-serif text-lg text-terracotta italic">{q.finalCta.subheading}</p>
+              <div className="space-y-1 font-sans text-xs sm:text-sm text-on-surface-variant">
+                <p>{q.finalCta.learnMore}</p>
+                <p>{q.finalCta.whatsapp} | {q.finalCta.email}</p>
+                <p className="italic pt-1">{q.finalCta.note}</p>
+              </div>
             </div>
           </div>
         </div>

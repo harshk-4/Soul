@@ -488,31 +488,39 @@
   "quietBloomPage": {
     "hero": {
       "imageAlt": "Svieži zelený himalájsky svah v hmle s výhľadom na terasovité horské svahy",
-      "eyebrow": "Quiet Bloom Retreat · Dharamshala, Himáčalpradéš",
-      "datesPill": "Pripravovaný pobyt: 12. februára – 17. februára 2027",
-      "title": "Quiet Bloom Retreat",
-      "subtitle": "Spomaľte bez toho, aby ste zaostávali. Pobyt pre návrat k vedomému pohybu, ukotvenému rozjímaniu a horskému tichu.",
+      "eyebrow": "12. februára – 17. februára 2027 | Dharamshala, Himáčalpradéš, India | 5 nocí | 6 dní",
+      "datesPill": "12. februára – 17. februára 2027 | Dharamshala, Himáčalpradéš, India | 5 nocí | 6 dní",
+      "title": "QUIET BLOOM RETREAT",
+      "subtitle": "Spomaľte. Pozrite sa dovnútra. Vráťte sa inak. Premyslene navrhnutý himalájsky pobyt pre tých, ktorí hľadajú priestor na zastavenie, znovunapojenie a návrat s väčšou jasnosťou.",
       "registerCta": "Registrovať sa",
       "brochureCta": "Stiahnuť brožúru"
     },
     "announcement": {
-      "badge": "Oznámenie o pripravovanom pobyte",
-      "title": "Quiet Bloom Retreat — február 2027",
-      "datesLabel": "Termín pobytu: 12. februára – 17. februára 2027",
-      "description": "Registrácia na naše pripravované himalájske stretnutie v Dharamshale je otvorená. Stiahnite si oficiálnu brožúru s kompletnými detailmi programu a odošlite registráciu nižšie, aby sa s vami náš tím sprievodcov mohol osobne spojiť.",
-      "boxEyebrow": "Registrácia a brožúra",
-      "boxDescription": "Každú registráciu osobne posudzujú naši sprievodcovia, aby sme zachovali tichý a harmonický komorný kruh.",
+      "badge": "Zážitok z pobytu",
+      "title": "QUIET BLOOM RETREAT",
+      "datesLabel": "12. februára – 17. februára 2027 | Dharamshala, Himáčalpradéš, India | 5 nocí | 6 dní",
+      "description": "Premyslene navrhnutý himalájsky pobyt pre tých, ktorí hľadajú priestor na zastavenie, znovunapojenie a návrat s väčšou jasnosťou.",
+      "boxEyebrow": "PRIPRAVENÍ ZASTAVIŤ SA?",
+      "boxDescription": "Doprajte si šesť dní pre seba. Obmedzený počet miest | Vítaní sú medzinárodní aj indickí účastníci",
       "registerCta": "Registrovať sa",
       "brochureCta": "Stiahnuť brožúru (PDF)"
     },
+    "themes": [
+      "Všímavosť",
+      "Emocionálna inteligencia",
+      "Joga a Tai Chi",
+      "Seba-uvedomenie",
+      "Reflexia a písanie denníka",
+      "Príroda a ticho"
+    ],
     "sanctuary": {
-      "badge": "Horské útočisko",
-      "title": "Ticho nie je rozmar. Je to nevyhnutná starostlivosť o dušu.",
-      "description": "Quiet Bloom spája 12 vnímavých účastníkov v cédrových kopcoch nad Dharamshalou. Odstupujeme od rýchlosti obrazoviek a nekonečného výkonu, aby sme sa znovu spojili s tým, čo je stále.",
-      "partnersLabel": "Uvádza SoulfulI · Partner miesta konania PGA",
-      "galleryEyebrow": "Priestor pobytu",
-      "galleryTitle": "Pohľad do nášho himalájskeho zázemia",
-      "gallerySubtitle": "Tiché priestory, horský vzduch a pokojné ubytovanie v Dharamshale.",
+      "badge": "PREČO DHARAMSHALA?",
+      "title": "Príďte na pobyt. Zostaňte kvôli Himalájam.",
+      "description": "Predĺžte si cestu a objavte krásu Himáčalpradéša. Dharamshala • Shimla • Kullu–Manali",
+      "partnersLabel": "SOULFULI · Prepájanie intelektu a emócií · V spolupráci s PGA.",
+      "galleryEyebrow": "VAŠE UBYTOVANIE",
+      "galleryTitle": "VAŠE UBYTOVANIE",
+      "gallerySubtitle": "Pohodlné ubytovanie rezortného typu 3★ obklopené himalájskou krajinou.",
       "galleryAlts": [
         "Areál pobytu Quiet Bloom v Dharamshale",
         "Pokojná izba v himalájskom útočisku s prírodným drevom",
@@ -523,22 +531,64 @@
       ],
       "highlights": [
         {
-          "title": "Dharamshala, HP",
-          "description": "Usadené v pokojných himalájskych borovicových a cédrových lesoch s výhľadom na údolie Kangra."
+          "title": "DVOJLÔŽKOVÁ IZBA",
+          "description": "Zdieľané ubytovanie — US$ 600 / osoba"
         },
         {
-          "title": "Max. 12 účastníkov",
-          "description": "Zámerne malý kruh pre zachovanie súkromia, priestoru a hlbokého rozhovoru."
+          "title": "SÚKROMNÁ IZBA",
+          "description": "Jednolôžkové obsadenie — US$ 750 / osoba"
         },
         {
-          "title": "6 dní a 5 nocí",
-          "description": "Neponáhľaný program navrhnutý na hlboké upokojenie nervového systému."
+          "title": "VYBERTE SI UBYTOVANIE",
+          "description": "Ubytovanie rezortného typu 3★ | +12 % daň z tovarov a služieb (GST)"
         },
         {
-          "title": "Kontemplatívne ponorenie",
-          "description": "Vedené ranné stíšenie, vedomá chôdza po dedine a večerné rozhovory v čajovom pavilóne."
+          "title": "PRIPRAVENÍ ZASTAVIŤ SA?",
+          "description": "WhatsApp / Telegram: +91 9990821680 | Email: connect@soulfuli.org"
         }
       ]
+    },
+    "included": {
+      "heading": "ČO JE ZAHRNUTÉ",
+      "items": [
+        "Ubytovanie rezortného typu 3★",
+        "Tri jedlá denne",
+        "Kompletný 6-dňový program pobytu",
+        "Praktiky jogy, tai chi a meditácie",
+        "Skupinové aktivity a učiace kruhy",
+        "Prírodné a reflexné zážitky",
+        "Vyzdvihnutie a odvoz z/na letisko v Dillí"
+      ],
+      "internationalNote": "Medzinárodní účastníci: V prípade potreby je k dispozícii asistencia s vízami a letenkami."
+    },
+    "notIncluded": {
+      "heading": "ČO NIE JE ZAHRNUTÉ",
+      "items": [
+        "Medzinárodná alebo vnútroštátna letecká doprava",
+        "Osobné výdavky",
+        "Výdavky mimo programu pobytu",
+        "Cestovanie po skončení pobytu"
+      ],
+      "importantNote": "Dôležité: Letenka nie je zahrnutá v cene pobytu."
+    },
+    "forYouIf": {
+      "heading": "POBYT JE PRE VÁS, AK…",
+      "items": [
+        "Hľadáte spomalenie z náročného každodenného tempa",
+        "Chcete rozvíjať hlbšie sebauvedomenie",
+        "Chcete lepšie rozumieť svojim emóciám",
+        "Chcete sa znova spojiť so sebou a prírodou",
+        "Chcete stretnúť podobne zmýšľajúcich ľudí",
+        "Chcete si vytvoriť priestor na reflexiu a vedomý život"
+      ]
+    },
+    "finalCta": {
+      "heading": "PRIPRAVENÍ ZASTAVIŤ SA?",
+      "subheading": "Doprajte si šesť dní pre seba.",
+      "learnMore": "Viac informácií a prihláška: www.soulfuli.org",
+      "whatsapp": "WhatsApp / Telegram: +91 9990821680",
+      "email": "Email: connect@soulfuli.org",
+      "note": "Obmedzený počet miest | Vítaní sú medzinárodní aj indickí účastníci"
     },
     "apply": {
       "badge": "12. februára – 17. februára 2027 · Registrácia",
