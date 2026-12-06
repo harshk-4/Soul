@@ -192,7 +192,7 @@ export function ImageEyebrow({
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.14] border border-white/30 backdrop-blur-[10px] text-white text-label-sm font-sans font-medium uppercase tracking-[0.16em] shadow-[0_2px_12px_rgba(0,0,0,0.15)]',
+        'inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-2xl sm:rounded-full max-w-full bg-white/[0.14] border border-white/30 backdrop-blur-[10px] text-white text-label-sm font-sans font-medium uppercase tracking-[0.14em] sm:tracking-[0.16em] shadow-[0_2px_12px_rgba(0,0,0,0.15)]',
         className
       )}
     >

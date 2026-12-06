@@ -509,6 +509,18 @@
       "badge": "Horské útočisko",
       "title": "Ticho nie je rozmar. Je to nevyhnutná starostlivosť o dušu.",
       "description": "Quiet Bloom spája 12 vnímavých účastníkov v cédrových kopcoch nad Dharamshalou. Odstupujeme od rýchlosti obrazoviek a nekonečného výkonu, aby sme sa znovu spojili s tým, čo je stále.",
+      "partnersLabel": "Uvádza SoulfulI · Partner miesta konania PGA",
+      "galleryEyebrow": "Priestor pobytu",
+      "galleryTitle": "Pohľad do nášho himalájskeho zázemia",
+      "gallerySubtitle": "Tiché priestory, horský vzduch a pokojné ubytovanie v Dharamshale.",
+      "galleryAlts": [
+        "Areál pobytu Quiet Bloom v Dharamshale",
+        "Pokojná izba v himalájskom útočisku s prírodným drevom",
+        "Nádvorie s výhľadom na hory a pokojné posedenie v rezorte",
+        "Slnkom zaliaty chodník a zeleň v okolí pobytu v Dharamshale",
+        "Tichý priestor na rozjímanie a spoločenská zóna útočiska",
+        "Večerný výhľad na hory a pokojné okolie pobytu"
+      ],
       "highlights": [
         {
           "title": "Dharamshala, HP",
@@ -525,33 +537,6 @@
         {
           "title": "Kontemplatívne ponorenie",
           "description": "Vedené ranné stíšenie, vedomá chôdza po dedine a večerné rozhovory v čajovom pavilóne."
-        }
-      ]
-    },
-    "rhythm": {
-      "eyebrow": "Rytmus prítomnosti",
-      "title": "Ukážkový deň v údolí",
-      "subtitle": "Žiadny vynútený rozvrh. Všetko je len pozvaním započúvať sa do vlastného prirodzeného rytmu.",
-      "schedule": [
-        {
-          "time": "06:30 — Ráno",
-          "title": "Ranná meditácia a čaj",
-          "description": "Tiché sedenie s výhľadom na hmlu v údolí a teplé bylinkové nálevy."
-        },
-        {
-          "time": "10:00 — Predpoludnie",
-          "title": "Rozjímanie v lese",
-          "description": "Vedená chôdza po starobylých cédrových chodníkoch a popri horských potokoch."
-        },
-        {
-          "time": "15:00 — Popoludnie",
-          "title": "Priestranná samota",
-          "description": "Vyhradený voľný čas na písanie denníka, čítanie, oddych alebo tichý rozhovor."
-        },
-        {
-          "time": "18:30 — Večer",
-          "title": "Kruh pri ohni",
-          "description": "Komorné zdieľanie večerných zamyslení a výživná večera z miestnych horských surovín."
         }
       ]
     },

@@ -509,6 +509,18 @@
       "badge": "The Mountain Sanctuary",
       "title": "Stillness is not an indulgence. It is essential maintenance for the soul.",
       "description": "Quiet Bloom gathers 12 thoughtful individuals in the cedar-covered hills above Dharamshala. We step away from the velocity of screens and endless production to reconnect with what is steady.",
+      "partnersLabel": "Presented by SoulfulI · Venue & Retreat Partner PGA",
+      "galleryEyebrow": "The Retreat Sanctuary",
+      "galleryTitle": "Inside Our Himalayan Setting",
+      "gallerySubtitle": "Quiet spaces, mountain air, and serene accommodations in Dharamshala.",
+      "galleryAlts": [
+        "Quiet Bloom Retreat sanctuary grounds in Dharamshala",
+        "Peaceful Himalayan retreat room and natural wood interior",
+        "Mountain-facing courtyard and serene seating area at the resort",
+        "Sunlit pathway and lush greenery around the Dharamshala retreat",
+        "Calm reflection space and indoor sanctuary lounge",
+        "Evening mountain view and tranquil retreat surroundings"
+      ],
       "highlights": [
         {
           "title": "Dharamshala, HP",
@@ -525,33 +537,6 @@
         {
           "title": "Contemplative Immersion",
           "description": "Guided morning stillness, village walking meditation, and tea pavilion inquiry circles."
-        }
-      ]
-    },
-    "rhythm": {
-      "eyebrow": "The Cadence of Presence",
-      "title": "A Sample Day in the Valley",
-      "subtitle": "No forced schedules. Everything is an invitation to listen to your natural rhythm.",
-      "schedule": [
-        {
-          "time": "06:30 — Morning",
-          "title": "Dawn Meditation & Tea",
-          "description": "Quiet sitting overlooking the valley mist followed by warm herbal infusions."
-        },
-        {
-          "time": "10:00 — Mid-Morning",
-          "title": "Forest Contemplation",
-          "description": "Guided walking practice through ancient deodar trails and stream crossings."
-        },
-        {
-          "time": "15:00 — Afternoon",
-          "title": "Spacious Solitude",
-          "description": "Dedicated unstructured time for journaling, reading, resting, or quiet dialogue."
-        },
-        {
-          "time": "18:30 — Evening",
-          "title": "Fireside Inquiry Circle",
-          "description": "Intimate shared evening reflections and nourishing locally sourced mountain dinner."
         }
       ]
     },

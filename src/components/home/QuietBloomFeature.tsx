@@ -146,7 +146,7 @@ export default function QuietBloomFeature() {
                 <div className="pt-1 flex items-center justify-between text-[12px] font-sans text-white/80 border-t border-white/15">
                   <span>{t.quietBloom.cardCohort}</span>
                   <Link
-                    href="/quiet-bloom"
+                    href="/quiet-bloom#itinerary"
                     className="text-white hover:text-white underline underline-offset-2 transition-colors font-medium"
                   >
                     {t.quietBloom.cardSchedule} &rarr;

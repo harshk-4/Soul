@@ -1,0 +1,202 @@
+{
+  "viewFullItinerary": "Zobraziť celý program",
+  "downloadItineraryPdf": "STIAHNUŤ CELÝ PROGRAM (PDF)",
+  "badge": "6-dňová vedená cesta",
+  "title": "Quiet Bloom — Kompletný 6-dňový program",
+  "dates": "12. februára – 17. februára 2027",
+  "location": "Dharamshala, Himáčalpradéš, India",
+  "duration": "5 nocí | 6 dní",
+  "intro": "Vedená vnútorná cesta od príchodu a pozorovania cez porozumenie a vedomú odpoveď až k odovzdaniu a preneseniu praxe domov.",
+  "journey": {
+    "eyebrow": "Cesta pobytu",
+    "stages": ["PRÍCHOD", "POZOROVANIE", "POROZUMENIE", "ODPOVEĎ", "ODOVZDANIE", "NÁVRAT"],
+    "supportingMessage": "Program je navrhnutý ako proces: od všimnutia si a pochopenia vzorcov cez precvičenie vedomej odpovede až po pustenie a začlenenie skúsenosti do každodenného života."
+  },
+  "days": [
+    {
+      "dayNumber": "DEŇ 1",
+      "stage": "PRÍCHOD",
+      "theme": "Od konania k všímaniu si: nechať hluk za sebou",
+      "categories": [
+        {
+          "title": "POPOLUDNIE",
+          "items": [
+            "Príchod a ubytovanie sa",
+            "Uvítací čaj a uvedenie do programu Quiet Bloom",
+            "Digitálna pauza / hranice používania telefónu"
+          ]
+        },
+        {
+          "title": "PRAX",
+          "items": [
+            "Príchod do tela: dych, zmyslové ukotvenie a skenovanie tela",
+            "Pomalá prechádzka prírodou bez telefónov"
+          ]
+        },
+        {
+          "title": "VEČER",
+          "items": [
+            "Úvodný kruh: Čo vás sem priviedlo?",
+            "Večerné zamyslenie: Čo v sebe nosím, čomu som doteraz nedal priestor všimnúť si to?"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DEŇ 2",
+      "stage": "POZOROVANIE",
+      "theme": "Telo. Dych. Myseľ. Vzorec. Učiť sa všímať si skôr, než zareagujeme",
+      "categories": [
+        {
+          "title": "RÁNO",
+          "items": [
+            "Joga: telo ako zrkadlo",
+            "Meditácia: Pozorovateľ",
+            "Všímať si postupnosť: myšlienka → emócia → pocit → impulz"
+          ]
+        },
+        {
+          "title": "OBJAVOVANIE",
+          "items": [
+            "Architektúra reakcie",
+            "Spúšťač → interpretácia → emócia → telo → impulz → konanie → dôsledok",
+            "Zmapovanie opakujúcej sa reálnej životnej situácie"
+          ]
+        },
+        {
+          "title": "POPOLUDNIE A VEČER",
+          "items": [
+            "Expresívne umenie: keramika, kreslenie, koláž, prírodné umenie alebo písanie",
+            "Ticho pri západe slnka a sebareflexia"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DEŇ 3",
+      "stage": "POROZUMENIE",
+      "theme": "Vzorce, karma a podmienenosť: pohľad pod povrch opakovania",
+      "categories": [
+        {
+          "title": "RÁNO",
+          "items": [
+            "Tai Chi: pohyb bez tlačenia",
+            "Meditácia: Sledovanie mysle"
+          ]
+        },
+        {
+          "title": "SKÚMANIE",
+          "items": [
+            "Karma ako vzorec: dojem → sklon → vnímanie → konanie → dôsledok → posilnenie",
+            "Skúmanie toho, čo sa opakuje, čomu sa vyhýbame a čo sa snažíme kontrolovať"
+          ]
+        },
+        {
+          "title": "PRÍRODA A VEČER",
+          "items": [
+            "Ponorenie sa do prírody bez formálneho vyučovania",
+            "Reflexný kruh: Čo sa stále opakuje a čo mi to môže ukazovať?"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DEŇ 4",
+      "stage": "ODPOVEĎ",
+      "theme": "Odolnosť, líderstvo a vzťahy: precvičovanie vedomého konania pod tlakom",
+      "categories": [
+        {
+          "title": "RÁNO",
+          "items": [
+            "Joga: stretnutie s odporom",
+            "Meditácia: Pauza"
+          ]
+        },
+        {
+          "title": "LÍDERSTVO",
+          "items": [
+            "Pevný v búrke: disciplína, rozvaha, zodpovednosť, tímová práca a prispôsobivosť",
+            "Zážitková výzva Vedenie v neistote"
+          ]
+        },
+        {
+          "title": "VZŤAHY",
+          "items": [
+            "Laboratórium vzťahov: konflikt, hranice a nesúhlas",
+            "Neplánovaný čas: žiadny workshop, žiadna produktivita, žiadna vynútená reflexia"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DEŇ 5",
+      "stage": "ODOVZDANIE",
+      "theme": "Čo je moje bremeno? Pustenie bez vzdania sa vnútornej sily",
+      "categories": [
+        {
+          "title": "RÁNO",
+          "items": [
+            "Tai Chi: rovnováha a nenásilnosť",
+            "Meditácia: Prijatie toho, čo je"
+          ]
+        },
+        {
+          "title": "SKÚMANIE",
+          "items": [
+            "Kontrola a odovzdanie: čo môžem ovplyvniť a čo nemôžem mať pod kontrolou?",
+            "Hodnoty, zmysel, identita, pripútanosť, dostatočnosť a spojenie"
+          ]
+        },
+        {
+          "title": "VEČER",
+          "items": [
+            "Predĺžené ticho od západu slnka až do nasledujúceho rána"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DEŇ 6",
+      "stage": "NÁVRAT",
+      "theme": "Priniesť vnútornú prácu domov: integrácia za hranicami pobytu",
+      "categories": [
+        {
+          "title": "RÁNO",
+          "items": [
+            "Jemná joga",
+            "Meditácia: Niesť pauzu so sebou"
+          ]
+        },
+        {
+          "title": "VNÚTORNÝ KOMPAS",
+          "items": [
+            "VŠÍMAM SI",
+            "CÍTIM",
+            "CENÍM SI",
+            "POTREBUJEM",
+            "PÚŠŤAM",
+            "CVIČÍM",
+            "VYBERÁM SI"
+          ]
+        },
+        {
+          "title": "PRAX NÁVRATU",
+          "items": [
+            "Výber malých každodenných praktík na nasledujúcich 30 dní",
+            "Príroda. Dych. Pozorovanie. Prítomnosť.",
+            "Záverečná tvorivá prax a posledný kruh"
+          ]
+        }
+      ]
+    }
+  ],
+  "questionsSection": {
+    "eyebrow": "Otázky, ktoré si odnášate",
+    "questions": [
+      "Čo vás sem priviedlo?",
+      "Čo sa stále opakuje?",
+      "Čo môžem ovplyvniť?",
+      "Kým chcem byť uprostred chaosu?"
+    ]
+  }
+}

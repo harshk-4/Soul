@@ -7,6 +7,9 @@ import pagesSk from './pagesSk.json';
 import auditEn from './auditEn.json';
 import auditRu from './auditRu.json';
 import auditSk from './auditSk.json';
+import itineraryEn from './itineraryEn.json';
+import itineraryRu from './itineraryRu.json';
+import itinerarySk from './itinerarySk.json';
 
 export type Locale = 'en' | 'ru' | 'sk';
 
@@ -14,18 +17,21 @@ const mergedEn = {
   ...en,
   ...pagesEn,
   audit: auditEn,
+  quietBloomItinerary: itineraryEn,
 };
 
 const mergedRu = {
   ...ru,
   ...pagesRu,
   audit: auditRu,
+  quietBloomItinerary: itineraryRu,
 };
 
 const mergedSk = {
   ...sk,
   ...pagesSk,
   audit: auditSk,
+  quietBloomItinerary: itinerarySk,
 };
 
 export type Dictionary = typeof mergedEn;

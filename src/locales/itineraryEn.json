@@ -1,0 +1,202 @@
+{
+  "viewFullItinerary": "View Full Itinerary",
+  "downloadItineraryPdf": "DOWNLOAD FULL ITINERARY (PDF)",
+  "badge": "6-Day Guided Journey",
+  "title": "Quiet Bloom — Full 6-Day Itinerary",
+  "dates": "12 February – 17 February 2027",
+  "location": "Dharamshala, Himachal Pradesh, India",
+  "duration": "5 Nights | 6 Days",
+  "intro": "A guided inner journey from arriving and observing, through understanding and conscious response, to surrender and carrying the practice home.",
+  "journey": {
+    "eyebrow": "The Journey",
+    "stages": ["ARRIVE", "OBSERVE", "UNDERSTAND", "RESPOND", "SURRENDER", "RETURN"],
+    "supportingMessage": "The itinerary is designed as a process: from noticing and understanding patterns to practising conscious response, letting go and integrating the experience into everyday life."
+  },
+  "days": [
+    {
+      "dayNumber": "DAY 1",
+      "stage": "ARRIVE",
+      "theme": "From doing to noticing: leaving the noise behind",
+      "categories": [
+        {
+          "title": "AFTERNOON",
+          "items": [
+            "Arrival and settling in",
+            "Welcome tea and Quiet Bloom orientation",
+            "Digital pause / phone boundaries"
+          ]
+        },
+        {
+          "title": "PRACTICE",
+          "items": [
+            "Arriving in the Body: breath, sensory grounding and body scan",
+            "Slow nature walk without phones"
+          ]
+        },
+        {
+          "title": "EVENING",
+          "items": [
+            "Opening circle: What brought you here?",
+            "Night reflection: What have I been carrying that I have not had space to notice?"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DAY 2",
+      "stage": "OBSERVE",
+      "theme": "Body. Breath. Mind. Pattern. Learning to notice before reacting",
+      "categories": [
+        {
+          "title": "MORNING",
+          "items": [
+            "Yoga: the body as a mirror",
+            "Meditation: The Observer",
+            "Notice thought → emotion → sensation → impulse"
+          ]
+        },
+        {
+          "title": "EXPLORE",
+          "items": [
+            "The Architecture of a Reaction",
+            "Trigger → interpretation → emotion → body → impulse → action → consequence",
+            "Map a recurring real-life situation"
+          ]
+        },
+        {
+          "title": "AFTERNOON & EVENING",
+          "items": [
+            "Expressive arts: pottery, drawing, collage, nature art or writing",
+            "Sunset silence and reflection"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DAY 3",
+      "stage": "UNDERSTAND",
+      "theme": "Patterns, karma and conditioning: look beneath the surface of repetition",
+      "categories": [
+        {
+          "title": "MORNING",
+          "items": [
+            "Tai Chi: moving without forcing",
+            "Meditation: Watching the Mind"
+          ]
+        },
+        {
+          "title": "INQUIRY",
+          "items": [
+            "Karma as pattern: impression → tendency → perception → action → consequence → reinforcement",
+            "Explore what repeats, what is avoided and what is being controlled"
+          ]
+        },
+        {
+          "title": "NATURE & EVENING",
+          "items": [
+            "Nature immersion without formal teaching",
+            "Reflection circle: What keeps repeating, and what might it be showing me?"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DAY 4",
+      "stage": "RESPOND",
+      "theme": "Resilience, leadership and relationships: practising conscious action under pressure",
+      "categories": [
+        {
+          "title": "MORNING",
+          "items": [
+            "Yoga: meeting resistance",
+            "Meditation: The Pause"
+          ]
+        },
+        {
+          "title": "LEADERSHIP",
+          "items": [
+            "Steady in the Storm: discipline, composure, responsibility, teamwork and adaptability",
+            "Lead Under Uncertainty experiential challenge"
+          ]
+        },
+        {
+          "title": "RELATIONSHIPS",
+          "items": [
+            "The Relationship Lab: conflict, boundaries and disagreement",
+            "Unscheduled time: no workshop, no productivity, no forced reflection"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DAY 5",
+      "stage": "SURRENDER",
+      "theme": "What is mine to carry? Letting go without giving up agency",
+      "categories": [
+        {
+          "title": "MORNING",
+          "items": [
+            "Tai Chi: balance and non-forcing",
+            "Meditation: Allowing What Is"
+          ]
+        },
+        {
+          "title": "INQUIRY",
+          "items": [
+            "Control & Surrender: what can I influence, and what can I not control?",
+            "Values, purpose, identity, attachment, enoughness and connection"
+          ]
+        },
+        {
+          "title": "EVENING",
+          "items": [
+            "Extended silence from sunset through the next morning"
+          ]
+        }
+      ]
+    },
+    {
+      "dayNumber": "DAY 6",
+      "stage": "RETURN",
+      "theme": "Bringing the inner work home: integration beyond the retreat",
+      "categories": [
+        {
+          "title": "MORNING",
+          "items": [
+            "Gentle yoga",
+            "Meditation: Carrying the Pause"
+          ]
+        },
+        {
+          "title": "INNER COMPASS",
+          "items": [
+            "I NOTICE",
+            "I FEEL",
+            "I VALUE",
+            "I NEED",
+            "I RELEASE",
+            "I PRACTISE",
+            "I CHOOSE"
+          ]
+        },
+        {
+          "title": "RETURN PRACTICE",
+          "items": [
+            "Choose small daily practices for the next 30 days",
+            "Nature. Breath. Observation. Presence.",
+            "Closing creative practice and final circle"
+          ]
+        }
+      ]
+    }
+  ],
+  "questionsSection": {
+    "eyebrow": "Questions to Carry",
+    "questions": [
+      "What brought you here?",
+      "What keeps repeating?",
+      "What can I influence?",
+      "Who do I want to be inside the chaos?"
+    ]
+  }
+}

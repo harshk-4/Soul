@@ -1,11 +1,12 @@
 'use client';
 
 import React from 'react';
-import SectionHeading from '@/components/shared/SectionHeading';
+import Image from 'next/image';
 import Badge from '@/components/ui/Badge';
 import Button from '@/components/ui/Button';
 import QuietBloomRegistrationForm from '@/components/forms/QuietBloomRegistrationForm';
 import QuietBloomWhatsAppSection from '@/components/sections/QuietBloomWhatsAppSection';
+import QuietBloomItinerarySection from '@/components/sections/QuietBloomItinerarySection';
 import { Feather, Clock, MapPin, Users, Calendar, Download, ArrowDown } from 'lucide-react';
 import {
   ImageSection,
@@ -19,6 +20,14 @@ export function QuietBloomContent() {
   const { t } = useLanguage();
   const q = t.quietBloomPage;
   const highlightIcons = [MapPin, Users, Clock, Feather];
+  const resortPhotos = [
+    '/images/quiet-bloom/resort1.jpeg',
+    '/images/quiet-bloom/resort2.jpeg',
+    '/images/quiet-bloom/resort3.jpeg',
+    '/images/quiet-bloom/resort4.jpeg',
+    '/images/quiet-bloom/resort5.jpeg',
+    '/images/quiet-bloom/resort6.jpeg',
+  ];
 
   return (
     <div className="w-full flex flex-col items-center">
@@ -52,21 +61,24 @@ export function QuietBloomContent() {
             {q.hero.subtitle}
           </p>
 
-          <div className="pt-3 sm:pt-4 flex flex-wrap items-center gap-3 sm:gap-4 w-full sm:w-auto">
-            <Button href="#apply" variant="ivory" size="lg" className="w-full sm:w-auto rounded-full shadow-xl hover:shadow-2xl transition-all text-center">
-              {q.hero.registerCta}
-            </Button>
-            <a
-              href={RETREAT_BROCHURE_URL}
-              download="Soulfuli-Quiet-Bloom-Retreat-Brochure.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 text-[14px] sm:text-[15px] font-medium rounded-full bg-transparent text-white border border-white/60 hover:bg-white/15 hover:border-white backdrop-blur-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
-            >
-              <Download className="w-4 h-4" aria-hidden="true" />
-              <span>{q.hero.brochureCta}</span>
-            </a>
-          </div>
+            <div className="pt-3 sm:pt-4 flex flex-wrap items-center gap-3 sm:gap-4 w-full sm:w-auto">
+              <Button href="#apply" variant="ivory" size="lg" className="w-full sm:w-auto rounded-full shadow-xl hover:shadow-2xl transition-all text-center">
+                {q.hero.registerCta}
+              </Button>
+              <Button href="#itinerary" variant="whiteOutline" size="lg" className="w-full sm:w-auto rounded-full text-center">
+                {t.quietBloomItinerary.viewFullItinerary}
+              </Button>
+              <a
+                href={RETREAT_BROCHURE_URL}
+                download="Soulfuli-Quiet-Bloom-Retreat-Brochure.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 text-[14px] sm:text-[15px] font-medium rounded-full bg-transparent text-white border border-white/60 hover:bg-white/15 hover:border-white backdrop-blur-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
+              >
+                <Download className="w-4 h-4" aria-hidden="true" />
+                <span>{q.hero.brochureCta}</span>
+              </a>
+            </div>
         </div>
       </ImageSection>
 
@@ -145,6 +157,30 @@ export function QuietBloomContent() {
               <p className="font-sans text-body-md sm:text-body-lg text-on-surface-variant leading-relaxed">
                 {q.sanctuary.description}
               </p>
+
+              {/* Official SoulfulI & PGA Partner Logos */}
+              <div className="pt-2 space-y-3">
+                <span className="font-sans text-[11px] uppercase tracking-[0.16em] text-secondary font-semibold block">
+                  {q.sanctuary.partnersLabel}
+                </span>
+                <div className="inline-flex flex-wrap items-center gap-4 sm:gap-6 rounded-2xl bg-surface-alt border border-border-alt px-5 py-3.5 shadow-xs">
+                  <Image
+                    src="/images/soulfulli-logo.png"
+                    alt="SoulfulI"
+                    width={140}
+                    height={70}
+                    className="h-9 sm:h-10 w-auto object-contain"
+                  />
+                  <span className="h-7 w-px bg-border-alt" aria-hidden="true" />
+                  <Image
+                    src="/images/logos/pga-logo.jpeg"
+                    alt="PGA — Retreat Venue Partner"
+                    width={120}
+                    height={70}
+                    className="h-9 sm:h-10 w-auto object-contain rounded"
+                  />
+                </div>
+              </div>
             </div>
 
             <div className="lg:col-span-6 space-y-6">
@@ -164,34 +200,45 @@ export function QuietBloomContent() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* SECTION 3: DAILY RHYTHM */}
-      <section className="w-full py-16 sm:py-20 lg:py-32 bg-surface-alt-gradient border-b border-border-alt">
-        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-16 space-y-12 sm:space-y-16">
-          <SectionHeading
-            align="center"
-            eyebrow={q.rhythm.eyebrow}
-            title={q.rhythm.title}
-            subtitle={q.rhythm.subtitle}
-          />
+          {/* ACTUAL RESORT PHOTOGRAPHS GALLERY */}
+          <div className="mt-16 sm:mt-20 pt-12 sm:pt-16 border-t border-outline-variant/50 space-y-8 sm:space-y-10">
+            <div className="max-w-2xl space-y-2">
+              <span className="font-sans text-xs uppercase tracking-[0.18em] text-secondary font-semibold block">
+                {q.sanctuary.galleryEyebrow}
+              </span>
+              <h3 className="font-serif text-2xl sm:text-3xl text-primary font-normal">
+                {q.sanctuary.galleryTitle}
+              </h3>
+              <p className="font-sans text-body-sm sm:text-body-md text-on-surface-variant">
+                {q.sanctuary.gallerySubtitle}
+              </p>
+            </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-            {q.rhythm.schedule.map((slot) => (
-              <div key={slot.time} className="bg-surface p-5 sm:p-6 rounded-xl border border-border-alt space-y-3 shadow-sm">
-                <span className="font-sans text-xs font-semibold uppercase tracking-wider text-secondary">
-                  {slot.time}
-                </span>
-                <h3 className="font-serif text-lg text-primary font-normal">{slot.title}</h3>
-                <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
-                  {slot.description}
-                </p>
-              </div>
-            ))}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+              {resortPhotos.map((src, idx) => (
+                <div
+                  key={src}
+                  className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-border-alt bg-surface-alt shadow-sm"
+                >
+                  <Image
+                    src={src}
+                    alt={q.sanctuary.galleryAlts[idx] ?? 'Quiet Bloom Retreat Dharamshala'}
+                    fill
+                    loading="lazy"
+                    quality={80}
+                    sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 380px"
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
+
+      {/* SECTION 3: FULL 6-DAY ITINERARY */}
+      <QuietBloomItinerarySection />
 
       {/* SECTION 4: APPLICATION & INQUIRY FORM */}
       <section id="apply" className="w-full py-16 sm:py-20 lg:py-32 bg-surface scroll-mt-20">

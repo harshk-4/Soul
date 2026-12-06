@@ -16,6 +16,8 @@ export const WHATSAPP_CHANNEL_URL =
   QUIET_BLOOM_WHATSAPP_CHANNEL_URL;
 export const RETREAT_BROCHURE_URL =
   '/brochures/soulfulli-retreat-brochure.pdf';
+export const ITINERARY_PDF_URL =
+  '/brochures/Quiet_Bloom_Full_6_Day_Itinerary_One_Page.pdf';
 
 export const OFFICIAL_LOGO_PATH = '/images/soulfulli-logo.png';
 export const OFFICIAL_LOGO_WIDTH = 379;
