@@ -145,7 +145,7 @@ export function WhatMakesUsDifferentContent() {
 
       {/* CLOSING MESSAGE */}
       <section className="w-full bg-surface py-20 lg:py-28 border-b border-outline-variant/60">
-        <div className="max-w-[900px] mx-auto px-6 lg:px-16 text-center space-y-6">
+        <div className="max-w-[900px] mx-auto px-4 sm:px-6 lg:px-16 text-center space-y-6">
           <span className="font-sans text-xs uppercase tracking-[0.2em] text-secondary font-semibold">
             {d.closingMessage.eyebrow}
           </span>

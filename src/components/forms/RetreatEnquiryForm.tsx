@@ -257,7 +257,7 @@ export function RetreatEnquiryForm() {
           type="submit"
           variant="terracotta"
           size="lg"
-          className="w-full sm:w-auto min-w-[220px] rounded-lg"
+          className="w-full sm:w-auto sm:min-w-[220px] rounded-lg"
           disabled={isSubmitting}
         >
           {isSubmitting ? 'Submitting...' : 'Register Now'}

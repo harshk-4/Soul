@@ -488,7 +488,7 @@ export function QuietBloomRegistrationForm() {
           type="submit"
           variant="terracotta"
           size="lg"
-          className="w-full sm:w-auto min-w-[240px] rounded-xl shadow-md hover:shadow-lg transition-all"
+          className="w-full sm:w-auto sm:min-w-[240px] rounded-xl shadow-md hover:shadow-lg transition-all"
           disabled={isSubmitting}
         >
           {isSubmitting ? (

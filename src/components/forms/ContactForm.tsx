@@ -286,7 +286,7 @@ export function ContactForm() {
           type="submit"
           variant="primary"
           size="lg"
-          className="w-full sm:w-auto min-w-[200px] rounded-lg"
+          className="w-full sm:w-auto sm:min-w-[200px] rounded-lg"
           disabled={isSubmitting}
         >
           {isSubmitting ? f.sendingBtn : f.sendBtn}
