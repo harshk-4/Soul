@@ -15,6 +15,7 @@ interface QuietBloomFormState {
   age: string;
   residence: string;
   accommodation: 'Yes' | 'No';
+  roomPreference: 'Twin sharing (US$600 + 12% GST)' | 'Private room (US$750 + 12% GST)';
   transportation: boolean;
   dietary: string;
   medical: string;
@@ -34,6 +35,7 @@ export function QuietBloomRegistrationForm() {
     age: '',
     residence: '',
     accommodation: 'Yes',
+    roomPreference: 'Twin sharing (US$600 + 12% GST)',
     transportation: false,
     dietary: '',
     medical: '',
@@ -139,10 +141,7 @@ export function QuietBloomRegistrationForm() {
         intention: formData.intention.trim(),
         consent: formData.consent,
         preferredSeason: '12–17 February 2027 · Dharamshala',
-        roomPreference:
-          formData.accommodation === 'Yes'
-            ? 'Private Stone Cottage'
-            : 'Self-arranged',
+        roomPreference: formData.roomPreference,
       },
       honeypot,
     };
@@ -388,6 +387,60 @@ export function QuietBloomRegistrationForm() {
                   {f.accYesDesc}
                 </span>
               </div>
+            </label>
+          </div>
+        </div>
+
+        {/* Room Preference Radio Group */}
+        <div className="space-y-2">
+          <label className="block font-sans text-label-md uppercase tracking-wider text-on-surface-variant">
+            {f.roomPreferenceLabel} <span className="text-tertiary">*</span>
+          </label>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <label
+              className={`flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${
+                formData.roomPreference === 'Twin sharing (US$600 + 12% GST)'
+                  ? 'border-primary bg-surface shadow-sm'
+                  : 'border-border-alt bg-surface-alt/70 hover:bg-surface'
+              }`}
+            >
+              <input
+                type="radio"
+                name="roomPreference"
+                value="Twin sharing (US$600 + 12% GST)"
+                checked={formData.roomPreference === 'Twin sharing (US$600 + 12% GST)'}
+                onChange={() =>
+                  setFormData((prev) => ({
+                    ...prev,
+                    roomPreference: 'Twin sharing (US$600 + 12% GST)',
+                  }))
+                }
+                className="mt-1 h-4 w-4 text-primary accent-primary focus:ring-primary"
+              />
+              <span className="text-sm font-medium text-primary">{f.roomTwinTitle}</span>
+            </label>
+
+            <label
+              className={`flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${
+                formData.roomPreference === 'Private room (US$750 + 12% GST)'
+                  ? 'border-primary bg-surface shadow-sm'
+                  : 'border-border-alt bg-surface-alt/70 hover:bg-surface'
+              }`}
+            >
+              <input
+                type="radio"
+                name="roomPreference"
+                value="Private room (US$750 + 12% GST)"
+                checked={formData.roomPreference === 'Private room (US$750 + 12% GST)'}
+                onChange={() =>
+                  setFormData((prev) => ({
+                    ...prev,
+                    roomPreference: 'Private room (US$750 + 12% GST)',
+                  }))
+                }
+                className="mt-1 h-4 w-4 text-primary accent-primary focus:ring-primary"
+              />
+              <span className="text-sm font-medium text-primary">{f.roomPrivateTitle}</span>
             </label>
           </div>
         </div>

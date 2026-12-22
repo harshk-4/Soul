@@ -47,11 +47,6 @@ export function QuietBloomContent() {
             {q.hero.eyebrow}
           </ImageEyebrow>
 
-          <div className="inline-flex flex-wrap items-center gap-2 rounded-2xl sm:rounded-full bg-white/15 backdrop-blur-md border border-white/25 px-3.5 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-sans font-medium text-[#FDFBF7] shadow-sm">
-            <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-tertiary-fixed shrink-0" aria-hidden="true" />
-            <span>{q.hero.datesPill}</span>
-          </div>
-
           <ImageHeading as="h1" className="text-[32px] leading-[38px] sm:text-[48px] sm:leading-[54px] lg:text-[66px] lg:leading-[74px]">
             {q.hero.title}
           </ImageHeading>
@@ -187,6 +182,10 @@ export function QuietBloomContent() {
                   );
                 })}
               </div>
+
+              <p className="font-sans text-xs text-on-surface-variant leading-relaxed">
+                {q.sanctuary.rupeeNote}
+              </p>
             </div>
           </div>
 

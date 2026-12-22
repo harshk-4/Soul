@@ -499,7 +499,7 @@
       "badge": "Retreat Experience",
       "title": "QUIET BLOOM RETREAT",
       "datesLabel": "12 February – 17 February 2027 | Dharamshala, Himachal Pradesh, India | 5 Nights | 6 Days",
-      "description": "A thoughtfully designed Himalayan retreat for those seeking space to pause, reconnect and return with greater clarity.",
+      "description": "A thoughtfully designed Himalayan retreat for those seeking space to pause, reconnect and return with greater clarity. Facilitated by Jestin & Prerna.",
       "boxEyebrow": "READY TO PAUSE?",
       "boxDescription": "Take six days for yourself. Limited places available | International & Indian participants welcome",
       "registerCta": "Register Now",
@@ -546,7 +546,8 @@
           "title": "READY TO PAUSE?",
           "description": "WhatsApp / Telegram: +91 9990821680 | Email: connect@soulfuli.org"
         }
-      ]
+      ],
+      "rupeeNote": "Approximate total in rupees, including 12% GST: ₹26,000 twin sharing · ₹35,000 private room. Rupee amount to be confirmed at registration."
     },
     "included": {
       "heading": "WHAT'S INCLUDED",
@@ -854,6 +855,9 @@
       "accYesDesc": "I would like retreat accommodation arranged by SoulfulI in Dharamshala.",
       "accNoTitle": "No — Self-arranged Lodging",
       "accNoDesc": "I will arrange my own local lodging or accommodation in Dharamshala.",
+      "roomPreferenceLabel": "Room preference",
+      "roomTwinTitle": "Twin sharing (US$600 + 12% GST)",
+      "roomPrivateTitle": "Private room (US$750 + 12% GST)",
       "transportTitle": "Transportation Arrangement",
       "transportPrefix": "Check this if: ",
       "transportBold": "I will arrange my own transportation",

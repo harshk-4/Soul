@@ -499,7 +499,7 @@
       "badge": "Zážitok z pobytu",
       "title": "QUIET BLOOM RETREAT",
       "datesLabel": "12. februára – 17. februára 2027 | Dharamshala, Himáčalpradéš, India | 5 nocí | 6 dní",
-      "description": "Premyslene navrhnutý himalájsky pobyt pre tých, ktorí hľadajú priestor na zastavenie, znovunapojenie a návrat s väčšou jasnosťou.",
+      "description": "Premyslene navrhnutý himalájsky pobyt pre tých, ktorí hľadajú priestor na zastavenie, znovunapojenie a návrat s väčšou jasnosťou. Sprevádzajú: Jestin a Prerna.",
       "boxEyebrow": "PRIPRAVENÍ ZASTAVIŤ SA?",
       "boxDescription": "Doprajte si šesť dní pre seba. Obmedzený počet miest | Vítaní sú medzinárodní aj indickí účastníci",
       "registerCta": "Registrovať sa",
@@ -546,7 +546,8 @@
           "title": "PRIPRAVENÍ ZASTAVIŤ SA?",
           "description": "WhatsApp / Telegram: +91 9990821680 | Email: connect@soulfuli.org"
         }
-      ]
+      ],
+      "rupeeNote": "Orientačná celková suma v rupiách vrátane 12 % GST: ₹26,000 (dvojlôžková izba) · ₹35,000 (súkromná izba). Suma v rupiách bude potvrdená pri registrácii."
     },
     "included": {
       "heading": "ČO JE ZAHRNUTÉ",
@@ -854,6 +855,9 @@
       "accYesDesc": "Prajem si, aby mi ubytovanie v Dharamshale zabezpečilo SoulfulI.",
       "accNoTitle": "Nie — Vlastné ubytovanie",
       "accNoDesc": "Ubytovanie v Dharamshale si zabezpečím samostatne.",
+      "roomPreferenceLabel": "Preferencia izby",
+      "roomTwinTitle": "Dvojlôžková izba (US$600 + 12% GST)",
+      "roomPrivateTitle": "Súkromná izba (US$750 + 12% GST)",
       "transportTitle": "Zabezpečenie dopravy",
       "transportPrefix": "Zaškrtnite, ak: ",
       "transportBold": "dopravu do Dharamshaly si zabezpečím samostatne",
