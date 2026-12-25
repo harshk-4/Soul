@@ -858,6 +858,30 @@
       "roomPreferenceLabel": "Room preference",
       "roomTwinTitle": "Twin sharing (US$600 + 12% GST)",
       "roomPrivateTitle": "Private room (US$750 + 12% GST)",
+      "roomCards": {
+        "twin": {
+          "title": "Twin Sharing",
+          "typeLabel": "Shared accommodation",
+          "baseLabel": "USD 600 + 12% GST ($72)",
+          "totalLabel": "Total: USD 672"
+        },
+        "private": {
+          "title": "Private Room",
+          "typeLabel": "Private accommodation",
+          "baseLabel": "USD 750 + 12% GST ($90)",
+          "totalLabel": "Total: USD 840"
+        },
+        "approxInrPrefix": "Approx.",
+        "approxInrSuffix": "INR",
+        "selectedLabel": "Selected",
+        "currencyNote": "Official booking currency is USD. Approximate INR equivalents are shown for reference."
+      },
+      "cancellationPolicy": {
+        "title": "Cancellation & Refund Policy",
+        "beforeDate": "You may cancel at least 15 days before the retreat (on or before ",
+        "deadline": "28 January 2027",
+        "afterDate": ") for a full refund. Cancellations within 15 days of the retreat are charged the full amount."
+      },
       "transportTitle": "Transportation Arrangement",
       "transportPrefix": "Check this if: ",
       "transportBold": "I will arrange my own transportation",

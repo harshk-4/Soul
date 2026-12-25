@@ -94,8 +94,8 @@ export function Header() {
               variant="primary"
               className="rounded-full px-2.5 sm:px-4 xl:px-5 py-1.5 sm:py-2 text-[11px] sm:text-[13px] tracking-wide whitespace-nowrap"
             >
-              <span className="hidden sm:inline">{t.nav.takeThePrefix}</span>
-              <span>{t.nav.eqAuditShort}</span>
+              <span className="hidden sm:inline">{t.nav.takeEqAudit}</span>
+              <span className="sm:hidden">EQ Audit</span>
             </Button>
 
             <Link

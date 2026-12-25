@@ -858,6 +858,30 @@
       "roomPreferenceLabel": "Preferencia izby",
       "roomTwinTitle": "Dvojlôžková izba (US$600 + 12% GST)",
       "roomPrivateTitle": "Súkromná izba (US$750 + 12% GST)",
+      "roomCards": {
+        "twin": {
+          "title": "Dvojlôžková izba",
+          "typeLabel": "Zdieľané ubytovanie",
+          "baseLabel": "USD 600 + 12% GST ($72)",
+          "totalLabel": "Spolu: USD 672"
+        },
+        "private": {
+          "title": "Súkromná izba",
+          "typeLabel": "Súkromné ubytovanie",
+          "baseLabel": "USD 750 + 12% GST ($90)",
+          "totalLabel": "Spolu: USD 840"
+        },
+        "approxInrPrefix": "Pribl.",
+        "approxInrSuffix": "INR",
+        "selectedLabel": "Vybrané",
+        "currencyNote": "Oficiálna mena rezervácie je USD. Orientačná suma v INR je uvedená len pre prehľad."
+      },
+      "cancellationPolicy": {
+        "title": "Podmienky zrušenia a vrátenia platby",
+        "beforeDate": "Účasť môžete zrušiť najmenej 15 dní pred začiatkom pobytu (najneskôr ",
+        "deadline": "28. januára 2027",
+        "afterDate": ") s vrátením celej sumy. Pri zrušení menej ako 15 dní pred pobytom sa účtuje plná cena."
+      },
       "transportTitle": "Zabezpečenie dopravy",
       "transportPrefix": "Zaškrtnite, ak: ",
       "transportBold": "dopravu do Dharamshaly si zabezpečím samostatne",

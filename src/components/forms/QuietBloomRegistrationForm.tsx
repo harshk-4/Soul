@@ -5,8 +5,13 @@ import { OFFICIAL_EMAIL } from '@/lib/seo/metadata';
 import Input from '@/components/ui/Input';
 import Textarea from '@/components/ui/Textarea';
 import Button from '@/components/ui/Button';
-import { CheckCircle2, AlertCircle, Loader2, Sparkles, ShieldCheck } from 'lucide-react';
+import { CheckCircle2, AlertCircle, Loader2, Sparkles, ShieldCheck, Calendar, Check } from 'lucide-react';
 import { useLanguage } from '@/components/providers/LanguageProvider';
+import {
+  QUIET_BLOOM_ROOM_OPTIONS,
+  convertUsdToInr,
+  formatInr,
+} from '@/lib/retreat/pricing';
 
 interface QuietBloomFormState {
   name: string;
@@ -391,58 +396,81 @@ export function QuietBloomRegistrationForm() {
           </div>
         </div>
 
-        {/* Room Preference Radio Group */}
-        <div className="space-y-2">
+        {/* Room Preference Selection Cards */}
+        <div className="space-y-2.5">
           <label className="block font-sans text-label-md uppercase tracking-wider text-on-surface-variant">
             {f.roomPreferenceLabel} <span className="text-tertiary">*</span>
           </label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-            <label
-              className={`flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${
-                formData.roomPreference === 'Twin sharing (US$600 + 12% GST)'
-                  ? 'border-primary bg-surface shadow-sm'
-                  : 'border-border-alt bg-surface-alt/70 hover:bg-surface'
-              }`}
-            >
-              <input
-                type="radio"
-                name="roomPreference"
-                value="Twin sharing (US$600 + 12% GST)"
-                checked={formData.roomPreference === 'Twin sharing (US$600 + 12% GST)'}
-                onChange={() =>
-                  setFormData((prev) => ({
-                    ...prev,
-                    roomPreference: 'Twin sharing (US$600 + 12% GST)',
-                  }))
-                }
-                className="mt-1 h-4 w-4 text-primary accent-primary focus:ring-primary"
-              />
-              <span className="text-sm font-medium text-primary">{f.roomTwinTitle}</span>
-            </label>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+            {QUIET_BLOOM_ROOM_OPTIONS.map((option) => {
+              const isSelected = formData.roomPreference === option.value;
+              const copy = f.roomCards[option.id];
+              const approxInr = formatInr(convertUsdToInr(option.totalUsd));
 
-            <label
-              className={`flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${
-                formData.roomPreference === 'Private room (US$750 + 12% GST)'
-                  ? 'border-primary bg-surface shadow-sm'
-                  : 'border-border-alt bg-surface-alt/70 hover:bg-surface'
-              }`}
-            >
-              <input
-                type="radio"
-                name="roomPreference"
-                value="Private room (US$750 + 12% GST)"
-                checked={formData.roomPreference === 'Private room (US$750 + 12% GST)'}
-                onChange={() =>
-                  setFormData((prev) => ({
-                    ...prev,
-                    roomPreference: 'Private room (US$750 + 12% GST)',
-                  }))
-                }
-                className="mt-1 h-4 w-4 text-primary accent-primary focus:ring-primary"
-              />
-              <span className="text-sm font-medium text-primary">{f.roomPrivateTitle}</span>
-            </label>
+              return (
+                <label
+                  key={option.id}
+                  className={`relative flex flex-col justify-between p-4 sm:p-5 rounded-xl border cursor-pointer transition-all duration-200 focus-within:ring-2 focus-within:ring-primary ${
+                    isSelected
+                      ? 'border-primary bg-surface shadow-sm ring-1 ring-primary/20'
+                      : 'border-border-alt bg-surface-alt/70 hover:bg-surface hover:border-primary/40'
+                  }`}
+                >
+                  <input
+                    type="radio"
+                    name="roomPreference"
+                    value={option.value}
+                    checked={isSelected}
+                    onChange={() =>
+                      setFormData((prev) => ({
+                        ...prev,
+                        roomPreference: option.value,
+                      }))
+                    }
+                    className="sr-only"
+                  />
+
+                  <div className="space-y-3">
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <span className="font-serif text-lg sm:text-xl text-primary font-normal block leading-snug">
+                          {copy.title}
+                        </span>
+                        <span className="font-sans text-xs text-on-surface-variant block mt-0.5">
+                          {copy.typeLabel}
+                        </span>
+                      </div>
+                      <span
+                        className={`inline-flex items-center justify-center w-5 h-5 rounded-full border shrink-0 mt-0.5 transition-colors ${
+                          isSelected
+                            ? 'bg-primary border-primary text-surface-bright'
+                            : 'border-outline-variant bg-surface'
+                        }`}
+                        aria-hidden="true"
+                      >
+                        {isSelected && <Check className="w-3 h-3" />}
+                      </span>
+                    </div>
+
+                    <div className="pt-2.5 border-t border-border-alt/70 space-y-1">
+                      <p className="font-sans text-xs text-on-surface-variant">
+                        {copy.baseLabel}
+                      </p>
+                      <p className="font-sans text-sm sm:text-base font-semibold text-primary">
+                        {copy.totalLabel}
+                      </p>
+                      <p className="font-sans text-xs text-secondary font-medium">
+                        {f.roomCards.approxInrPrefix} {approxInr} {f.roomCards.approxInrSuffix}
+                      </p>
+                    </div>
+                  </div>
+                </label>
+              );
+            })}
           </div>
+          <p className="font-sans text-[11px] sm:text-xs text-on-surface-variant/85 pt-0.5">
+            {f.roomCards.currencyNote}
+          </p>
         </div>
 
         {/* Transportation Checkbox */}
@@ -512,6 +540,23 @@ export function QuietBloomRegistrationForm() {
           onChange={handleChange}
           error={errors.intention}
         />
+      </div>
+
+      {/* CANCELLATION & REFUND POLICY */}
+      <div className="rounded-xl bg-[#F4F0F6]/80 border border-[#DFD8E8] p-4 sm:p-5 space-y-2">
+        <div className="flex items-center gap-2 text-primary">
+          <Calendar className="w-4 h-4 text-[#5A506B] shrink-0" aria-hidden="true" />
+          <h4 className="font-serif text-base sm:text-lg font-normal text-primary">
+            {f.cancellationPolicy.title}
+          </h4>
+        </div>
+        <p className="font-sans text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+          {f.cancellationPolicy.beforeDate}
+          <strong className="font-semibold text-primary">
+            {f.cancellationPolicy.deadline}
+          </strong>
+          {f.cancellationPolicy.afterDate}
+        </p>
       </div>
 
       {/* SECTION 3: PARTICIPANT CONSENT */}

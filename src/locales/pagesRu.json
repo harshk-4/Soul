@@ -858,6 +858,30 @@
       "roomPreferenceLabel": "Предпочтение по номеру",
       "roomTwinTitle": "Двухместное размещение (US$600 + 12% GST)",
       "roomPrivateTitle": "Отдельный номер (US$750 + 12% GST)",
+      "roomCards": {
+        "twin": {
+          "title": "Двухместное размещение",
+          "typeLabel": "Совместное проживание",
+          "baseLabel": "USD 600 + 12% GST ($72)",
+          "totalLabel": "Итого: USD 672"
+        },
+        "private": {
+          "title": "Отдельный номер",
+          "typeLabel": "Индивидуальное проживание",
+          "baseLabel": "USD 750 + 12% GST ($90)",
+          "totalLabel": "Итого: USD 840"
+        },
+        "approxInrPrefix": "Прибл.",
+        "approxInrSuffix": "INR",
+        "selectedLabel": "Выбрано",
+        "currencyNote": "Официальная валюта бронирования — USD. Сумма в INR указана ориентировочно для справки."
+      },
+      "cancellationPolicy": {
+        "title": "Политика отмены и возврата средств",
+        "beforeDate": "Вы можете отменить участие не позднее чем за 15 дней до начала ретрита (до ",
+        "deadline": "28 января 2027 г.",
+        "afterDate": " включительно) с полным возвратом средств. При отмене менее чем за 15 дней до ретрита удерживается полная стоимость."
+      },
       "transportTitle": "Организация проезда",
       "transportPrefix": "Отметьте, если: ",
       "transportBold": "я самостоятельно организую дорогу",
